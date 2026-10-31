@@ -1,0 +1,2502 @@
+{
+ "groups": [
+  {
+   "id": "ai",
+   "name_vi": "AI & Học máy",
+   "name_en": "AI & Machine Learning",
+   "icon": "🤖"
+  },
+  {
+   "id": "web",
+   "name_vi": "Phát triển Web",
+   "name_en": "Web Development",
+   "icon": "🌐"
+  },
+  {
+   "id": "mobile-desktop",
+   "name_vi": "Mobile & Desktop",
+   "name_en": "Mobile & Desktop",
+   "icon": "📱"
+  },
+  {
+   "id": "eng-tooling",
+   "name_vi": "Công cụ kỹ sư & Chất lượng",
+   "name_en": "Engineering Tools & Quality",
+   "icon": "🧰"
+  },
+  {
+   "id": "apps",
+   "name_vi": "Ứng dụng & Self-host",
+   "name_en": "Apps & Self-hosting",
+   "icon": "🧩"
+  },
+  {
+   "id": "infra",
+   "name_vi": "Cloud, DevOps & Hạ tầng",
+   "name_en": "Cloud, DevOps & Infrastructure",
+   "icon": "☁️"
+  },
+  {
+   "id": "security",
+   "name_vi": "Bảo mật & Định danh",
+   "name_en": "Security & Identity",
+   "icon": "🛡️"
+  },
+  {
+   "id": "data",
+   "name_vi": "Dữ liệu & Cơ sở dữ liệu",
+   "name_en": "Data & Databases",
+   "icon": "🗄️"
+  },
+  {
+   "id": "systems",
+   "name_vi": "Ngôn ngữ, Hệ thống & Phần cứng",
+   "name_en": "Languages, Systems & Hardware",
+   "icon": "⚙️"
+  },
+  {
+   "id": "games-graphics",
+   "name_vi": "Game, Đồ hoạ & Thiết kế",
+   "name_en": "Games, Graphics & Design",
+   "icon": "🎮"
+  },
+  {
+   "id": "blockchain",
+   "name_vi": "Blockchain & Web3",
+   "name_en": "Blockchain & Web3",
+   "icon": "⛓️"
+  },
+  {
+   "id": "learning",
+   "name_vi": "Học tập, Nghề nghiệp & Cộng đồng",
+   "name_en": "Learning, Careers & Community",
+   "icon": "🎓"
+  }
+ ],
+ "categories": [
+  {
+   "id": "ml-frameworks",
+   "group": "ai",
+   "icon": "🧠",
+   "name_vi": "Framework Học máy & Deep Learning",
+   "name_en": "ML & Deep Learning Frameworks",
+   "desc_vi": "Thư viện nền tảng để xây dựng, huấn luyện và chạy mô hình học máy và mạng nơ-ron.",
+   "desc_en": "Core libraries for building, training and running machine-learning models and neural networks.",
+   "topics": [
+    "machine-learning",
+    "deep-learning",
+    "neural-network",
+    "pytorch",
+    "tensorflow"
+   ],
+   "keywords": [
+    "machine learning framework",
+    "deep learning library",
+    "gradient boosting",
+    "tensor"
+   ],
+   "example_repos": [
+    "pytorch/pytorch",
+    "tensorflow/tensorflow",
+    "scikit-learn/scikit-learn",
+    "keras-team/keras",
+    "jax-ml/jax",
+    "dmlc/xgboost",
+    "microsoft/LightGBM",
+    "PaddlePaddle/Paddle"
+   ]
+  },
+  {
+   "id": "llm-inference-models",
+   "group": "ai",
+   "icon": "🦙",
+   "name_vi": "LLM: Mô hình & Engine suy luận",
+   "name_en": "LLMs: Models & Inference Engines",
+   "desc_vi": "Mô hình ngôn ngữ lớn mã nguồn mở và các engine để chạy chúng trên máy cá nhân hoặc server.",
+   "desc_en": "Open-weight large language models and the engines that serve them locally or at scale.",
+   "topics": [
+    "llm",
+    "large-language-models",
+    "llama",
+    "inference",
+    "transformers"
+   ],
+   "keywords": [
+    "run LLM locally",
+    "LLM inference server",
+    "quantization",
+    "open weights model"
+   ],
+   "example_repos": [
+    "ggml-org/llama.cpp",
+    "ollama/ollama",
+    "vllm-project/vllm",
+    "huggingface/transformers",
+    "sgl-project/sglang",
+    "huggingface/text-generation-inference",
+    "mlc-ai/mlc-llm",
+    "nomic-ai/gpt4all"
+   ]
+  },
+  {
+   "id": "llm-apps-agents",
+   "group": "ai",
+   "icon": "🕹️",
+   "name_vi": "Ứng dụng LLM & AI Agent",
+   "name_en": "LLM Apps & AI Agents",
+   "desc_vi": "Framework và ứng dụng để xây chatbot, agent tự hành, workflow và giao diện chat trên nền LLM.",
+   "desc_en": "Frameworks and apps for building chatbots, autonomous agents, LLM workflows and chat UIs.",
+   "topics": [
+    "llm",
+    "agents",
+    "ai-agents",
+    "langchain",
+    "chatgpt"
+   ],
+   "keywords": [
+    "AI agent framework",
+    "LLM application",
+    "multi-agent",
+    "chat UI",
+    "agentic workflow"
+   ],
+   "example_repos": [
+    "langchain-ai/langchain",
+    "run-llama/llama_index",
+    "microsoft/autogen",
+    "crewAIInc/crewAI",
+    "langgenius/dify",
+    "open-webui/open-webui",
+    "lobehub/lobe-chat",
+    "FlowiseAI/Flowise",
+    "Significant-Gravitas/AutoGPT",
+    "langchain-ai/langgraph"
+   ]
+  },
+  {
+   "id": "rag-vector-search",
+   "group": "ai",
+   "icon": "📚",
+   "name_vi": "RAG, Vector DB & Embedding",
+   "name_en": "RAG, Vector Databases & Embeddings",
+   "desc_vi": "Cơ sở dữ liệu vector, thư viện embedding và pipeline truy xuất tăng cường (RAG) cho tri thức riêng.",
+   "desc_en": "Vector databases, embedding libraries and retrieval-augmented generation pipelines over private knowledge.",
+   "topics": [
+    "vector-database",
+    "rag",
+    "embeddings",
+    "similarity-search",
+    "retrieval-augmented-generation"
+   ],
+   "keywords": [
+    "vector database",
+    "retrieval augmented generation",
+    "semantic search",
+    "document QA",
+    "knowledge base chat"
+   ],
+   "example_repos": [
+    "milvus-io/milvus",
+    "qdrant/qdrant",
+    "weaviate/weaviate",
+    "chroma-core/chroma",
+    "facebookresearch/faiss",
+    "pgvector/pgvector",
+    "infiniflow/ragflow",
+    "Mintplex-Labs/anything-llm",
+    "deepset-ai/haystack",
+    "lancedb/lancedb"
+   ]
+  },
+  {
+   "id": "llm-training-finetuning",
+   "group": "ai",
+   "icon": "🏋️",
+   "name_vi": "Huấn luyện & Fine-tune LLM",
+   "name_en": "LLM Training, Fine-tuning & Alignment",
+   "desc_vi": "Công cụ huấn luyện, tinh chỉnh (LoRA, RLHF) và tối ưu phân tán cho mô hình lớn.",
+   "desc_en": "Tooling for training, fine-tuning (LoRA, RLHF) and distributed optimisation of large models.",
+   "topics": [
+    "fine-tuning",
+    "lora",
+    "rlhf",
+    "distributed-training",
+    "peft"
+   ],
+   "keywords": [
+    "fine-tune LLM",
+    "LoRA",
+    "distributed training",
+    "RLHF",
+    "train from scratch"
+   ],
+   "example_repos": [
+    "unslothai/unsloth",
+    "huggingface/peft",
+    "huggingface/trl",
+    "axolotl-ai-cloud/axolotl",
+    "hiyouga/LLaMA-Factory",
+    "deepspeedai/DeepSpeed",
+    "NVIDIA/Megatron-LM",
+    "karpathy/nanoGPT",
+    "pytorch/torchtune",
+    "hpcaitech/ColossalAI"
+   ]
+  },
+  {
+   "id": "ai-coding-agents",
+   "group": "ai",
+   "icon": "👩‍💻",
+   "name_vi": "AI hỗ trợ lập trình & Coding Agent",
+   "name_en": "AI Coding Assistants & Coding Agents",
+   "desc_vi": "Trợ lý lập trình, agent tự viết và sửa code trong IDE, terminal hoặc trên repo.",
+   "desc_en": "Coding assistants and autonomous agents that write and fix code in the IDE, terminal or on a repo.",
+   "topics": [
+    "ai-coding",
+    "code-generation",
+    "copilot",
+    "coding-agent",
+    "developer-tools"
+   ],
+   "keywords": [
+    "AI coding assistant",
+    "autonomous coding agent",
+    "copilot alternative",
+    "code completion"
+   ],
+   "example_repos": [
+    "continuedev/continue",
+    "Aider-AI/aider",
+    "cline/cline",
+    "All-Hands-AI/OpenHands",
+    "TabbyML/tabby",
+    "AntonOsika/gpt-engineer",
+    "openai/codex",
+    "anthropics/claude-code",
+    "google-gemini/gemini-cli",
+    "block/goose"
+   ]
+  },
+  {
+   "id": "mcp-ai-tooling",
+   "group": "ai",
+   "icon": "🔌",
+   "name_vi": "MCP & Hạ tầng công cụ cho AI",
+   "name_en": "MCP & AI Tooling Protocols",
+   "desc_vi": "Server và SDK Model Context Protocol, gateway LLM, công cụ đánh giá và quan sát ứng dụng AI.",
+   "desc_en": "Model Context Protocol servers and SDKs, LLM gateways, evaluation and observability tooling for AI apps.",
+   "topics": [
+    "mcp",
+    "model-context-protocol",
+    "llm-ops",
+    "llm-observability",
+    "prompt-engineering"
+   ],
+   "keywords": [
+    "MCP server",
+    "model context protocol",
+    "LLM gateway",
+    "LLM evaluation",
+    "prompt management"
+   ],
+   "example_repos": [
+    "modelcontextprotocol/servers",
+    "punkpeye/awesome-mcp-servers",
+    "jlowin/fastmcp",
+    "modelcontextprotocol/python-sdk",
+    "github/github-mcp-server",
+    "BerriAI/litellm",
+    "langfuse/langfuse",
+    "confident-ai/deepeval",
+    "promptfoo/promptfoo",
+    "Portkey-AI/gateway"
+   ]
+  },
+  {
+   "id": "computer-vision",
+   "group": "ai",
+   "icon": "👁️",
+   "name_vi": "Thị giác máy tính",
+   "name_en": "Computer Vision",
+   "desc_vi": "Thư viện và mô hình nhận diện, phân đoạn, theo dõi đối tượng và xử lý ảnh/video.",
+   "desc_en": "Libraries and models for detection, segmentation, tracking and image/video processing.",
+   "topics": [
+    "computer-vision",
+    "object-detection",
+    "image-segmentation",
+    "yolo",
+    "opencv"
+   ],
+   "keywords": [
+    "object detection",
+    "image segmentation",
+    "OCR",
+    "pose estimation",
+    "image processing"
+   ],
+   "example_repos": [
+    "opencv/opencv",
+    "ultralytics/ultralytics",
+    "facebookresearch/detectron2",
+    "open-mmlab/mmdetection",
+    "facebookresearch/segment-anything",
+    "roboflow/supervision",
+    "PaddlePaddle/PaddleOCR",
+    "albumentations-team/albumentations",
+    "kornia/kornia",
+    "google-ai-edge/mediapipe"
+   ]
+  },
+  {
+   "id": "generative-media",
+   "group": "ai",
+   "icon": "🎨",
+   "name_vi": "AI tạo sinh ảnh, video & âm thanh",
+   "name_en": "Generative Image, Video & Audio",
+   "desc_vi": "Mô hình và công cụ tạo ảnh, video, giọng nói và nhạc bằng AI (diffusion, TTS).",
+   "desc_en": "Models and tools that generate images, video, speech and music (diffusion, TTS, etc.).",
+   "topics": [
+    "stable-diffusion",
+    "text-to-image",
+    "text-to-speech",
+    "image-generation",
+    "diffusion-models"
+   ],
+   "keywords": [
+    "stable diffusion UI",
+    "text to image",
+    "text to speech",
+    "voice cloning",
+    "video generation"
+   ],
+   "example_repos": [
+    "AUTOMATIC1111/stable-diffusion-webui",
+    "comfyanonymous/ComfyUI",
+    "huggingface/diffusers",
+    "lllyasviel/Fooocus",
+    "invoke-ai/InvokeAI",
+    "coqui-ai/TTS",
+    "suno-ai/bark",
+    "hpcaitech/Open-Sora",
+    "SWivid/F5-TTS",
+    "black-forest-labs/flux"
+   ]
+  },
+  {
+   "id": "nlp-speech",
+   "group": "ai",
+   "icon": "🗣️",
+   "name_vi": "NLP & Nhận dạng giọng nói",
+   "name_en": "NLP & Speech Recognition",
+   "desc_vi": "Xử lý ngôn ngữ tự nhiên, embedding câu, nhận dạng và phiên âm giọng nói.",
+   "desc_en": "Natural-language processing, sentence embeddings, speech recognition and transcription.",
+   "topics": [
+    "nlp",
+    "natural-language-processing",
+    "speech-recognition",
+    "speech-to-text",
+    "whisper"
+   ],
+   "keywords": [
+    "NLP library",
+    "speech to text",
+    "transcription",
+    "tokenizer",
+    "sentence embeddings"
+   ],
+   "example_repos": [
+    "openai/whisper",
+    "explosion/spaCy",
+    "nltk/nltk",
+    "SYSTRAN/faster-whisper",
+    "UKPLab/sentence-transformers",
+    "facebookresearch/fastText",
+    "m-bain/whisperX",
+    "huggingface/tokenizers",
+    "speechbrain/speechbrain",
+    "alphacep/vosk-api"
+   ]
+  },
+  {
+   "id": "mlops-serving",
+   "group": "ai",
+   "icon": "🚀",
+   "name_vi": "MLOps, Serving & Theo dõi thí nghiệm",
+   "name_en": "MLOps, Model Serving & Experiment Tracking",
+   "desc_vi": "Quản lý vòng đời mô hình: theo dõi thí nghiệm, pipeline, phục vụ mô hình và tính toán phân tán.",
+   "desc_en": "Model lifecycle tooling: experiment tracking, pipelines, model serving and distributed compute.",
+   "topics": [
+    "mlops",
+    "model-serving",
+    "experiment-tracking",
+    "kubeflow",
+    "mlflow"
+   ],
+   "keywords": [
+    "experiment tracking",
+    "model serving",
+    "ML pipeline",
+    "feature store",
+    "distributed compute"
+   ],
+   "example_repos": [
+    "mlflow/mlflow",
+    "ray-project/ray",
+    "kubeflow/kubeflow",
+    "iterative/dvc",
+    "wandb/wandb",
+    "bentoml/BentoML",
+    "feast-dev/feast",
+    "zenml-io/zenml",
+    "Netflix/metaflow",
+    "triton-inference-server/server"
+   ]
+  },
+  {
+   "id": "ai-learning-resources",
+   "group": "ai",
+   "icon": "📖",
+   "name_vi": "Học AI/ML: Khoá học, sách & prompt",
+   "name_en": "AI/ML Learning: Courses, Books & Prompts",
+   "desc_vi": "Khoá học, sách, hướng dẫn và bộ sưu tập prompt để học AI, ML và LLM từ cơ bản đến nâng cao.",
+   "desc_en": "Courses, books, guides and prompt collections for learning AI, ML and LLMs from basics to advanced.",
+   "topics": [
+    "machine-learning",
+    "deep-learning",
+    "course",
+    "tutorial",
+    "prompt-engineering"
+   ],
+   "keywords": [
+    "learn machine learning",
+    "LLM course",
+    "deep learning book",
+    "prompt engineering guide",
+    "AI roadmap"
+   ],
+   "example_repos": [
+    "microsoft/ML-For-Beginners",
+    "mlabonne/llm-course",
+    "rasbt/LLMs-from-scratch",
+    "f/prompts.chat",
+    "dair-ai/Prompt-Engineering-Guide",
+    "d2l-ai/d2l-en",
+    "fastai/fastbook",
+    "microsoft/generative-ai-for-beginners",
+    "ageron/handson-ml3",
+    "GokuMohandas/Made-With-ML"
+   ]
+  },
+  {
+   "id": "frontend-frameworks",
+   "group": "web",
+   "icon": "⚛️",
+   "name_vi": "Framework Frontend",
+   "name_en": "Frontend Frameworks",
+   "desc_vi": "Thư viện và framework xây dựng giao diện web: React, Vue, Angular, Svelte, Solid và các lựa chọn nhẹ hơn.",
+   "desc_en": "Libraries and frameworks for building web UIs: React, Vue, Angular, Svelte, Solid and lighter alternatives.",
+   "topics": [
+    "react",
+    "vue",
+    "angular",
+    "svelte",
+    "frontend"
+   ],
+   "keywords": [
+    "frontend framework",
+    "UI library",
+    "reactive",
+    "component framework"
+   ],
+   "example_repos": [
+    "facebook/react",
+    "vuejs/core",
+    "angular/angular",
+    "sveltejs/svelte",
+    "solidjs/solid",
+    "preactjs/preact",
+    "bigskysoftware/htmx",
+    "alpinejs/alpine",
+    "QwikDev/qwik",
+    "lit/lit"
+   ]
+  },
+  {
+   "id": "fullstack-meta-frameworks",
+   "group": "web",
+   "icon": "🧱",
+   "name_vi": "Meta-framework Fullstack",
+   "name_en": "Fullstack Meta-frameworks",
+   "desc_vi": "Framework full-stack trên nền React/Vue/Svelte với routing, SSR, data loading và deploy tích hợp.",
+   "desc_en": "Full-stack frameworks on top of React/Vue/Svelte with routing, SSR, data loading and deployment built in.",
+   "topics": [
+    "nextjs",
+    "nuxt",
+    "sveltekit",
+    "ssr",
+    "fullstack"
+   ],
+   "keywords": [
+    "meta framework",
+    "server side rendering",
+    "fullstack javascript",
+    "app router"
+   ],
+   "example_repos": [
+    "vercel/next.js",
+    "nuxt/nuxt",
+    "sveltejs/kit",
+    "remix-run/react-router",
+    "withastro/astro",
+    "gatsbyjs/gatsby",
+    "redwoodjs/graphql",
+    "TanStack/router",
+    "analogjs/analog",
+    "t3-oss/create-t3-app"
+   ]
+  },
+  {
+   "id": "ui-components-css",
+   "group": "web",
+   "icon": "🎛️",
+   "name_vi": "Thư viện UI & CSS",
+   "name_en": "UI Component Libraries & CSS",
+   "desc_vi": "Bộ component, design system và framework CSS để dựng giao diện nhanh và nhất quán.",
+   "desc_en": "Component kits, design systems and CSS frameworks for building consistent interfaces fast.",
+   "topics": [
+    "css",
+    "ui-components",
+    "design-system",
+    "tailwindcss",
+    "component-library"
+   ],
+   "keywords": [
+    "UI component library",
+    "CSS framework",
+    "design system",
+    "headless UI"
+   ],
+   "example_repos": [
+    "tailwindlabs/tailwindcss",
+    "shadcn-ui/ui",
+    "mui/material-ui",
+    "ant-design/ant-design",
+    "twbs/bootstrap",
+    "chakra-ui/chakra-ui",
+    "radix-ui/primitives",
+    "saadeghi/daisyui",
+    "element-plus/element-plus",
+    "mantinedev/mantine"
+   ]
+  },
+  {
+   "id": "backend-frameworks",
+   "group": "web",
+   "icon": "🖥️",
+   "name_vi": "Framework Backend",
+   "name_en": "Backend Frameworks",
+   "desc_vi": "Framework xây dựng API và ứng dụng server trên Node, Python, Go, Java, Rust, PHP, Ruby, .NET…",
+   "desc_en": "Frameworks for APIs and server applications in Node, Python, Go, Java, Rust, PHP, Ruby, .NET and more.",
+   "topics": [
+    "backend",
+    "web-framework",
+    "rest-api",
+    "http-server",
+    "microservices"
+   ],
+   "keywords": [
+    "backend framework",
+    "web framework",
+    "REST API",
+    "server framework"
+   ],
+   "example_repos": [
+    "expressjs/express",
+    "nestjs/nest",
+    "fastapi/fastapi",
+    "django/django",
+    "pallets/flask",
+    "spring-projects/spring-boot",
+    "gin-gonic/gin",
+    "laravel/laravel",
+    "rails/rails",
+    "honojs/hono",
+    "tokio-rs/axum",
+    "dotnet/aspnetcore"
+   ]
+  },
+  {
+   "id": "api-realtime-graphql",
+   "group": "web",
+   "icon": "🔗",
+   "name_vi": "API, GraphQL, gRPC & Realtime",
+   "name_en": "APIs, GraphQL, gRPC & Realtime",
+   "desc_vi": "Công cụ thiết kế và phục vụ API: GraphQL, gRPC, OpenAPI, tRPC, WebSocket và realtime.",
+   "desc_en": "Tooling for designing and serving APIs: GraphQL, gRPC, OpenAPI, tRPC, WebSockets and realtime.",
+   "topics": [
+    "graphql",
+    "grpc",
+    "openapi",
+    "websocket",
+    "trpc"
+   ],
+   "keywords": [
+    "GraphQL server",
+    "gRPC",
+    "OpenAPI generator",
+    "websocket library",
+    "realtime API"
+   ],
+   "example_repos": [
+    "graphql/graphql-js",
+    "apollographql/apollo-server",
+    "hasura/graphql-engine",
+    "grpc/grpc",
+    "swagger-api/swagger-ui",
+    "socketio/socket.io",
+    "trpc/trpc",
+    "OpenAPITools/openapi-generator",
+    "centrifugal/centrifugo",
+    "graphql/graphiql"
+   ]
+  },
+  {
+   "id": "web-build-tooling",
+   "group": "web",
+   "icon": "📦",
+   "name_vi": "Build tool, Bundler & Package manager",
+   "name_en": "Build Tools, Bundlers & Package Managers",
+   "desc_vi": "Bundler, compiler, package manager, linter/formatter và công cụ monorepo cho JavaScript/TypeScript.",
+   "desc_en": "Bundlers, compilers, package managers, linters/formatters and monorepo tooling for JavaScript/TypeScript.",
+   "topics": [
+    "bundler",
+    "build-tool",
+    "monorepo",
+    "linter",
+    "package-manager"
+   ],
+   "keywords": [
+    "bundler",
+    "build tool",
+    "monorepo",
+    "linter",
+    "formatter",
+    "package manager"
+   ],
+   "example_repos": [
+    "vitejs/vite",
+    "webpack/webpack",
+    "evanw/esbuild",
+    "swc-project/swc",
+    "vercel/turborepo",
+    "nrwl/nx",
+    "pnpm/pnpm",
+    "oven-sh/bun",
+    "eslint/eslint",
+    "prettier/prettier",
+    "biomejs/biome",
+    "web-infra-dev/rspack"
+   ]
+  },
+  {
+   "id": "state-data-fetching",
+   "group": "web",
+   "icon": "🔄",
+   "name_vi": "Quản lý state & Data fetching",
+   "name_en": "State Management & Data Fetching",
+   "desc_vi": "Thư viện quản lý trạng thái ứng dụng, cache dữ liệu từ server và máy trạng thái.",
+   "desc_en": "Libraries for app state, server-data caching and state machines.",
+   "topics": [
+    "state-management",
+    "redux",
+    "react-query",
+    "data-fetching",
+    "state-machine"
+   ],
+   "keywords": [
+    "state management",
+    "data fetching",
+    "server state",
+    "state machine",
+    "store"
+   ],
+   "example_repos": [
+    "reduxjs/redux",
+    "pmndrs/zustand",
+    "TanStack/query",
+    "mobxjs/mobx",
+    "pmndrs/jotai",
+    "vercel/swr",
+    "vuejs/pinia",
+    "statelyai/xstate",
+    "reduxjs/redux-toolkit",
+    "pmndrs/valtio"
+   ]
+  },
+  {
+   "id": "static-site-docs",
+   "group": "web",
+   "icon": "📝",
+   "name_vi": "Static site & Công cụ tài liệu",
+   "name_en": "Static Site Generators & Docs Tools",
+   "desc_vi": "Trình tạo site tĩnh, blog và hệ thống tài liệu kỹ thuật.",
+   "desc_en": "Static-site generators, blogging engines and technical-documentation systems.",
+   "topics": [
+    "static-site-generator",
+    "documentation",
+    "docs",
+    "jamstack",
+    "markdown"
+   ],
+   "keywords": [
+    "static site generator",
+    "documentation site",
+    "docs theme",
+    "blog engine"
+   ],
+   "example_repos": [
+    "gohugoio/hugo",
+    "jekyll/jekyll",
+    "facebook/docusaurus",
+    "vuejs/vitepress",
+    "squidfunk/mkdocs-material",
+    "11ty/eleventy",
+    "hexojs/hexo",
+    "docsifyjs/docsify",
+    "shuding/nextra",
+    "rust-lang/mdBook"
+   ]
+  },
+  {
+   "id": "web-graphics-animation-charts",
+   "group": "web",
+   "icon": "📊",
+   "name_vi": "Đồ hoạ web, Animation & Biểu đồ",
+   "name_en": "Web Graphics, Animation & Charts",
+   "desc_vi": "Thư viện 3D, canvas, animation và trực quan hoá dữ liệu trên trình duyệt.",
+   "desc_en": "3D, canvas, animation and data-visualisation libraries for the browser.",
+   "topics": [
+    "threejs",
+    "webgl",
+    "data-visualization",
+    "animation",
+    "charts"
+   ],
+   "keywords": [
+    "3D library",
+    "chart library",
+    "animation library",
+    "data visualization",
+    "canvas"
+   ],
+   "example_repos": [
+    "mrdoob/three.js",
+    "d3/d3",
+    "chartjs/Chart.js",
+    "apache/echarts",
+    "greensock/GSAP",
+    "motiondivision/motion",
+    "pixijs/pixijs",
+    "BabylonJS/Babylon.js",
+    "juliangarnier/anime",
+    "recharts/recharts",
+    "pmndrs/react-three-fiber",
+    "excalidraw/excalidraw"
+   ]
+  },
+  {
+   "id": "cms-ecommerce",
+   "group": "web",
+   "icon": "🛒",
+   "name_vi": "CMS & Thương mại điện tử",
+   "name_en": "CMS & E-commerce",
+   "desc_vi": "Hệ quản trị nội dung headless/truyền thống và nền tảng bán hàng mã nguồn mở.",
+   "desc_en": "Headless and traditional content-management systems and open-source commerce platforms.",
+   "topics": [
+    "cms",
+    "headless-cms",
+    "ecommerce",
+    "e-commerce",
+    "shop"
+   ],
+   "keywords": [
+    "headless CMS",
+    "content management",
+    "ecommerce platform",
+    "online store"
+   ],
+   "example_repos": [
+    "strapi/strapi",
+    "payloadcms/payload",
+    "directus/directus",
+    "TryGhost/Ghost",
+    "WordPress/WordPress",
+    "medusajs/medusa",
+    "saleor/saleor",
+    "vendure-ecommerce/vendure",
+    "keystonejs/keystone",
+    "decaporg/decap-cms",
+    "bagisto/bagisto",
+    "woocommerce/woocommerce"
+   ]
+  },
+  {
+   "id": "cross-platform-mobile",
+   "group": "mobile-desktop",
+   "icon": "📲",
+   "name_vi": "Mobile đa nền tảng",
+   "name_en": "Cross-platform Mobile",
+   "desc_vi": "Framework viết một lần chạy trên iOS và Android: Flutter, React Native, Expo, Ionic, Kotlin Multiplatform…",
+   "desc_en": "Write-once frameworks for iOS and Android: Flutter, React Native, Expo, Ionic, Kotlin Multiplatform and more.",
+   "topics": [
+    "flutter",
+    "react-native",
+    "cross-platform",
+    "mobile",
+    "ionic"
+   ],
+   "keywords": [
+    "cross platform mobile",
+    "mobile framework",
+    "hybrid app",
+    "mobile UI kit"
+   ],
+   "example_repos": [
+    "flutter/flutter",
+    "facebook/react-native",
+    "expo/expo",
+    "ionic-team/ionic-framework",
+    "ionic-team/capacitor",
+    "NativeScript/NativeScript",
+    "dotnet/maui",
+    "JetBrains/compose-multiplatform",
+    "lynx-family/lynx",
+    "Solido/awesome-flutter"
+   ]
+  },
+  {
+   "id": "android-dev",
+   "group": "mobile-desktop",
+   "icon": "🤖",
+   "name_vi": "Phát triển Android",
+   "name_en": "Android Development",
+   "desc_vi": "Thư viện, mẫu kiến trúc và ứng dụng mã nguồn mở tiêu biểu cho Android/Kotlin.",
+   "desc_en": "Libraries, architecture samples and notable open-source apps for Android/Kotlin.",
+   "topics": [
+    "android",
+    "kotlin",
+    "jetpack-compose",
+    "android-library",
+    "android-app"
+   ],
+   "keywords": [
+    "android library",
+    "jetpack compose",
+    "android architecture",
+    "android app open source"
+   ],
+   "example_repos": [
+    "square/retrofit",
+    "square/okhttp",
+    "bumptech/glide",
+    "coil-kt/coil",
+    "android/architecture-samples",
+    "square/leakcanary",
+    "termux/termux-app",
+    "TeamNewPipe/NewPipe",
+    "RikkaApps/Shizuku",
+    "android/nowinandroid",
+    "InsertKoinIO/koin",
+    "material-components/material-components-android"
+   ]
+  },
+  {
+   "id": "ios-swift-dev",
+   "group": "mobile-desktop",
+   "icon": "🍎",
+   "name_vi": "Phát triển iOS & Swift",
+   "name_en": "iOS & Swift Development",
+   "desc_vi": "Thư viện, kiến trúc và công cụ cho iOS, macOS và hệ sinh thái Swift.",
+   "desc_en": "Libraries, architecture and tooling for iOS, macOS and the Swift ecosystem.",
+   "topics": [
+    "ios",
+    "swift",
+    "swiftui",
+    "macos",
+    "xcode"
+   ],
+   "keywords": [
+    "iOS library",
+    "SwiftUI",
+    "swift package",
+    "iOS architecture",
+    "Xcode tooling"
+   ],
+   "example_repos": [
+    "Alamofire/Alamofire",
+    "SnapKit/SnapKit",
+    "pointfreeco/swift-composable-architecture",
+    "onevcat/Kingfisher",
+    "realm/SwiftLint",
+    "Moya/Moya",
+    "ReactiveX/RxSwift",
+    "vapor/vapor",
+    "tuist/tuist",
+    "airbnb/lottie-ios",
+    "SDWebImage/SDWebImage",
+    "vsouza/awesome-ios"
+   ]
+  },
+  {
+   "id": "desktop-app-frameworks",
+   "group": "mobile-desktop",
+   "icon": "🖥️",
+   "name_vi": "Framework ứng dụng Desktop",
+   "name_en": "Desktop App Frameworks",
+   "desc_vi": "Framework xây ứng dụng desktop đa nền tảng bằng web tech, Rust, Go, .NET, Python…",
+   "desc_en": "Frameworks for cross-platform desktop apps using web tech, Rust, Go, .NET, Python and more.",
+   "topics": [
+    "electron",
+    "tauri",
+    "desktop-app",
+    "gui",
+    "cross-platform"
+   ],
+   "keywords": [
+    "desktop app framework",
+    "GUI toolkit",
+    "cross platform desktop",
+    "native UI"
+   ],
+   "example_repos": [
+    "electron/electron",
+    "tauri-apps/tauri",
+    "wailsapp/wails",
+    "flet-dev/flet",
+    "emilk/egui",
+    "iced-rs/iced",
+    "AvaloniaUI/Avalonia",
+    "slint-ui/slint",
+    "fyne-io/fyne",
+    "neutralinojs/neutralinojs",
+    "gluon-framework/gluon",
+    "wxWidgets/wxWidgets"
+   ]
+  },
+  {
+   "id": "testing-qa",
+   "group": "eng-tooling",
+   "icon": "🧪",
+   "name_vi": "Kiểm thử & Đảm bảo chất lượng",
+   "name_en": "Testing & QA",
+   "desc_vi": "Framework unit/E2E test, kiểm thử trình duyệt, load test, mock và công cụ chất lượng code.",
+   "desc_en": "Unit/E2E test frameworks, browser automation, load testing, mocking and code-quality tooling.",
+   "topics": [
+    "testing",
+    "e2e-testing",
+    "test-automation",
+    "unit-testing",
+    "load-testing"
+   ],
+   "keywords": [
+    "testing framework",
+    "end to end testing",
+    "browser automation",
+    "load testing",
+    "mocking"
+   ],
+   "example_repos": [
+    "microsoft/playwright",
+    "cypress-io/cypress",
+    "jestjs/jest",
+    "vitest-dev/vitest",
+    "pytest-dev/pytest",
+    "SeleniumHQ/selenium",
+    "grafana/k6",
+    "testcontainers/testcontainers-java",
+    "storybookjs/storybook",
+    "mswjs/msw",
+    "puppeteer/puppeteer",
+    "appium/appium"
+   ]
+  },
+  {
+   "id": "code-editors-ide",
+   "group": "eng-tooling",
+   "icon": "✏️",
+   "name_vi": "Editor & IDE",
+   "name_en": "Code Editors & IDEs",
+   "desc_vi": "Trình soạn thảo, IDE và bộ cấu hình editor mã nguồn mở (VS Code, Neovim, Zed, Helix, Emacs…).",
+   "desc_en": "Open-source editors, IDEs and editor distributions (VS Code, Neovim, Zed, Helix, Emacs and more).",
+   "topics": [
+    "editor",
+    "ide",
+    "neovim",
+    "vscode",
+    "text-editor"
+   ],
+   "keywords": [
+    "code editor",
+    "IDE",
+    "neovim config",
+    "vim distribution",
+    "editor plugin"
+   ],
+   "example_repos": [
+    "microsoft/vscode",
+    "neovim/neovim",
+    "zed-industries/zed",
+    "helix-editor/helix",
+    "vim/vim",
+    "LazyVim/LazyVim",
+    "NvChad/NvChad",
+    "lapce/lapce",
+    "coder/code-server",
+    "doomemacs/doomemacs",
+    "JetBrains/intellij-community",
+    "VSCodium/vscodium"
+   ]
+  },
+  {
+   "id": "developer-utilities",
+   "group": "eng-tooling",
+   "icon": "🛠️",
+   "name_vi": "Tiện ích cho lập trình viên",
+   "name_en": "Developer Utilities",
+   "desc_vi": "API client, công cụ HTTP, chuyển đổi dữ liệu, remote desktop, screenshot và các tiện ích hằng ngày của dev.",
+   "desc_en": "API clients, HTTP tools, data converters, remote desktop, screenshots and other everyday developer utilities.",
+   "topics": [
+    "developer-tools",
+    "api-client",
+    "productivity",
+    "utilities",
+    "http-client"
+   ],
+   "keywords": [
+    "API client",
+    "postman alternative",
+    "developer toolbox",
+    "http client",
+    "dev utilities"
+   ],
+   "example_repos": [
+    "hoppscotch/hoppscotch",
+    "usebruno/bruno",
+    "Kong/insomnia",
+    "httpie/cli",
+    "CorentinTh/it-tools",
+    "gchq/CyberChef",
+    "DevToys-app/DevToys",
+    "rustdesk/rustdesk",
+    "microsoft/PowerToys",
+    "Eugeny/tabby",
+    "ventoy/Ventoy",
+    "curl/curl"
+   ]
+  },
+  {
+   "id": "git-version-control",
+   "group": "eng-tooling",
+   "icon": "🌿",
+   "name_vi": "Git & Quản lý mã nguồn",
+   "name_en": "Git & Version Control",
+   "desc_vi": "Git, giao diện Git, forge tự host, hook/commit convention và công cụ release.",
+   "desc_en": "Git itself, Git UIs, self-hosted forges, hooks/commit conventions and release tooling.",
+   "topics": [
+    "git",
+    "version-control",
+    "git-client",
+    "gitea",
+    "git-hooks"
+   ],
+   "keywords": [
+    "git client",
+    "git UI",
+    "self-hosted git",
+    "commit convention",
+    "release automation",
+    "diff tool"
+   ],
+   "example_repos": [
+    "git/git",
+    "jesseduffield/lazygit",
+    "go-gitea/gitea",
+    "cli/cli",
+    "dandavison/delta",
+    "pre-commit/pre-commit",
+    "gitbutlerapp/gitbutler",
+    "semantic-release/semantic-release",
+    "jj-vcs/jj",
+    "github/gitignore",
+    "Wilfred/difftastic",
+    "gogs/gogs"
+   ]
+  },
+  {
+   "id": "productivity-notes-apps",
+   "group": "apps",
+   "icon": "🗒️",
+   "name_vi": "Ghi chú, Năng suất & Cộng tác",
+   "name_en": "Notes, Productivity & Collaboration",
+   "desc_vi": "Ứng dụng ghi chú, quản lý kiến thức, vẽ sơ đồ, to-do và cộng tác nhóm mã nguồn mở.",
+   "desc_en": "Open-source note-taking, knowledge management, whiteboarding, to-do and team-collaboration apps.",
+   "topics": [
+    "note-taking",
+    "productivity",
+    "knowledge-management",
+    "markdown",
+    "collaboration"
+   ],
+   "keywords": [
+    "note taking app",
+    "second brain",
+    "whiteboard",
+    "todo app",
+    "team chat",
+    "notion alternative"
+   ],
+   "example_repos": [
+    "logseq/logseq",
+    "laurent22/joplin",
+    "AppFlowy-IO/AppFlowy",
+    "toeverything/AFFiNE",
+    "siyuan-note/siyuan",
+    "excalidraw/excalidraw",
+    "jgraph/drawio",
+    "zadam/trilium",
+    "anyproto/anytype-ts",
+    "mattermost/mattermost",
+    "RocketChat/Rocket.Chat",
+    "johannesjo/super-productivity"
+   ]
+  },
+  {
+   "id": "self-hosted-services",
+   "group": "apps",
+   "icon": "🏠",
+   "name_vi": "Dịch vụ self-host & Quyền riêng tư",
+   "name_en": "Self-hosted Services & Privacy",
+   "desc_vi": "Thay thế mã nguồn mở cho dịch vụ đám mây: lưu trữ, ảnh, media, mật khẩu, nhà thông minh, chặn quảng cáo…",
+   "desc_en": "Open-source replacements for cloud services: storage, photos, media, passwords, smart home, ad-blocking and more.",
+   "topics": [
+    "self-hosted",
+    "selfhosted",
+    "privacy",
+    "home-server",
+    "docker"
+   ],
+   "keywords": [
+    "self hosted",
+    "homelab",
+    "google photos alternative",
+    "password manager",
+    "media server",
+    "smart home"
+   ],
+   "example_repos": [
+    "awesome-selfhosted/awesome-selfhosted",
+    "nextcloud/server",
+    "immich-app/immich",
+    "jellyfin/jellyfin",
+    "home-assistant/core",
+    "pi-hole/pi-hole",
+    "dani-garcia/vaultwarden",
+    "paperless-ngx/paperless-ngx",
+    "syncthing/syncthing",
+    "gethomepage/homepage",
+    "photoprism/photoprism",
+    "bitwarden/clients"
+   ]
+  },
+  {
+   "id": "automation-lowcode",
+   "group": "apps",
+   "icon": "🤹",
+   "name_vi": "Tự động hoá & Low-code/No-code",
+   "name_en": "Automation & Low-code/No-code",
+   "desc_vi": "Nền tảng workflow, tự động hoá tác vụ và xây ứng dụng nội bộ không cần nhiều code.",
+   "desc_en": "Workflow platforms, task automation and low-code builders for internal tools.",
+   "topics": [
+    "workflow-automation",
+    "low-code",
+    "no-code",
+    "automation",
+    "internal-tools"
+   ],
+   "keywords": [
+    "workflow automation",
+    "zapier alternative",
+    "internal tool builder",
+    "airtable alternative",
+    "low code"
+   ],
+   "example_repos": [
+    "n8n-io/n8n",
+    "node-red/node-red",
+    "activepieces/activepieces",
+    "windmill-labs/windmill",
+    "appsmithorg/appsmith",
+    "ToolJet/ToolJet",
+    "Budibase/budibase",
+    "nocodb/nocodb",
+    "bram2w/baserow",
+    "refinedev/refine",
+    "kestra-io/kestra",
+    "huginn/huginn"
+   ]
+  },
+  {
+   "id": "multimedia-creative-tools",
+   "group": "apps",
+   "icon": "🎬",
+   "name_vi": "Đa phương tiện & Sáng tạo",
+   "name_en": "Multimedia & Creative Tools",
+   "desc_vi": "Xử lý video/âm thanh/ảnh, trình phát, stream, chỉnh sửa và tải nội dung mã nguồn mở.",
+   "desc_en": "Open-source video/audio/image processing, players, streaming, editing and download tools.",
+   "topics": [
+    "video",
+    "audio",
+    "ffmpeg",
+    "image-processing",
+    "media"
+   ],
+   "keywords": [
+    "video editor",
+    "media player",
+    "image editor",
+    "audio editor",
+    "screen recording",
+    "video downloader"
+   ],
+   "example_repos": [
+    "FFmpeg/FFmpeg",
+    "obsproject/obs-studio",
+    "yt-dlp/yt-dlp",
+    "mpv-player/mpv",
+    "videolan/vlc",
+    "blender/blender",
+    "GNOME/gimp",
+    "KDE/krita",
+    "audacity/audacity",
+    "HandBrake/HandBrake",
+    "upscayl/upscayl",
+    "ImageMagick/ImageMagick"
+   ]
+  },
+  {
+   "id": "containers-kubernetes",
+   "group": "infra",
+   "icon": "🐳",
+   "name_vi": "Container & Kubernetes",
+   "name_en": "Containers & Kubernetes",
+   "desc_vi": "Docker, Kubernetes, runtime container và hệ sinh thái công cụ quản trị cluster.",
+   "desc_en": "Docker, Kubernetes, container runtimes and the cluster-management ecosystem.",
+   "topics": [
+    "kubernetes",
+    "docker",
+    "containers",
+    "k8s",
+    "helm"
+   ],
+   "keywords": [
+    "kubernetes",
+    "container runtime",
+    "helm chart",
+    "k8s dashboard",
+    "lightweight kubernetes"
+   ],
+   "example_repos": [
+    "kubernetes/kubernetes",
+    "moby/moby",
+    "containerd/containerd",
+    "containers/podman",
+    "helm/helm",
+    "k3s-io/k3s",
+    "derailed/k9s",
+    "kubernetes-sigs/kind",
+    "kubernetes/minikube",
+    "portainer/portainer",
+    "rancher/rancher",
+    "docker/compose"
+   ]
+  },
+  {
+   "id": "infrastructure-as-code",
+   "group": "infra",
+   "icon": "🏗️",
+   "name_vi": "Infrastructure as Code",
+   "name_en": "Infrastructure as Code",
+   "desc_vi": "Khai báo và cấu hình hạ tầng bằng code: Terraform/OpenTofu, Pulumi, Ansible, Crossplane…",
+   "desc_en": "Declaring and configuring infrastructure as code: Terraform/OpenTofu, Pulumi, Ansible, Crossplane and more.",
+   "topics": [
+    "infrastructure-as-code",
+    "terraform",
+    "ansible",
+    "pulumi",
+    "iac"
+   ],
+   "keywords": [
+    "infrastructure as code",
+    "terraform modules",
+    "configuration management",
+    "provisioning"
+   ],
+   "example_repos": [
+    "hashicorp/terraform",
+    "opentofu/opentofu",
+    "pulumi/pulumi",
+    "ansible/ansible",
+    "crossplane/crossplane",
+    "hashicorp/packer",
+    "hashicorp/vagrant",
+    "gruntwork-io/terragrunt",
+    "aws/aws-cdk",
+    "hashicorp/nomad",
+    "saltstack/salt",
+    "infracost/infracost"
+   ]
+  },
+  {
+   "id": "cicd-gitops",
+   "group": "infra",
+   "icon": "🔁",
+   "name_vi": "CI/CD & GitOps",
+   "name_en": "CI/CD & GitOps",
+   "desc_vi": "Hệ thống tích hợp/triển khai liên tục, GitOps và công cụ build/release pipeline.",
+   "desc_en": "Continuous integration/delivery systems, GitOps and build/release pipeline tooling.",
+   "topics": [
+    "ci-cd",
+    "gitops",
+    "continuous-integration",
+    "continuous-delivery",
+    "github-actions"
+   ],
+   "keywords": [
+    "CI/CD",
+    "GitOps",
+    "pipeline",
+    "deploy automation",
+    "github actions runner"
+   ],
+   "example_repos": [
+    "argoproj/argo-cd",
+    "fluxcd/flux2",
+    "jenkinsci/jenkins",
+    "nektos/act",
+    "dagger/dagger",
+    "tektoncd/pipeline",
+    "woodpecker-ci/woodpecker",
+    "harness/harness",
+    "argoproj/argo-workflows",
+    "goreleaser/goreleaser",
+    "earthly/earthly",
+    "actions/runner"
+   ]
+  },
+  {
+   "id": "observability-monitoring",
+   "group": "infra",
+   "icon": "📈",
+   "name_vi": "Observability & Giám sát",
+   "name_en": "Observability & Monitoring",
+   "desc_vi": "Metrics, log, tracing, cảnh báo và dashboard cho hệ thống và ứng dụng.",
+   "desc_en": "Metrics, logs, tracing, alerting and dashboards for systems and applications.",
+   "topics": [
+    "monitoring",
+    "observability",
+    "prometheus",
+    "grafana",
+    "opentelemetry"
+   ],
+   "keywords": [
+    "monitoring",
+    "observability",
+    "logging",
+    "tracing",
+    "uptime monitor",
+    "APM"
+   ],
+   "example_repos": [
+    "prometheus/prometheus",
+    "grafana/grafana",
+    "open-telemetry/opentelemetry-collector",
+    "grafana/loki",
+    "jaegertracing/jaeger",
+    "netdata/netdata",
+    "louislam/uptime-kuma",
+    "SigNoz/signoz",
+    "getsentry/sentry",
+    "VictoriaMetrics/VictoriaMetrics",
+    "vectordotdev/vector",
+    "fluent/fluent-bit"
+   ]
+  },
+  {
+   "id": "networking-proxies-vpn",
+   "group": "infra",
+   "icon": "🌐",
+   "name_vi": "Mạng, Proxy, Web server & VPN",
+   "name_en": "Networking, Proxies, Web Servers & VPN",
+   "desc_vi": "Web server, reverse proxy, API gateway, service mesh, tunnel, VPN và công cụ mạng.",
+   "desc_en": "Web servers, reverse proxies, API gateways, service meshes, tunnels, VPNs and networking tools.",
+   "topics": [
+    "proxy",
+    "reverse-proxy",
+    "vpn",
+    "web-server",
+    "networking"
+   ],
+   "keywords": [
+    "reverse proxy",
+    "web server",
+    "API gateway",
+    "service mesh",
+    "VPN",
+    "tunnel",
+    "ngrok alternative"
+   ],
+   "example_repos": [
+    "nginx/nginx",
+    "caddyserver/caddy",
+    "traefik/traefik",
+    "envoyproxy/envoy",
+    "haproxy/haproxy",
+    "Kong/kong",
+    "apache/apisix",
+    "fatedier/frp",
+    "tailscale/tailscale",
+    "juanfont/headscale",
+    "istio/istio",
+    "cilium/cilium"
+   ]
+  },
+  {
+   "id": "cloud-paas-serverless",
+   "group": "infra",
+   "icon": "🌤️",
+   "name_vi": "Cloud, PaaS & Serverless tự host",
+   "name_en": "Cloud, PaaS & Serverless",
+   "desc_vi": "Backend-as-a-service, PaaS tự host (thay thế Heroku/Vercel/Firebase), serverless và cloud mô phỏng.",
+   "desc_en": "Backend-as-a-service, self-hosted PaaS (Heroku/Vercel/Firebase alternatives), serverless and local cloud emulators.",
+   "topics": [
+    "paas",
+    "serverless",
+    "baas",
+    "self-hosted",
+    "cloud"
+   ],
+   "keywords": [
+    "backend as a service",
+    "firebase alternative",
+    "heroku alternative",
+    "self hosted PaaS",
+    "serverless functions",
+    "localstack"
+   ],
+   "example_repos": [
+    "supabase/supabase",
+    "appwrite/appwrite",
+    "pocketbase/pocketbase",
+    "coollabsio/coolify",
+    "dokku/dokku",
+    "Dokploy/dokploy",
+    "caprover/caprover",
+    "openfaas/faas",
+    "knative/serving",
+    "localstack/localstack",
+    "serverless/serverless",
+    "nhost/nhost"
+   ]
+  },
+  {
+   "id": "terminal-shell-cli",
+   "group": "infra",
+   "icon": "⌨️",
+   "name_vi": "Terminal, Shell & CLI",
+   "name_en": "Terminal, Shell & CLI Tools",
+   "desc_vi": "Shell, trình giả lập terminal, multiplexer và các công cụ dòng lệnh hiện đại thay thế lệnh Unix cổ điển.",
+   "desc_en": "Shells, terminal emulators, multiplexers and modern command-line tools that replace classic Unix commands.",
+   "topics": [
+    "cli",
+    "terminal",
+    "shell",
+    "zsh",
+    "command-line"
+   ],
+   "keywords": [
+    "terminal emulator",
+    "shell prompt",
+    "fuzzy finder",
+    "modern unix tools",
+    "tmux",
+    "CLI tool"
+   ],
+   "example_repos": [
+    "ohmyzsh/ohmyzsh",
+    "junegunn/fzf",
+    "BurntSushi/ripgrep",
+    "sharkdp/bat",
+    "starship/starship",
+    "tmux/tmux",
+    "sharkdp/fd",
+    "ajeetdsouza/zoxide",
+    "jqlang/jq",
+    "nushell/nushell",
+    "alacritty/alacritty",
+    "aristocratos/btop",
+    "wez/wezterm",
+    "atuinsh/atuin"
+   ]
+  },
+  {
+   "id": "security-offensive",
+   "group": "security",
+   "icon": "🗡️",
+   "name_vi": "Pentest & Bảo mật tấn công",
+   "name_en": "Pentesting & Offensive Security",
+   "desc_vi": "Công cụ kiểm thử xâm nhập, quét lỗ hổng, red team, reverse engineering và bộ sưu tập payload.",
+   "desc_en": "Penetration-testing, vulnerability scanning, red-team, reverse-engineering tools and payload collections.",
+   "topics": [
+    "security",
+    "pentesting",
+    "hacking",
+    "vulnerability-scanner",
+    "reverse-engineering"
+   ],
+   "keywords": [
+    "penetration testing",
+    "vulnerability scanner",
+    "red team",
+    "exploit",
+    "reverse engineering",
+    "CTF"
+   ],
+   "example_repos": [
+    "rapid7/metasploit-framework",
+    "projectdiscovery/nuclei",
+    "sqlmapproject/sqlmap",
+    "nmap/nmap",
+    "swisskyrepo/PayloadsAllTheThings",
+    "danielmiessler/SecLists",
+    "hashcat/hashcat",
+    "NationalSecurityAgency/ghidra",
+    "BishopFox/sliver",
+    "ffuf/ffuf",
+    "frida/frida",
+    "projectdiscovery/subfinder"
+   ]
+  },
+  {
+   "id": "security-defensive-devsecops",
+   "group": "security",
+   "icon": "🛡️",
+   "name_vi": "Bảo mật phòng thủ & DevSecOps",
+   "name_en": "Defensive Security & DevSecOps",
+   "desc_vi": "Quét lỗ hổng trong code/container/IaC, phát hiện bí mật rò rỉ, runtime security, SIEM và quản lý secret.",
+   "desc_en": "Code/container/IaC scanning, secret detection, runtime security, SIEM and secrets management.",
+   "topics": [
+    "devsecops",
+    "security-tools",
+    "sast",
+    "secrets-management",
+    "intrusion-detection"
+   ],
+   "keywords": [
+    "vulnerability scanning",
+    "SAST",
+    "secret scanning",
+    "runtime security",
+    "SIEM",
+    "secrets manager",
+    "supply chain security"
+   ],
+   "example_repos": [
+    "aquasecurity/trivy",
+    "semgrep/semgrep",
+    "gitleaks/gitleaks",
+    "trufflesecurity/trufflehog",
+    "falcosecurity/falco",
+    "wazuh/wazuh",
+    "crowdsecurity/crowdsec",
+    "hashicorp/vault",
+    "osquery/osquery",
+    "sigstore/cosign",
+    "bridgecrewio/checkov",
+    "zaproxy/zaproxy"
+   ]
+  },
+  {
+   "id": "auth-identity-access",
+   "group": "security",
+   "icon": "🔐",
+   "name_vi": "Xác thực, Định danh & Phân quyền",
+   "name_en": "Auth, Identity & Access",
+   "desc_vi": "Máy chủ identity, SSO/OAuth/OIDC, thư viện xác thực và hệ thống phân quyền.",
+   "desc_en": "Identity servers, SSO/OAuth/OIDC, authentication libraries and authorization engines.",
+   "topics": [
+    "authentication",
+    "authorization",
+    "oauth2",
+    "identity",
+    "sso"
+   ],
+   "keywords": [
+    "identity provider",
+    "SSO",
+    "OAuth",
+    "authentication library",
+    "authorization",
+    "RBAC"
+   ],
+   "example_repos": [
+    "keycloak/keycloak",
+    "goauthentik/authentik",
+    "ory/kratos",
+    "zitadel/zitadel",
+    "supertokens/supertokens-core",
+    "nextauthjs/next-auth",
+    "casbin/casbin",
+    "authelia/authelia",
+    "casdoor/casdoor",
+    "logto-io/logto",
+    "better-auth/better-auth",
+    "openfga/openfga"
+   ]
+  },
+  {
+   "id": "relational-databases",
+   "group": "data",
+   "icon": "🐘",
+   "name_vi": "Cơ sở dữ liệu quan hệ & NewSQL",
+   "name_en": "Relational Databases & NewSQL",
+   "desc_vi": "PostgreSQL, MySQL, SQLite và các CSDL quan hệ phân tán thế hệ mới.",
+   "desc_en": "PostgreSQL, MySQL, SQLite and the new generation of distributed relational databases.",
+   "topics": [
+    "postgresql",
+    "mysql",
+    "sql",
+    "database",
+    "distributed-database"
+   ],
+   "keywords": [
+    "relational database",
+    "SQL database",
+    "distributed SQL",
+    "postgres extension",
+    "embedded database"
+   ],
+   "example_repos": [
+    "postgres/postgres",
+    "mysql/mysql-server",
+    "MariaDB/server",
+    "sqlite/sqlite",
+    "cockroachdb/cockroach",
+    "pingcap/tidb",
+    "yugabyte/yugabyte-db",
+    "neondatabase/neon",
+    "tursodatabase/libsql",
+    "vitessio/vitess",
+    "timescale/timescaledb",
+    "citusdata/citus"
+   ]
+  },
+  {
+   "id": "nosql-databases",
+   "group": "data",
+   "icon": "🍃",
+   "name_vi": "NoSQL, Key-value, Graph & Time-series",
+   "name_en": "NoSQL, Key-value, Graph & Time-series",
+   "desc_vi": "Kho dữ liệu document, key-value, đồ thị, time-series và embedded không quan hệ.",
+   "desc_en": "Document, key-value, graph, time-series and embedded non-relational stores.",
+   "topics": [
+    "nosql",
+    "redis",
+    "mongodb",
+    "key-value",
+    "graph-database"
+   ],
+   "keywords": [
+    "NoSQL database",
+    "key value store",
+    "document database",
+    "graph database",
+    "time series database",
+    "in-memory cache"
+   ],
+   "example_repos": [
+    "redis/redis",
+    "valkey-io/valkey",
+    "mongodb/mongo",
+    "apache/cassandra",
+    "scylladb/scylladb",
+    "etcd-io/etcd",
+    "dragonflydb/dragonfly",
+    "facebook/rocksdb",
+    "neo4j/neo4j",
+    "surrealdb/surrealdb",
+    "influxdata/influxdb",
+    "arangodb/arangodb"
+   ]
+  },
+  {
+   "id": "data-engineering-streaming",
+   "group": "data",
+   "icon": "🚰",
+   "name_vi": "Data Engineering, ETL & Streaming",
+   "name_en": "Data Engineering, ETL & Streaming",
+   "desc_vi": "Điều phối pipeline, xử lý dữ liệu lớn, streaming, message queue và CDC.",
+   "desc_en": "Pipeline orchestration, big-data processing, streaming, message queues and change-data-capture.",
+   "topics": [
+    "data-engineering",
+    "apache-spark",
+    "kafka",
+    "etl",
+    "stream-processing"
+   ],
+   "keywords": [
+    "data pipeline",
+    "workflow orchestration",
+    "stream processing",
+    "message queue",
+    "ETL",
+    "big data"
+   ],
+   "example_repos": [
+    "apache/spark",
+    "apache/kafka",
+    "apache/flink",
+    "apache/airflow",
+    "dagster-io/dagster",
+    "PrefectHQ/prefect",
+    "apache/pulsar",
+    "nats-io/nats-server",
+    "rabbitmq/rabbitmq-server",
+    "debezium/debezium",
+    "airbytehq/airbyte",
+    "redpanda-data/redpanda"
+   ]
+  },
+  {
+   "id": "analytics-bi-warehouse",
+   "group": "data",
+   "icon": "📉",
+   "name_vi": "Phân tích, BI & Data Warehouse",
+   "name_en": "Analytics, BI & Data Warehouse",
+   "desc_vi": "CSDL phân tích OLAP, lakehouse, dbt và công cụ BI/dashboard mã nguồn mở.",
+   "desc_en": "OLAP analytical databases, lakehouse formats, dbt and open-source BI/dashboard tools.",
+   "topics": [
+    "olap",
+    "business-intelligence",
+    "data-warehouse",
+    "analytics",
+    "dashboard"
+   ],
+   "keywords": [
+    "OLAP database",
+    "BI tool",
+    "data warehouse",
+    "lakehouse",
+    "dbt",
+    "dashboard",
+    "analytics database"
+   ],
+   "example_repos": [
+    "ClickHouse/ClickHouse",
+    "duckdb/duckdb",
+    "apache/superset",
+    "metabase/metabase",
+    "apache/doris",
+    "StarRocks/starrocks",
+    "trinodb/trino",
+    "dbt-labs/dbt-core",
+    "apache/iceberg",
+    "delta-io/delta",
+    "getredash/redash",
+    "cube-js/cube"
+   ]
+  },
+  {
+   "id": "data-science-notebooks",
+   "group": "data",
+   "icon": "🔬",
+   "name_vi": "Data Science, Notebook & Data App",
+   "name_en": "Data Science, Notebooks & Data Apps",
+   "desc_vi": "Thư viện phân tích dữ liệu, notebook, trực quan hoá và framework dựng data app bằng Python.",
+   "desc_en": "Data-analysis libraries, notebooks, visualisation and Python frameworks for building data apps.",
+   "topics": [
+    "data-science",
+    "pandas",
+    "jupyter",
+    "data-visualization",
+    "python"
+   ],
+   "keywords": [
+    "dataframe",
+    "jupyter notebook",
+    "data app",
+    "plotting library",
+    "scientific computing"
+   ],
+   "example_repos": [
+    "pandas-dev/pandas",
+    "numpy/numpy",
+    "pola-rs/polars",
+    "jupyterlab/jupyterlab",
+    "streamlit/streamlit",
+    "gradio-app/gradio",
+    "matplotlib/matplotlib",
+    "plotly/plotly.py",
+    "scipy/scipy",
+    "marimo-team/marimo",
+    "dask/dask",
+    "mwaskom/seaborn"
+   ]
+  },
+  {
+   "id": "search-engines",
+   "group": "data",
+   "icon": "🔎",
+   "name_vi": "Search Engine & Full-text search",
+   "name_en": "Search Engines & Full-text Search",
+   "desc_vi": "Máy chủ tìm kiếm, thư viện full-text và tìm kiếm phía client.",
+   "desc_en": "Search servers, full-text libraries and client-side search.",
+   "topics": [
+    "search-engine",
+    "full-text-search",
+    "elasticsearch",
+    "search",
+    "typesense"
+   ],
+   "keywords": [
+    "search engine",
+    "full text search",
+    "instant search",
+    "algolia alternative",
+    "search library"
+   ],
+   "example_repos": [
+    "elastic/elasticsearch",
+    "meilisearch/meilisearch",
+    "typesense/typesense",
+    "opensearch-project/OpenSearch",
+    "apache/lucene",
+    "apache/solr",
+    "quickwit-oss/tantivy",
+    "valeriansaliou/sonic",
+    "manticoresoftware/manticoresearch",
+    "vespa-engine/vespa",
+    "krisk/Fuse",
+    "CloudCannon/pagefind"
+   ]
+  },
+  {
+   "id": "orm-database-tools",
+   "group": "data",
+   "icon": "🧮",
+   "name_vi": "ORM, Migration & Công cụ quản trị DB",
+   "name_en": "ORMs, Migrations & Database Tools",
+   "desc_vi": "ORM/query builder, công cụ migration, GUI quản trị và thiết kế schema CSDL.",
+   "desc_en": "ORMs/query builders, migration tools, database admin GUIs and schema design tools.",
+   "topics": [
+    "orm",
+    "database-migrations",
+    "sql",
+    "database-gui",
+    "query-builder"
+   ],
+   "keywords": [
+    "ORM",
+    "query builder",
+    "database migrations",
+    "database client GUI",
+    "schema design"
+   ],
+   "example_repos": [
+    "prisma/prisma",
+    "drizzle-team/drizzle-orm",
+    "typeorm/typeorm",
+    "sqlalchemy/sqlalchemy",
+    "go-gorm/gorm",
+    "sqlc-dev/sqlc",
+    "diesel-rs/diesel",
+    "dbeaver/dbeaver",
+    "beekeeper-studio/beekeeper-studio",
+    "flyway/flyway",
+    "liquibase/liquibase",
+    "ariga/atlas"
+   ]
+  },
+  {
+   "id": "programming-languages",
+   "group": "systems",
+   "icon": "💬",
+   "name_vi": "Ngôn ngữ lập trình & Runtime",
+   "name_en": "Programming Languages & Runtimes",
+   "desc_vi": "Trình biên dịch, interpreter và runtime của các ngôn ngữ lập trình mã nguồn mở.",
+   "desc_en": "Compilers, interpreters and runtimes of open-source programming languages.",
+   "topics": [
+    "programming-language",
+    "compiler",
+    "language",
+    "interpreter",
+    "runtime"
+   ],
+   "keywords": [
+    "programming language",
+    "compiler",
+    "language runtime",
+    "new language",
+    "interpreter"
+   ],
+   "example_repos": [
+    "rust-lang/rust",
+    "golang/go",
+    "python/cpython",
+    "microsoft/TypeScript",
+    "swiftlang/swift",
+    "JetBrains/kotlin",
+    "ziglang/zig",
+    "denoland/deno",
+    "nodejs/node",
+    "JuliaLang/julia",
+    "elixir-lang/elixir",
+    "gleam-lang/gleam",
+    "nim-lang/Nim",
+    "modular/mojo"
+   ]
+  },
+  {
+   "id": "operating-systems",
+   "group": "systems",
+   "icon": "🐧",
+   "name_vi": "Hệ điều hành & Kernel",
+   "name_en": "Operating Systems & Kernels",
+   "desc_vi": "Kernel, hệ điều hành mã nguồn mở, distro và các dự án OS hobby/giáo dục.",
+   "desc_en": "Kernels, open-source operating systems, distributions and hobby/educational OS projects.",
+   "topics": [
+    "operating-system",
+    "kernel",
+    "linux",
+    "osdev",
+    "os"
+   ],
+   "keywords": [
+    "operating system",
+    "kernel",
+    "linux distro",
+    "hobby OS",
+    "RTOS",
+    "microkernel"
+   ],
+   "example_repos": [
+    "torvalds/linux",
+    "SerenityOS/serenity",
+    "redox-os/redox",
+    "NixOS/nixpkgs",
+    "freebsd/freebsd-src",
+    "reactos/reactos",
+    "zephyrproject-rtos/zephyr",
+    "FreeRTOS/FreeRTOS",
+    "seL4/seL4",
+    "mit-pdos/xv6-public",
+    "phil-opp/blog_os",
+    "cfenollosa/os-tutorial"
+   ]
+  },
+  {
+   "id": "systems-programming-wasm",
+   "group": "systems",
+   "icon": "🔩",
+   "name_vi": "Lập trình hệ thống, Async & WebAssembly",
+   "name_en": "Systems Programming, Async & WebAssembly",
+   "desc_vi": "Thư viện nền tảng hiệu năng cao (async runtime, serialization, nén, allocator) và runtime WebAssembly.",
+   "desc_en": "High-performance foundation libraries (async runtimes, serialization, compression, allocators) and WebAssembly runtimes.",
+   "topics": [
+    "systems-programming",
+    "webassembly",
+    "async",
+    "serialization",
+    "high-performance"
+   ],
+   "keywords": [
+    "async runtime",
+    "serialization",
+    "compression library",
+    "WebAssembly runtime",
+    "memory allocator",
+    "C++ library"
+   ],
+   "example_repos": [
+    "tokio-rs/tokio",
+    "libuv/libuv",
+    "bytecodealliance/wasmtime",
+    "wasmerio/wasmer",
+    "protocolbuffers/protobuf",
+    "facebook/zstd",
+    "nlohmann/json",
+    "simdjson/simdjson",
+    "fmtlib/fmt",
+    "microsoft/mimalloc",
+    "abseil/abseil-cpp",
+    "emscripten-core/emscripten"
+   ]
+  },
+  {
+   "id": "embedded-iot-robotics",
+   "group": "systems",
+   "icon": "🔧",
+   "name_vi": "Nhúng, IoT & Robotics",
+   "name_en": "Embedded, IoT & Robotics",
+   "desc_vi": "Firmware, nền tảng vi điều khiển, MQTT, ROS, drone, máy in 3D và dự án phần cứng mở.",
+   "desc_en": "Firmware, microcontroller platforms, MQTT, ROS, drones, 3D printers and open-hardware projects.",
+   "topics": [
+    "embedded",
+    "iot",
+    "arduino",
+    "esp32",
+    "robotics"
+   ],
+   "keywords": [
+    "embedded firmware",
+    "microcontroller",
+    "MQTT broker",
+    "ROS",
+    "drone firmware",
+    "3D printer firmware",
+    "home automation hardware"
+   ],
+   "example_repos": [
+    "arduino/Arduino",
+    "platformio/platformio-core",
+    "esphome/esphome",
+    "arendst/Tasmota",
+    "espressif/esp-idf",
+    "micropython/micropython",
+    "ros2/ros2",
+    "PX4/PX4-Autopilot",
+    "ArduPilot/ardupilot",
+    "Klipper3d/klipper",
+    "eclipse-mosquitto/mosquitto",
+    "qmk/qmk_firmware",
+    "embassy-rs/embassy",
+    "meshtastic/firmware"
+   ]
+  },
+  {
+   "id": "game-engines-dev",
+   "group": "games-graphics",
+   "icon": "🕹️",
+   "name_vi": "Game Engine & Phát triển game",
+   "name_en": "Game Engines & Game Development",
+   "desc_vi": "Engine, framework và thư viện đồ hoạ/âm thanh/mạng để làm game 2D, 3D và web.",
+   "desc_en": "Engines, frameworks and graphics/audio/netcode libraries for 2D, 3D and web games.",
+   "topics": [
+    "game-engine",
+    "gamedev",
+    "game-development",
+    "godot",
+    "bevy"
+   ],
+   "keywords": [
+    "game engine",
+    "2D game framework",
+    "3D engine",
+    "game dev library",
+    "multiplayer game server"
+   ],
+   "example_repos": [
+    "godotengine/godot",
+    "bevyengine/bevy",
+    "phaserjs/phaser",
+    "raysan5/raylib",
+    "libsdl-org/SDL",
+    "cocos2d/cocos2d-x",
+    "defold/defold",
+    "love2d/love",
+    "MonoGame/MonoGame",
+    "libgdx/libgdx",
+    "o3de/o3de",
+    "hajimehoshi/ebiten"
+   ]
+  },
+  {
+   "id": "open-source-games-emulators",
+   "group": "games-graphics",
+   "icon": "👾",
+   "name_vi": "Game mã nguồn mở & Giả lập",
+   "name_en": "Open-source Games & Emulators",
+   "desc_vi": "Game hoàn chỉnh mã nguồn mở và trình giả lập máy chơi game/máy tính cổ điển.",
+   "desc_en": "Complete open-source games and emulators for consoles and classic computers.",
+   "topics": [
+    "game",
+    "emulator",
+    "open-source-game",
+    "retro-gaming",
+    "roguelike"
+   ],
+   "keywords": [
+    "open source game",
+    "emulator",
+    "retro",
+    "roguelike",
+    "sandbox game",
+    "clone"
+   ],
+   "example_repos": [
+    "minetest/minetest",
+    "OpenRA/OpenRA",
+    "OpenTTD/OpenTTD",
+    "Anuken/Mindustry",
+    "veloren/veloren",
+    "0ad/0ad",
+    "dolphin-emu/dolphin",
+    "RPCS3/rpcs3",
+    "PCSX2/pcsx2",
+    "libretro/RetroArch",
+    "scummvm/scummvm",
+    "OpenMW/openmw",
+    "CleverRaven/Cataclysm-DDA",
+    "wesnoth/wesnoth"
+   ]
+  },
+  {
+   "id": "design-icons-fonts",
+   "group": "games-graphics",
+   "icon": "🖌️",
+   "name_vi": "Thiết kế, Icon & Font",
+   "name_en": "Design Tools, Icons & Fonts",
+   "desc_vi": "Công cụ thiết kế mã nguồn mở, bộ icon, font lập trình và tài nguyên UI/UX.",
+   "desc_en": "Open-source design tools, icon sets, programming fonts and UI/UX resources.",
+   "topics": [
+    "design",
+    "icons",
+    "fonts",
+    "ui-design",
+    "svg-icons"
+   ],
+   "keywords": [
+    "design tool",
+    "figma alternative",
+    "icon set",
+    "programming font",
+    "nerd fonts",
+    "UI resources"
+   ],
+   "example_repos": [
+    "penpot/penpot",
+    "tldraw/tldraw",
+    "lucide-icons/lucide",
+    "FortAwesome/Font-Awesome",
+    "tabler/tabler-icons",
+    "simple-icons/simple-icons",
+    "iconify/iconify",
+    "ryanoasis/nerd-fonts",
+    "tonsky/FiraCode",
+    "rsms/inter",
+    "JetBrains/JetBrainsMono",
+    "bradtraversy/design-resources-for-developers"
+   ]
+  },
+  {
+   "id": "blockchain-nodes-protocols",
+   "group": "blockchain",
+   "icon": "🪙",
+   "name_vi": "Blockchain: Node & Giao thức",
+   "name_en": "Blockchain Nodes & Protocols",
+   "desc_vi": "Mã nguồn các blockchain, client node, giao thức đồng thuận và lưu trữ phi tập trung.",
+   "desc_en": "Blockchain implementations, node clients, consensus protocols and decentralised storage.",
+   "topics": [
+    "blockchain",
+    "bitcoin",
+    "ethereum",
+    "cryptocurrency",
+    "consensus"
+   ],
+   "keywords": [
+    "blockchain node",
+    "ethereum client",
+    "layer 1",
+    "consensus",
+    "decentralized storage"
+   ],
+   "example_repos": [
+    "bitcoin/bitcoin",
+    "ethereum/go-ethereum",
+    "solana-labs/solana",
+    "paritytech/polkadot-sdk",
+    "cosmos/cosmos-sdk",
+    "paradigmxyz/reth",
+    "sigp/lighthouse",
+    "ipfs/kubo",
+    "monero-project/monero",
+    "MystenLabs/sui",
+    "aptos-labs/aptos-core",
+    "ava-labs/avalanchego"
+   ]
+  },
+  {
+   "id": "web3-smart-contract-tooling",
+   "group": "blockchain",
+   "icon": "📜",
+   "name_vi": "Smart contract & Công cụ Web3",
+   "name_en": "Smart Contracts & Web3 Tooling",
+   "desc_vi": "Ngôn ngữ, framework phát triển và kiểm thử smart contract, thư viện client, ví và dApp mẫu.",
+   "desc_en": "Smart-contract languages, development/testing frameworks, client libraries, wallets and sample dApps.",
+   "topics": [
+    "solidity",
+    "smart-contracts",
+    "web3",
+    "ethereum",
+    "dapp"
+   ],
+   "keywords": [
+    "smart contract framework",
+    "solidity",
+    "web3 library",
+    "wallet",
+    "dapp",
+    "contract security"
+   ],
+   "example_repos": [
+    "foundry-rs/foundry",
+    "NomicFoundation/hardhat",
+    "OpenZeppelin/openzeppelin-contracts",
+    "ethers-io/ethers.js",
+    "wevm/viem",
+    "wevm/wagmi",
+    "ethereum/solidity",
+    "coral-xyz/anchor",
+    "scaffold-eth/scaffold-eth-2",
+    "crytic/slither",
+    "MetaMask/metamask-extension",
+    "web3/web3.js"
+   ]
+  },
+  {
+   "id": "developer-roadmaps-guides",
+   "group": "learning",
+   "icon": "🗺️",
+   "name_vi": "Roadmap & Cẩm nang lập trình viên",
+   "name_en": "Developer Roadmaps & Guides",
+   "desc_vi": "Lộ trình học, cheat sheet, style guide và cẩm nang thực hành cho lập trình viên.",
+   "desc_en": "Learning roadmaps, cheat sheets, style guides and practical handbooks for developers.",
+   "topics": [
+    "roadmap",
+    "cheatsheet",
+    "guide",
+    "learning",
+    "best-practices"
+   ],
+   "keywords": [
+    "developer roadmap",
+    "cheat sheet",
+    "style guide",
+    "best practices",
+    "learning path"
+   ],
+   "example_repos": [
+    "kamranahmedse/developer-roadmap",
+    "jlevy/the-art-of-command-line",
+    "airbnb/javascript",
+    "trimstray/the-book-of-secret-knowledge",
+    "Chalarangelo/30-seconds-of-code",
+    "LeCoupa/awesome-cheatsheets",
+    "ryanmcdermott/clean-code-javascript",
+    "getify/You-Dont-Know-JS",
+    "goldbergyoni/nodebestpractices",
+    "chubin/cheat.sh",
+    "google/styleguide",
+    "denysdovhan/wtfjs"
+   ]
+  },
+  {
+   "id": "free-books-courses",
+   "group": "learning",
+   "icon": "📘",
+   "name_vi": "Sách & Khoá học miễn phí",
+   "name_en": "Free Books & Courses",
+   "desc_vi": "Sách, khoá học, chương trình CS và bài giảng video miễn phí để tự học khoa học máy tính.",
+   "desc_en": "Free books, courses, CS curricula and video lectures for self-study in computer science.",
+   "topics": [
+    "books",
+    "course",
+    "curriculum",
+    "computer-science",
+    "education"
+   ],
+   "keywords": [
+    "free programming books",
+    "computer science curriculum",
+    "free courses",
+    "university lectures",
+    "self-taught"
+   ],
+   "example_repos": [
+    "EbookFoundation/free-programming-books",
+    "ossu/computer-science",
+    "Developer-Y/cs-video-courses",
+    "freeCodeCamp/freeCodeCamp",
+    "microsoft/Web-Dev-For-Beginners",
+    "microsoft/Data-Science-For-Beginners",
+    "prakhar1989/awesome-courses",
+    "papers-we-love/papers-we-love",
+    "jwasham/computer-science-flash-cards",
+    "TheAlgorithms/Python",
+    "ForrestKnight/open-source-cs",
+    "Developer-Y/math-science-video-lectures"
+   ]
+  },
+  {
+   "id": "interview-prep-algorithms",
+   "group": "learning",
+   "icon": "🧩",
+   "name_vi": "Phỏng vấn, Thuật toán & System Design",
+   "name_en": "Interview Prep, Algorithms & System Design",
+   "desc_vi": "Tài liệu luyện phỏng vấn, thuật toán & cấu trúc dữ liệu, LeetCode và thiết kế hệ thống.",
+   "desc_en": "Interview preparation, algorithms & data structures, LeetCode and system-design material.",
+   "topics": [
+    "interview",
+    "algorithms",
+    "data-structures",
+    "system-design",
+    "leetcode"
+   ],
+   "keywords": [
+    "coding interview",
+    "system design interview",
+    "algorithms",
+    "data structures",
+    "leetcode solutions"
+   ],
+   "example_repos": [
+    "jwasham/coding-interview-university",
+    "donnemartin/system-design-primer",
+    "yangshun/tech-interview-handbook",
+    "trekhleb/javascript-algorithms",
+    "krahets/hello-algo",
+    "ByteByteGoHq/system-design-101",
+    "labuladong/fucking-algorithm",
+    "TheAlgorithms/Java",
+    "yangshun/front-end-interview-handbook",
+    "MisterBooo/LeetCodeAnimation",
+    "DopplerHQ/awesome-interview-questions",
+    "cp-algorithms/cp-algorithms"
+   ]
+  },
+  {
+   "id": "project-based-learning",
+   "group": "learning",
+   "icon": "🛠️",
+   "name_vi": "Học qua dự án & Ý tưởng cho người mới",
+   "name_en": "Project-based Learning & Beginner Projects",
+   "desc_vi": "Hướng dẫn tự xây dựng công cụ từ đầu, danh sách ý tưởng dự án và ứng dụng mẫu để thực hành.",
+   "desc_en": "Build-it-yourself tutorials, project-idea lists and reference example apps for hands-on practice.",
+   "topics": [
+    "learning-by-doing",
+    "tutorial",
+    "projects",
+    "beginner",
+    "examples"
+   ],
+   "keywords": [
+    "build your own",
+    "project ideas",
+    "beginner projects",
+    "example app",
+    "learn by building",
+    "first contribution"
+   ],
+   "example_repos": [
+    "codecrafters-io/build-your-own-x",
+    "practical-tutorials/project-based-learning",
+    "florinpop17/app-ideas",
+    "gothinkster/realworld",
+    "wesbos/JavaScript30",
+    "firstcontributions/first-contributions",
+    "Asabeneh/30-Days-Of-JavaScript",
+    "Asabeneh/30-Days-Of-Python",
+    "MunGell/awesome-for-beginners",
+    "tuvtran/project-based-learning",
+    "Python-World/python-mini-projects",
+    "karan/Projects"
+   ]
+  },
+  {
+   "id": "awesome-lists",
+   "group": "learning",
+   "icon": "✨",
+   "name_vi": "Awesome Lists & Tài nguyên tổng hợp",
+   "name_en": "Awesome Lists & Curated Resources",
+   "desc_vi": "Các danh sách awesome-* và bộ sưu tập tài nguyên được cộng đồng tuyển chọn theo chủ đề.",
+   "desc_en": "awesome-* lists and community-curated resource collections by topic.",
+   "topics": [
+    "awesome",
+    "awesome-list",
+    "lists",
+    "resources",
+    "curated-list"
+   ],
+   "keywords": [
+    "awesome list",
+    "curated list",
+    "resources",
+    "free for developers",
+    "public APIs"
+   ],
+   "example_repos": [
+    "sindresorhus/awesome",
+    "public-apis/public-apis",
+    "ripienaar/free-for-dev",
+    "vinta/awesome-python",
+    "avelino/awesome-go",
+    "rust-unofficial/awesome-rust",
+    "sindresorhus/awesome-nodejs",
+    "enaqx/awesome-react",
+    "vuejs/awesome-vue",
+    "fffaraz/awesome-cpp",
+    "josephmisiti/awesome-machine-learning",
+    "veggiemonk/awesome-docker",
+    "agarrharr/awesome-cli-apps",
+    "Hack-with-Github/Awesome-Hacking"
+   ]
+  },
+  {
+   "id": "vietnam-dev-community",
+   "group": "learning",
+   "icon": "🇻🇳",
+   "name_vi": "Cộng đồng lập trình viên Việt Nam",
+   "name_en": "Vietnamese Developer Community",
+   "desc_vi": "Dự án mã nguồn mở nổi bật do lập trình viên Việt Nam xây dựng, NLP tiếng Việt và tài liệu học bằng tiếng Việt.",
+   "desc_en": "Notable open-source projects built by Vietnamese developers, Vietnamese-language NLP and learning material in Vietnamese.",
+   "topics": [
+    "vietnamese",
+    "vietnam",
+    "vietnamese-nlp",
+    "vietnamese-language",
+    "tieng-viet"
+   ],
+   "keywords": [
+    "vietnamese developer",
+    "vietnam open source",
+    "tiếng việt",
+    "vietnamese nlp",
+    "lập trình viên việt nam",
+    "xử lý tiếng việt"
+   ],
+   "example_repos": [
+    "thangchung/awesome-dotnet-core",
+    "phuocng/html-dom",
+    "phuocng/csslayout",
+    "undertheseanlp/underthesea",
+    "vncorenlp/VnCoreNLP",
+    "VinAIResearch/PhoBERT",
+    "vietanhdev/anylabeling",
+    "tiepvupsu/ebookMLCB",
+    "bangoc123/learn-machine-learning-in-two-months",
+    "ngxson/wllama",
+    "stopwords/vietnamese-stopwords",
+    "ngthanhtrung23/ACM_Notebook_new"
+   ]
+  }
+ ]
+}

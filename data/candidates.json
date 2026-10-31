@@ -1,0 +1,8 @@
+{"ml-frameworks":[
+ {"repo":"tensorflow/tensorflow","why_vi":"Framework ML của Google","why_en":"Google's ML framework","pick":true},
+ {"repo":"pytorch/pytorch","why_vi":"Framework ML phổ biến nhất trong nghiên cứu","why_en":"Most popular research framework"},
+ {"repo":"https://github.com/scikit-learn/scikit-learn","why_vi":"ML cổ điển cho Python","why_en":"Classic ML for Python"},
+ {"repo":"facebookarchive/draft-js","why_vi":"archived test","why_en":"archived test"},
+ {"repo":"this-owner-does-not/exist-xyz","why_vi":"missing test","why_en":"missing test"},
+ {"repo":"keras-team/keras","why_vi":"API cao cấp","why_en":"High-level API"}
+]}

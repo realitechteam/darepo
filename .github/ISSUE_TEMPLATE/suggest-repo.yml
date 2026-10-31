@@ -1,0 +1,41 @@
+name: "💡 Gợi ý repo · Suggest a repo"
+description: "Đề xuất một repository để thêm vào DaRepo · Propose a repository for DaRepo"
+title: "[Suggest] owner/repo"
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn bạn đã đóng góp! Hãy kiểm tra repo chưa có trên DaRepo trước khi gửi.
+        Thanks for contributing! Please check the repo is not already listed on DaRepo.
+  - type: input
+    id: repo
+    attributes:
+      label: "Repository (owner/name)"
+      placeholder: "ví dụ / e.g. vercel/next.js"
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: "Danh mục · Category"
+      description: "Id danh mục trên DaRepo (xem `data/categories.json`), ví dụ `llm-apps-agents`. · Category id on DaRepo."
+      placeholder: "llm-apps-agents"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "Vì sao nên thêm? · Why should it be listed?"
+      description: "1–2 câu: repo này giải quyết gì, vì sao nổi bật. · 1–2 sentences on what it does and why it stands out."
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Kiểm tra · Checklist"
+      options:
+        - label: "Repo còn được duy trì (không archived) · The repo is maintained (not archived)"
+          required: true
+        - label: "Repo chưa có trên DaRepo · The repo is not already on DaRepo"
+          required: true

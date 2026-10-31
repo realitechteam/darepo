@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "🗂 Gợi ý danh mục mới · Suggest a new category"
+    url: https://github.com/realitechteam/darepo/issues/new?title=%5BCategory%5D%20&labels=category
+    about: "Đề xuất thêm/sửa một danh mục · Propose a new or changed category"
