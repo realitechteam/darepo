@@ -1,8 +1,8053 @@
-{"ml-frameworks":[
- {"repo":"tensorflow/tensorflow","why_vi":"Framework ML của Google","why_en":"Google's ML framework","pick":true},
- {"repo":"pytorch/pytorch","why_vi":"Framework ML phổ biến nhất trong nghiên cứu","why_en":"Most popular research framework"},
- {"repo":"https://github.com/scikit-learn/scikit-learn","why_vi":"ML cổ điển cho Python","why_en":"Classic ML for Python"},
- {"repo":"facebookarchive/draft-js","why_vi":"archived test","why_en":"archived test"},
- {"repo":"this-owner-does-not/exist-xyz","why_vi":"missing test","why_en":"missing test"},
- {"repo":"keras-team/keras","why_vi":"API cao cấp","why_en":"High-level API"}
-]}
+{
+ "ml-frameworks": [
+  {
+   "repo": "pytorch/pytorch",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "tensorflow/tensorflow",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "scikit-learn/scikit-learn",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "keras-team/keras",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "jax-ml/jax",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "dmlc/xgboost",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "microsoft/LightGBM",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "PaddlePaddle/Paddle",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "llm-inference-models": [
+  {
+   "repo": "ggml-org/llama.cpp",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ollama/ollama",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vllm-project/vllm",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "huggingface/transformers",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "sgl-project/sglang",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "huggingface/text-generation-inference",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "mlc-ai/mlc-llm",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nomic-ai/gpt4all",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "llm-apps-agents": [
+  {
+   "repo": "langchain-ai/langchain",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "run-llama/llama_index",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "microsoft/autogen",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "crewAIInc/crewAI",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "langgenius/dify",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "open-webui/open-webui",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "lobehub/lobe-chat",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "FlowiseAI/Flowise",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Significant-Gravitas/AutoGPT",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "langchain-ai/langgraph",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "rag-vector-search": [
+  {
+   "repo": "milvus-io/milvus",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "qdrant/qdrant",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "weaviate/weaviate",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "chroma-core/chroma",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "facebookresearch/faiss",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pgvector/pgvector",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Mintplex-Labs/anything-llm",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "deepset-ai/haystack",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "lancedb/lancedb",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "llm-training-finetuning": [
+  {
+   "repo": "unslothai/unsloth",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "huggingface/peft",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "huggingface/trl",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "axolotl-ai-cloud/axolotl",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "hiyouga/LLaMA-Factory",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "deepspeedai/DeepSpeed",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "NVIDIA/Megatron-LM",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "karpathy/nanoGPT",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pytorch/torchtune",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "hpcaitech/ColossalAI",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "ai-coding-agents": [
+  {
+   "repo": "continuedev/continue",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Aider-AI/aider",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "cline/cline",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "All-Hands-AI/OpenHands",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "TabbyML/tabby",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "AntonOsika/gpt-engineer",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "openai/codex",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "google-gemini/gemini-cli",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "block/goose",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "mcp-ai-tooling": [
+  {
+   "repo": "modelcontextprotocol/servers",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "punkpeye/awesome-mcp-servers",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "jlowin/fastmcp",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "modelcontextprotocol/python-sdk",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "github/github-mcp-server",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "langfuse/langfuse",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "confident-ai/deepeval",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "promptfoo/promptfoo",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Portkey-AI/gateway",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "computer-vision": [
+  {
+   "repo": "opencv/opencv",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ultralytics/ultralytics",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "facebookresearch/detectron2",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "open-mmlab/mmdetection",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "facebookresearch/segment-anything",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "roboflow/supervision",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "PaddlePaddle/PaddleOCR",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "albumentations-team/albumentations",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "kornia/kornia",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "google-ai-edge/mediapipe",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "generative-media": [
+  {
+   "repo": "AUTOMATIC1111/stable-diffusion-webui",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "comfyanonymous/ComfyUI",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "huggingface/diffusers",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "lllyasviel/Fooocus",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "invoke-ai/InvokeAI",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "coqui-ai/TTS",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "suno-ai/bark",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "hpcaitech/Open-Sora",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "SWivid/F5-TTS",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "black-forest-labs/flux",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "nlp-speech": [
+  {
+   "repo": "openai/whisper",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "explosion/spaCy",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nltk/nltk",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "SYSTRAN/faster-whisper",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "UKPLab/sentence-transformers",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "facebookresearch/fastText",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "m-bain/whisperX",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "huggingface/tokenizers",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "speechbrain/speechbrain",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "alphacep/vosk-api",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "mlops-serving": [
+  {
+   "repo": "mlflow/mlflow",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ray-project/ray",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "kubeflow/kubeflow",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "iterative/dvc",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "wandb/wandb",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "bentoml/BentoML",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "feast-dev/feast",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "zenml-io/zenml",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Netflix/metaflow",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "triton-inference-server/server",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "ai-learning-resources": [
+  {
+   "repo": "microsoft/ML-For-Beginners",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "mlabonne/llm-course",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "rasbt/LLMs-from-scratch",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "f/prompts.chat",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "dair-ai/Prompt-Engineering-Guide",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "d2l-ai/d2l-en",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "fastai/fastbook",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "microsoft/generative-ai-for-beginners",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ageron/handson-ml3",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "GokuMohandas/Made-With-ML",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "frontend-frameworks": [
+  {
+   "repo": "facebook/react",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vuejs/core",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "angular/angular",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "sveltejs/svelte",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "solidjs/solid",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "preactjs/preact",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "bigskysoftware/htmx",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "alpinejs/alpine",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "QwikDev/qwik",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "lit/lit",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "fullstack-meta-frameworks": [
+  {
+   "repo": "vercel/next.js",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nuxt/nuxt",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "sveltejs/kit",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "remix-run/react-router",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "withastro/astro",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "gatsbyjs/gatsby",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "redwoodjs/graphql",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "TanStack/router",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "analogjs/analog",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "t3-oss/create-t3-app",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "ui-components-css": [
+  {
+   "repo": "tailwindlabs/tailwindcss",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "shadcn-ui/ui",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "mui/material-ui",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ant-design/ant-design",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "twbs/bootstrap",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "chakra-ui/chakra-ui",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "radix-ui/primitives",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "saadeghi/daisyui",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "element-plus/element-plus",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "mantinedev/mantine",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "backend-frameworks": [
+  {
+   "repo": "expressjs/express",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nestjs/nest",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "fastapi/fastapi",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "django/django",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pallets/flask",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "spring-projects/spring-boot",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "gin-gonic/gin",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "laravel/laravel",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "rails/rails",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "honojs/hono",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "tokio-rs/axum",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "dotnet/aspnetcore",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "api-realtime-graphql": [
+  {
+   "repo": "graphql/graphql-js",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "apollographql/apollo-server",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "hasura/graphql-engine",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "grpc/grpc",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "swagger-api/swagger-ui",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "socketio/socket.io",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "trpc/trpc",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "OpenAPITools/openapi-generator",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "centrifugal/centrifugo",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "graphql/graphiql",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "web-build-tooling": [
+  {
+   "repo": "vitejs/vite",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "webpack/webpack",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "evanw/esbuild",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "swc-project/swc",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vercel/turborepo",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nrwl/nx",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pnpm/pnpm",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "oven-sh/bun",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "eslint/eslint",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "prettier/prettier",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "biomejs/biome",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "web-infra-dev/rspack",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "state-data-fetching": [
+  {
+   "repo": "reduxjs/redux",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pmndrs/zustand",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "TanStack/query",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "mobxjs/mobx",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pmndrs/jotai",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vercel/swr",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vuejs/pinia",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "statelyai/xstate",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "reduxjs/redux-toolkit",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pmndrs/valtio",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "static-site-docs": [
+  {
+   "repo": "gohugoio/hugo",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "jekyll/jekyll",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "facebook/docusaurus",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vuejs/vitepress",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "squidfunk/mkdocs-material",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "11ty/eleventy",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "hexojs/hexo",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "docsifyjs/docsify",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "shuding/nextra",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "rust-lang/mdBook",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "web-graphics-animation-charts": [
+  {
+   "repo": "mrdoob/three.js",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "d3/d3",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "chartjs/Chart.js",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "apache/echarts",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "greensock/GSAP",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "motiondivision/motion",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pixijs/pixijs",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "BabylonJS/Babylon.js",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "juliangarnier/anime",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "recharts/recharts",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pmndrs/react-three-fiber",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "excalidraw/excalidraw",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "cms-ecommerce": [
+  {
+   "repo": "strapi/strapi",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "payloadcms/payload",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "directus/directus",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "WordPress/WordPress",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "medusajs/medusa",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "saleor/saleor",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vendure-ecommerce/vendure",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "keystonejs/keystone",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "decaporg/decap-cms",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "bagisto/bagisto",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "woocommerce/woocommerce",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "cross-platform-mobile": [
+  {
+   "repo": "flutter/flutter",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "facebook/react-native",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "expo/expo",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ionic-team/ionic-framework",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ionic-team/capacitor",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "NativeScript/NativeScript",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "dotnet/maui",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "JetBrains/compose-multiplatform",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "lynx-family/lynx",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Solido/awesome-flutter",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "android-dev": [
+  {
+   "repo": "square/retrofit",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "square/okhttp",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "bumptech/glide",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "coil-kt/coil",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "android/architecture-samples",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "square/leakcanary",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "termux/termux-app",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "TeamNewPipe/NewPipe",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "RikkaApps/Shizuku",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "android/nowinandroid",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "InsertKoinIO/koin",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "material-components/material-components-android",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "ios-swift-dev": [
+  {
+   "repo": "Alamofire/Alamofire",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "SnapKit/SnapKit",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pointfreeco/swift-composable-architecture",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "onevcat/Kingfisher",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "realm/SwiftLint",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Moya/Moya",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ReactiveX/RxSwift",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vapor/vapor",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "tuist/tuist",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "airbnb/lottie-ios",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "SDWebImage/SDWebImage",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vsouza/awesome-ios",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "desktop-app-frameworks": [
+  {
+   "repo": "electron/electron",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "tauri-apps/tauri",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "wailsapp/wails",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "flet-dev/flet",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "emilk/egui",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "iced-rs/iced",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "AvaloniaUI/Avalonia",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "slint-ui/slint",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "fyne-io/fyne",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "neutralinojs/neutralinojs",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "gluon-framework/gluon",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "wxWidgets/wxWidgets",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "testing-qa": [
+  {
+   "repo": "microsoft/playwright",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "cypress-io/cypress",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "jestjs/jest",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vitest-dev/vitest",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pytest-dev/pytest",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "SeleniumHQ/selenium",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "grafana/k6",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "testcontainers/testcontainers-java",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "storybookjs/storybook",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "mswjs/msw",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "puppeteer/puppeteer",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "appium/appium",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "code-editors-ide": [
+  {
+   "repo": "microsoft/vscode",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "neovim/neovim",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "zed-industries/zed",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "helix-editor/helix",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vim/vim",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "LazyVim/LazyVim",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "NvChad/NvChad",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "lapce/lapce",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "coder/code-server",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "doomemacs/doomemacs",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "JetBrains/intellij-community",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "VSCodium/vscodium",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "developer-utilities": [
+  {
+   "repo": "hoppscotch/hoppscotch",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "usebruno/bruno",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Kong/insomnia",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "httpie/cli",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "CorentinTh/it-tools",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "gchq/CyberChef",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "DevToys-app/DevToys",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "rustdesk/rustdesk",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "microsoft/PowerToys",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Eugeny/tabby",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ventoy/Ventoy",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "curl/curl",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "git-version-control": [
+  {
+   "repo": "git/git",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "jesseduffield/lazygit",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "go-gitea/gitea",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "cli/cli",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "dandavison/delta",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pre-commit/pre-commit",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "gitbutlerapp/gitbutler",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "semantic-release/semantic-release",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "jj-vcs/jj",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "github/gitignore",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Wilfred/difftastic",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "gogs/gogs",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "productivity-notes-apps": [
+  {
+   "repo": "logseq/logseq",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "laurent22/joplin",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "AppFlowy-IO/AppFlowy",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "toeverything/AFFiNE",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "siyuan-note/siyuan",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "excalidraw/excalidraw",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "jgraph/drawio",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "zadam/trilium",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "anyproto/anytype-ts",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "mattermost/mattermost",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "RocketChat/Rocket.Chat",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "johannesjo/super-productivity",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "self-hosted-services": [
+  {
+   "repo": "awesome-selfhosted/awesome-selfhosted",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nextcloud/server",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "immich-app/immich",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "jellyfin/jellyfin",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "home-assistant/core",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pi-hole/pi-hole",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "dani-garcia/vaultwarden",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "paperless-ngx/paperless-ngx",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "syncthing/syncthing",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "gethomepage/homepage",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "photoprism/photoprism",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "bitwarden/clients",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "automation-lowcode": [
+  {
+   "repo": "n8n-io/n8n",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "node-red/node-red",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "activepieces/activepieces",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "windmill-labs/windmill",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "appsmithorg/appsmith",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ToolJet/ToolJet",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Budibase/budibase",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nocodb/nocodb",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "bram2w/baserow",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "refinedev/refine",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "kestra-io/kestra",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "huginn/huginn",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "multimedia-creative-tools": [
+  {
+   "repo": "FFmpeg/FFmpeg",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "obsproject/obs-studio",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "yt-dlp/yt-dlp",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "mpv-player/mpv",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "videolan/vlc",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "blender/blender",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "GNOME/gimp",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "KDE/krita",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "audacity/audacity",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "HandBrake/HandBrake",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "upscayl/upscayl",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ImageMagick/ImageMagick",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "containers-kubernetes": [
+  {
+   "repo": "kubernetes/kubernetes",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "moby/moby",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "containerd/containerd",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "containers/podman",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "helm/helm",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "k3s-io/k3s",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "derailed/k9s",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "kubernetes-sigs/kind",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "kubernetes/minikube",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "portainer/portainer",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "rancher/rancher",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "docker/compose",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "infrastructure-as-code": [
+  {
+   "repo": "hashicorp/terraform",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "opentofu/opentofu",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pulumi/pulumi",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ansible/ansible",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "crossplane/crossplane",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "hashicorp/packer",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "hashicorp/vagrant",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "gruntwork-io/terragrunt",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "aws/aws-cdk",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "hashicorp/nomad",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "saltstack/salt",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "infracost/infracost",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "cicd-gitops": [
+  {
+   "repo": "argoproj/argo-cd",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "fluxcd/flux2",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "jenkinsci/jenkins",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nektos/act",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "dagger/dagger",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "tektoncd/pipeline",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "woodpecker-ci/woodpecker",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "harness/harness",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "argoproj/argo-workflows",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "goreleaser/goreleaser",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "earthly/earthly",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "actions/runner",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "observability-monitoring": [
+  {
+   "repo": "prometheus/prometheus",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "grafana/grafana",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "open-telemetry/opentelemetry-collector",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "grafana/loki",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "jaegertracing/jaeger",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "netdata/netdata",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "louislam/uptime-kuma",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "SigNoz/signoz",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "getsentry/sentry",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "VictoriaMetrics/VictoriaMetrics",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vectordotdev/vector",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "fluent/fluent-bit",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "networking-proxies-vpn": [
+  {
+   "repo": "nginx/nginx",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "caddyserver/caddy",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "traefik/traefik",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "envoyproxy/envoy",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "haproxy/haproxy",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Kong/kong",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "apache/apisix",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "fatedier/frp",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "tailscale/tailscale",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "juanfont/headscale",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "istio/istio",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "cilium/cilium",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "cloud-paas-serverless": [
+  {
+   "repo": "supabase/supabase",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "appwrite/appwrite",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pocketbase/pocketbase",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "coollabsio/coolify",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "dokku/dokku",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Dokploy/dokploy",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "caprover/caprover",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "openfaas/faas",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "knative/serving",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "localstack/localstack",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "serverless/serverless",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nhost/nhost",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "terminal-shell-cli": [
+  {
+   "repo": "ohmyzsh/ohmyzsh",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "junegunn/fzf",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "BurntSushi/ripgrep",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "sharkdp/bat",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "starship/starship",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "tmux/tmux",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "sharkdp/fd",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ajeetdsouza/zoxide",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "jqlang/jq",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nushell/nushell",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "alacritty/alacritty",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "aristocratos/btop",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "wez/wezterm",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "atuinsh/atuin",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "security-offensive": [
+  {
+   "repo": "rapid7/metasploit-framework",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "projectdiscovery/nuclei",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "sqlmapproject/sqlmap",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nmap/nmap",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "swisskyrepo/PayloadsAllTheThings",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "danielmiessler/SecLists",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "hashcat/hashcat",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "NationalSecurityAgency/ghidra",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "BishopFox/sliver",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ffuf/ffuf",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "frida/frida",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "projectdiscovery/subfinder",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "security-defensive-devsecops": [
+  {
+   "repo": "aquasecurity/trivy",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "semgrep/semgrep",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "gitleaks/gitleaks",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "trufflesecurity/trufflehog",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "falcosecurity/falco",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "wazuh/wazuh",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "crowdsecurity/crowdsec",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "hashicorp/vault",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "osquery/osquery",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "sigstore/cosign",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "bridgecrewio/checkov",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "zaproxy/zaproxy",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "auth-identity-access": [
+  {
+   "repo": "keycloak/keycloak",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "goauthentik/authentik",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ory/kratos",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "zitadel/zitadel",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "supertokens/supertokens-core",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nextauthjs/next-auth",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "casbin/casbin",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "authelia/authelia",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "casdoor/casdoor",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "logto-io/logto",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "better-auth/better-auth",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "openfga/openfga",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "relational-databases": [
+  {
+   "repo": "postgres/postgres",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "mysql/mysql-server",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "MariaDB/server",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "sqlite/sqlite",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "cockroachdb/cockroach",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pingcap/tidb",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "yugabyte/yugabyte-db",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "neondatabase/neon",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "tursodatabase/libsql",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vitessio/vitess",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "timescale/timescaledb",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "citusdata/citus",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "nosql-databases": [
+  {
+   "repo": "redis/redis",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "valkey-io/valkey",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "mongodb/mongo",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "apache/cassandra",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "scylladb/scylladb",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "etcd-io/etcd",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "dragonflydb/dragonfly",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "facebook/rocksdb",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "neo4j/neo4j",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "surrealdb/surrealdb",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "influxdata/influxdb",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "arangodb/arangodb",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "data-engineering-streaming": [
+  {
+   "repo": "apache/spark",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "apache/kafka",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "apache/flink",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "apache/airflow",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "dagster-io/dagster",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "PrefectHQ/prefect",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "apache/pulsar",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nats-io/nats-server",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "rabbitmq/rabbitmq-server",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "debezium/debezium",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "airbytehq/airbyte",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "redpanda-data/redpanda",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "analytics-bi-warehouse": [
+  {
+   "repo": "ClickHouse/ClickHouse",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "duckdb/duckdb",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "apache/superset",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "metabase/metabase",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "apache/doris",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "StarRocks/starrocks",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "trinodb/trino",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "dbt-labs/dbt-core",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "apache/iceberg",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "delta-io/delta",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "getredash/redash",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "cube-js/cube",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "data-science-notebooks": [
+  {
+   "repo": "pandas-dev/pandas",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "numpy/numpy",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "pola-rs/polars",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "jupyterlab/jupyterlab",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "streamlit/streamlit",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "gradio-app/gradio",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "matplotlib/matplotlib",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "plotly/plotly.py",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "scipy/scipy",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "marimo-team/marimo",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "dask/dask",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "mwaskom/seaborn",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "search-engines": [
+  {
+   "repo": "elastic/elasticsearch",
+   "why_vi": "Công cụ tìm kiếm phân tán dựa trên Lucene, tiêu chuẩn ngành cho full-text search, log và analytics quy mô lớn.",
+   "why_en": "The Lucene-based distributed search engine that remains the industry standard for full-text search, logs and large-scale analytics.",
+   "pick": true,
+   "tags": [
+    "server",
+    "java",
+    "distributed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "meilisearch/meilisearch",
+   "why_vi": "Search engine viết bằng Rust, cài đặt một binary, tìm kiếm tức thì chịu lỗi chính tả và hybrid search với AI.",
+   "why_en": "Rust search engine shipped as a single binary, giving instant typo-tolerant search plus AI-powered hybrid search with minimal setup.",
+   "pick": true,
+   "tags": [
+    "server",
+    "rust",
+    "self-hosted"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "typesense/typesense",
+   "why_vi": "Thay thế Algolia mã nguồn mở, search in-memory chịu lỗi chính tả, API đơn giản, phù hợp xây trải nghiệm tìm kiếm cho sản phẩm.",
+   "why_en": "Open-source Algolia alternative with typo-tolerant in-memory search and a simple API, ideal for product search experiences.",
+   "pick": true,
+   "tags": [
+    "server",
+    "c++",
+    "self-hosted"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "opensearch-project/OpenSearch",
+   "why_vi": "Nhánh fork Apache 2.0 của Elasticsearch do AWS dẫn dắt, tương thích API và hoàn toàn mở cho search lẫn log analytics.",
+   "why_en": "AWS-led Apache 2.0 fork of Elasticsearch, API-compatible and fully open for search and log analytics workloads.",
+   "pick": true,
+   "tags": [
+    "server",
+    "java",
+    "distributed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "apache/lucene",
+   "why_vi": "Thư viện lập chỉ mục và tìm kiếm Java nền tảng, là lõi của Elasticsearch, Solr và OpenSearch.",
+   "why_en": "The foundational Java indexing and search library that powers Elasticsearch, Solr and OpenSearch under the hood.",
+   "pick": true,
+   "tags": [
+    "library",
+    "java"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "apache/solr",
+   "why_vi": "Nền tảng search doanh nghiệp lâu đời trên Lucene, mạnh về faceting, tuỳ biến sâu và đã được kiểm chứng trong sản xuất.",
+   "why_en": "Mature enterprise search platform on Lucene, strong in faceting and deep customization with decades of production use.",
+   "pick": false,
+   "tags": [
+    "server",
+    "java"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "quickwit-oss/tantivy",
+   "why_vi": "Thư viện full-text search Rust lấy cảm hứng từ Lucene, cực nhanh và là nền cho nhiều engine hiện đại như Quickwit.",
+   "why_en": "Lucene-inspired full-text search library in Rust, extremely fast and the foundation of modern engines like Quickwit.",
+   "pick": true,
+   "tags": [
+    "library",
+    "rust"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "valeriansaliou/sonic",
+   "why_vi": "Backend tìm kiếm schema-less siêu nhẹ bằng Rust, chạy chỉ vài MB RAM, phù hợp autocomplete cho ứng dụng nhỏ.",
+   "why_en": "Ultra-light schema-less search backend in Rust running on a few MB of RAM, great for autocomplete in small apps.",
+   "pick": false,
+   "tags": [
+    "server",
+    "rust",
+    "lightweight"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "manticoresoftware/manticoresearch",
+   "why_vi": "Cơ sở dữ liệu tìm kiếm kế thừa Sphinx, hỗ trợ SQL, full-text và vector với indexing thời gian thực, thay thế Elasticsearch nhẹ hơn.",
+   "why_en": "Sphinx-descended search database with SQL, full-text and vector search plus real-time indexing, a lighter Elasticsearch alternative.",
+   "pick": false,
+   "tags": [
+    "server",
+    "c++",
+    "sql"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vespa-engine/vespa",
+   "why_vi": "Nền tảng AI search của Yahoo, kết hợp full-text, vector và ranking bằng ML ở quy mô hàng tỷ tài liệu.",
+   "why_en": "Yahoo's AI search platform combining full-text, vector search and ML-based ranking at billion-document scale.",
+   "pick": false,
+   "tags": [
+    "server",
+    "java",
+    "enterprise"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "krisk/Fuse",
+   "why_vi": "Thư viện fuzzy search JavaScript không phụ thuộc, gọn nhẹ, dùng ngay trên trình duyệt cho dữ liệu nhỏ và vừa.",
+   "why_en": "Dependency-free JavaScript fuzzy search library, lightweight and ideal for client-side search over small to medium datasets.",
+   "pick": true,
+   "tags": [
+    "library",
+    "javascript",
+    "client-side"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "CloudCannon/pagefind",
+   "why_vi": "Tìm kiếm tĩnh cho website, lập chỉ mục sau khi build và tải cực ít dữ liệu, phù hợp mọi static site generator.",
+   "why_en": "Static search for websites that indexes after build and loads tiny chunks, working with any static site generator.",
+   "pick": true,
+   "tags": [
+    "static-site",
+    "rust",
+    "client-side"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nextapps-de/flexsearch",
+   "why_vi": "Thư viện full-text search JavaScript thế hệ mới, tốc độ và bộ nhớ vượt trội cho trình duyệt lẫn Node.js.",
+   "why_en": "Next-generation JavaScript full-text search library with standout speed and memory efficiency for browser and Node.js.",
+   "pick": false,
+   "tags": [
+    "library",
+    "javascript",
+    "client-side"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "zincsearch/zincsearch",
+   "why_vi": "Thay thế Elasticsearch gọn nhẹ viết bằng Go, một binary, có giao diện web, dành cho log và full-text search tài nguyên thấp.",
+   "why_en": "Lightweight Go alternative to Elasticsearch in a single binary with a web UI for low-resource log and full-text search.",
+   "pick": false,
+   "tags": [
+    "server",
+    "go",
+    "lightweight"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "quickwit-oss/quickwit",
+   "why_vi": "Search engine cloud-native trên tantivy, lập chỉ mục log và trace trực tiếp từ object storage với chi phí rất thấp.",
+   "why_en": "Cloud-native search engine on tantivy that indexes logs and traces straight from object storage at very low cost.",
+   "pick": false,
+   "tags": [
+    "server",
+    "rust",
+    "observability"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "oramasearch/orama",
+   "why_vi": "Search engine full-text, vector và hybrid dưới 2kb chạy được trong trình duyệt, server hay edge, viết bằng TypeScript.",
+   "why_en": "Full-text, vector and hybrid search engine under 2kb that runs in the browser, server or edge, written in TypeScript.",
+   "pick": false,
+   "tags": [
+    "library",
+    "typescript",
+    "client-side"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "paradedb/paradedb",
+   "why_vi": "Mở rộng Postgres với pg_search để có full-text search kiểu Elasticsearch ngay trong cơ sở dữ liệu hiện có.",
+   "why_en": "Extends Postgres with pg_search for Elasticsearch-style full-text search directly inside your existing database.",
+   "pick": false,
+   "tags": [
+    "postgres",
+    "rust",
+    "extension"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "olivernn/lunr.js",
+   "why_vi": "Thư viện full-text search nhỏ gọn cho trình duyệt kiểu Solr thu nhỏ, lâu đời và được dùng rộng rãi trong tài liệu tĩnh.",
+   "why_en": "Small browser full-text search library modeled on Solr, long-established and widely used in static documentation sites.",
+   "pick": false,
+   "tags": [
+    "library",
+    "javascript",
+    "client-side"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "RediSearch/RediSearch",
+   "why_vi": "Module Redis cung cấp full-text search, chỉ mục thứ cấp, vector và aggregation với độ trễ cực thấp.",
+   "why_en": "Redis module adding full-text search, secondary indexing, vector similarity and aggregations with very low latency.",
+   "pick": false,
+   "tags": [
+    "redis",
+    "module",
+    "c"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "lucaong/minisearch",
+   "why_vi": "Thư viện full-text search JavaScript tí hon nhưng đầy đủ fuzzy, prefix và ranking, không phụ thuộc, cho trình duyệt và Node.",
+   "why_en": "Tiny dependency-free JavaScript full-text search with fuzzy, prefix matching and ranking for browser and Node.",
+   "pick": false,
+   "tags": [
+    "library",
+    "javascript",
+    "client-side"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vcaesar/riot",
+   "why_vi": "Search engine phân tán viết bằng Go, hỗ trợ text và vector, đơn giản để nhúng vào ứng dụng Go.",
+   "why_en": "Distributed Go search engine supporting text and vector search, simple to embed in Go applications.",
+   "pick": false,
+   "tags": [
+    "library",
+    "go"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "repo": "marqo-ai/marqo",
+   "why_vi": "Search engine tensor end-to-end cho thương mại điện tử, tự sinh embedding và tìm kiếm đa phương thức bằng một API.",
+   "why_en": "End-to-end tensor search engine for e-commerce that generates embeddings itself and searches text and images via one API.",
+   "pick": false,
+   "tags": [
+    "server",
+    "python",
+    "ecommerce"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "repo": "infiniflow/infinity",
+   "why_vi": "Cơ sở dữ liệu AI-native kết hợp full-text, dense, sparse và tensor search cực nhanh cho ứng dụng LLM.",
+   "why_en": "AI-native database combining fast full-text, dense, sparse and tensor search for LLM applications.",
+   "pick": false,
+   "tags": [
+    "server",
+    "c++",
+    "hybrid"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "repo": "timescale/pg_textsearch",
+   "why_vi": "Extension PostgreSQL cho full-text search xếp hạng BM25, bổ sung thứ hạng relevance mà tsvector mặc định còn thiếu.",
+   "why_en": "PostgreSQL extension for BM25 relevance-ranked full-text search, adding the ranking that built-in tsvector lacks.",
+   "pick": false,
+   "tags": [
+    "postgres",
+    "extension",
+    "rising"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "repo": "teamtnt/tntsearch",
+   "why_vi": "Engine full-text search thuần PHP với fuzzy search và tích hợp Laravel Scout, không cần dịch vụ ngoài.",
+   "why_en": "Pure PHP full-text search engine with fuzzy search and Laravel Scout integration, no external service required.",
+   "pick": false,
+   "tags": [
+    "library",
+    "php",
+    "laravel"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "SeekStorm/SeekStorm",
+   "why_vi": "Thư viện và server search lexical lẫn vector bằng Rust, nhấn mạnh độ trễ dưới mili-giây và đa thuê bao.",
+   "why_en": "Rust lexical and vector search library and multi-tenant server focused on sub-millisecond latency.",
+   "pick": false,
+   "tags": [
+    "rust",
+    "server",
+    "rising"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "repo": "xerj-org/xerj",
+   "why_vi": "Search engine Rust một binary cho agent AI, BM25, vector và hybrid với API tương thích Elasticsearch, đang tăng trưởng nhanh.",
+   "why_en": "Single-binary Rust search engine for AI agents offering BM25, vector and hybrid search with an Elasticsearch-compatible API.",
+   "pick": false,
+   "tags": [
+    "rust",
+    "server",
+    "rising"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "repo": "oceanbase/seekdb",
+   "why_vi": "Cơ sở dữ liệu search AI-native từ OceanBase, gộp vector, full-text và dữ liệu có cấu trúc vào một engine.",
+   "why_en": "AI-native search database from OceanBase unifying vector, full-text and structured data in a single engine.",
+   "pick": false,
+   "tags": [
+    "server",
+    "hybrid",
+    "rising"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "repo": "algolia/instantsearch",
+   "why_vi": "Bộ thư viện UI của Algolia cho React, Vue và JS để dựng giao diện tìm kiếm tức thì, cũng dùng được với Typesense, Meilisearch.",
+   "why_en": "Algolia's UI libraries for React, Vue and JS to build instant-search interfaces, also usable with Typesense and Meilisearch.",
+   "pick": false,
+   "tags": [
+    "ui",
+    "javascript",
+    "frontend"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "typesense/typesense-instantsearch-adapter",
+   "why_vi": "Adapter kết nối InstantSearch.js với Typesense, giúp tái dùng toàn bộ widget UI của Algolia cho backend mã nguồn mở.",
+   "why_en": "Adapter connecting InstantSearch.js to Typesense so you can reuse Algolia's UI widgets with an open-source backend.",
+   "pick": false,
+   "tags": [
+    "adapter",
+    "javascript",
+    "frontend"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "repo": "blevesearch/bleve",
+   "why_vi": "Thư viện full-text indexing và search thuần Go, dùng trong Couchbase, dễ nhúng vào ứng dụng Go.",
+   "why_en": "Pure Go full-text indexing and search library used by Couchbase, easy to embed in Go applications.",
+   "pick": false,
+   "tags": [
+    "library",
+    "go"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "infinilabs/analysis-ik",
+   "why_vi": "Plugin phân tích tiếng Trung IK cho Elasticsearch và OpenSearch, thiết yếu khi tokenizer mặc định không xử lý tốt CJK.",
+   "why_en": "IK Chinese analysis plugin for Elasticsearch and OpenSearch, essential when the default tokenizer handles CJK poorly.",
+   "pick": false,
+   "tags": [
+    "plugin",
+    "elasticsearch",
+    "cjk"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "deviantony/docker-elk",
+   "why_vi": "Bộ Docker Compose dựng nhanh Elasticsearch, Logstash và Kibana để thử nghiệm ELK stack cục bộ trong vài phút.",
+   "why_en": "Docker Compose setup that spins up Elasticsearch, Logstash and Kibana locally for ELK experiments in minutes.",
+   "pick": false,
+   "tags": [
+    "docker",
+    "elasticsearch",
+    "devops"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "elastic/kibana",
+   "why_vi": "Giao diện trực quan hoá và quản trị chính thức cho Elasticsearch, cần thiết để khám phá dữ liệu và debug truy vấn.",
+   "why_en": "Official visualization and management UI for Elasticsearch, essential for exploring indexed data and debugging queries.",
+   "pick": false,
+   "tags": [
+    "ui",
+    "elasticsearch",
+    "typescript"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "repo": "elastic/elasticsearch-py",
+   "why_vi": "Client Python chính thức của Elasticsearch, cách tiêu chuẩn để lập chỉ mục và truy vấn từ ứng dụng Python.",
+   "why_en": "Official Python client for Elasticsearch, the standard way to index and query from Python applications.",
+   "pick": false,
+   "tags": [
+    "client",
+    "python",
+    "elasticsearch"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "meilisearch/meilisearch-js",
+   "why_vi": "SDK JavaScript chính thức của Meilisearch, tích hợp nhanh tìm kiếm tức thì vào frontend hoặc Node.js.",
+   "why_en": "Official JavaScript SDK for Meilisearch, the quickest way to add instant search to a frontend or Node.js app.",
+   "pick": false,
+   "tags": [
+    "client",
+    "javascript",
+    "meilisearch"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "repo": "searxng/searxng",
+   "why_vi": "Metasearch engine tự host tôn trọng quyền riêng tư, tổng hợp kết quả từ nhiều công cụ tìm kiếm mà không theo dõi người dùng.",
+   "why_en": "Self-hosted privacy-respecting metasearch engine aggregating results from many search services without tracking users.",
+   "pick": false,
+   "tags": [
+    "self-hosted",
+    "python",
+    "metasearch"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "orm-database-tools": [
+  {
+   "repo": "prisma/prisma",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "drizzle-team/drizzle-orm",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "typeorm/typeorm",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "sqlalchemy/sqlalchemy",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "go-gorm/gorm",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "sqlc-dev/sqlc",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "diesel-rs/diesel",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "dbeaver/dbeaver",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "beekeeper-studio/beekeeper-studio",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "flyway/flyway",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "liquibase/liquibase",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ariga/atlas",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "programming-languages": [
+  {
+   "repo": "rust-lang/rust",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "golang/go",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "python/cpython",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "microsoft/TypeScript",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "swiftlang/swift",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "JetBrains/kotlin",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ziglang/zig",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "denoland/deno",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nodejs/node",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "JuliaLang/julia",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "elixir-lang/elixir",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "gleam-lang/gleam",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nim-lang/Nim",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "modular/mojo",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "operating-systems": [
+  {
+   "repo": "torvalds/linux",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "SerenityOS/serenity",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "redox-os/redox",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "NixOS/nixpkgs",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "freebsd/freebsd-src",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "reactos/reactos",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "FreeRTOS/FreeRTOS",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "seL4/seL4",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "mit-pdos/xv6-public",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "phil-opp/blog_os",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "cfenollosa/os-tutorial",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "systems-programming-wasm": [
+  {
+   "repo": "tokio-rs/tokio",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "libuv/libuv",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "bytecodealliance/wasmtime",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "wasmerio/wasmer",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "protocolbuffers/protobuf",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "facebook/zstd",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "nlohmann/json",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "simdjson/simdjson",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "fmtlib/fmt",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "microsoft/mimalloc",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "abseil/abseil-cpp",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "emscripten-core/emscripten",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "embedded-iot-robotics": [
+  {
+   "repo": "arduino/Arduino",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "platformio/platformio-core",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "esphome/esphome",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "arendst/Tasmota",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "espressif/esp-idf",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "micropython/micropython",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ros2/ros2",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "PX4/PX4-Autopilot",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ArduPilot/ardupilot",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Klipper3d/klipper",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "eclipse-mosquitto/mosquitto",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "qmk/qmk_firmware",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "embassy-rs/embassy",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "meshtastic/firmware",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "game-engines-dev": [
+  {
+   "repo": "godotengine/godot",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "bevyengine/bevy",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "phaserjs/phaser",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "raysan5/raylib",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "libsdl-org/SDL",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "cocos2d/cocos2d-x",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "defold/defold",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "love2d/love",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "MonoGame/MonoGame",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "libgdx/libgdx",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "o3de/o3de",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "hajimehoshi/ebiten",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "open-source-games-emulators": [
+  {
+   "repo": "minetest/minetest",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "OpenRA/OpenRA",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "OpenTTD/OpenTTD",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Anuken/Mindustry",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "veloren/veloren",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "0ad/0ad",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "dolphin-emu/dolphin",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "RPCS3/rpcs3",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "PCSX2/pcsx2",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "libretro/RetroArch",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "scummvm/scummvm",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "OpenMW/openmw",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "CleverRaven/Cataclysm-DDA",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "wesnoth/wesnoth",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "design-icons-fonts": [
+  {
+   "repo": "penpot/penpot",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "tldraw/tldraw",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "lucide-icons/lucide",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "FortAwesome/Font-Awesome",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "tabler/tabler-icons",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "simple-icons/simple-icons",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "iconify/iconify",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ryanoasis/nerd-fonts",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "tonsky/FiraCode",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "rsms/inter",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "JetBrains/JetBrainsMono",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "bradtraversy/design-resources-for-developers",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "blockchain-nodes-protocols": [
+  {
+   "repo": "bitcoin/bitcoin",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ethereum/go-ethereum",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "solana-labs/solana",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "paritytech/polkadot-sdk",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "cosmos/cosmos-sdk",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "paradigmxyz/reth",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "sigp/lighthouse",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ipfs/kubo",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "monero-project/monero",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "MystenLabs/sui",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "aptos-labs/aptos-core",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ava-labs/avalanchego",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "web3-smart-contract-tooling": [
+  {
+   "repo": "foundry-rs/foundry",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "NomicFoundation/hardhat",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "OpenZeppelin/openzeppelin-contracts",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ethers-io/ethers.js",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "wevm/viem",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "wevm/wagmi",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ethereum/solidity",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "coral-xyz/anchor",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "scaffold-eth/scaffold-eth-2",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "crytic/slither",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "MetaMask/metamask-extension",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "web3/web3.js",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "developer-roadmaps-guides": [
+  {
+   "repo": "kamranahmedse/developer-roadmap",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "jlevy/the-art-of-command-line",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "airbnb/javascript",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "trimstray/the-book-of-secret-knowledge",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Chalarangelo/30-seconds-of-code",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "LeCoupa/awesome-cheatsheets",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ryanmcdermott/clean-code-javascript",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "getify/You-Dont-Know-JS",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "goldbergyoni/nodebestpractices",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "chubin/cheat.sh",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "google/styleguide",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "denysdovhan/wtfjs",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "free-books-courses": [
+  {
+   "repo": "EbookFoundation/free-programming-books",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ossu/computer-science",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Developer-Y/cs-video-courses",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "freeCodeCamp/freeCodeCamp",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "microsoft/Web-Dev-For-Beginners",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "microsoft/Data-Science-For-Beginners",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "prakhar1989/awesome-courses",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "papers-we-love/papers-we-love",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "jwasham/computer-science-flash-cards",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "TheAlgorithms/Python",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ForrestKnight/open-source-cs",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Developer-Y/math-science-video-lectures",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "interview-prep-algorithms": [
+  {
+   "repo": "jwasham/coding-interview-university",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "donnemartin/system-design-primer",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "yangshun/tech-interview-handbook",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "trekhleb/javascript-algorithms",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "krahets/hello-algo",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ByteByteGoHq/system-design-101",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "labuladong/fucking-algorithm",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "TheAlgorithms/Java",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "yangshun/front-end-interview-handbook",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "MisterBooo/LeetCodeAnimation",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "DopplerHQ/awesome-interview-questions",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "cp-algorithms/cp-algorithms",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "project-based-learning": [
+  {
+   "repo": "codecrafters-io/build-your-own-x",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "practical-tutorials/project-based-learning",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "florinpop17/app-ideas",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "gothinkster/realworld",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "wesbos/JavaScript30",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "firstcontributions/first-contributions",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Asabeneh/30-Days-Of-JavaScript",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Asabeneh/30-Days-Of-Python",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "MunGell/awesome-for-beginners",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "tuvtran/project-based-learning",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Python-World/python-mini-projects",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "karan/Projects",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "awesome-lists": [
+  {
+   "repo": "sindresorhus/awesome",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "public-apis/public-apis",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ripienaar/free-for-dev",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vinta/awesome-python",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "avelino/awesome-go",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "rust-unofficial/awesome-rust",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "sindresorhus/awesome-nodejs",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "enaqx/awesome-react",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vuejs/awesome-vue",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "fffaraz/awesome-cpp",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "josephmisiti/awesome-machine-learning",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "veggiemonk/awesome-docker",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "agarrharr/awesome-cli-apps",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "Hack-with-Github/Awesome-Hacking",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "vietnam-dev-community": [
+  {
+   "repo": "thangchung/awesome-dotnet-core",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "phuocng/html-dom",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "phuocng/csslayout",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "undertheseanlp/underthesea",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vncorenlp/VnCoreNLP",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "VinAIResearch/PhoBERT",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "vietanhdev/anylabeling",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "tiepvupsu/ebookMLCB",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "bangoc123/learn-machine-learning-in-two-months",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ngxson/wllama",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "stopwords/vietnamese-stopwords",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  },
+  {
+   "repo": "ngthanhtrung23/ACM_Notebook_new",
+   "why_vi": "",
+   "why_en": "",
+   "pick": false,
+   "tags": [
+    "seed"
+   ],
+   "confidence": "high"
+  }
+ ]
+}
