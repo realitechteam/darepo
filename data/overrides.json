@@ -1,1 +1,23 @@
-{"archived":["facebookarchive/draft-js"],"exclude":[]}
+{
+ "archived": [
+  "0ad/0ad",
+  "AntonOsika/gpt-engineer",
+  "DopplerHQ/awesome-interview-questions",
+  "Python-World/python-mini-projects",
+  "Uniswap/web3-react",
+  "afollestad/material-dialogs",
+  "albumentations-team/albumentations",
+  "dylanaraps/pure-bash-bible",
+  "facebookarchive/draft-js",
+  "facebookresearch/fastText",
+  "gluon-framework/gluon",
+  "google/eng-practices",
+  "scaffold-eth/scaffold-eth",
+  "sdmg15/Best-websites-a-programmer-should-visit",
+  "solana-labs/solana",
+  "web3/web3.js",
+  "wsdjeg/SpaceVim"
+ ],
+ "exclude": [],
+ "_note": "archived: verified on github.com (banner) — dropped from the site; exclude: manual exclusions"
+}
