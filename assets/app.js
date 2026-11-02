@@ -25,7 +25,10 @@ const T = {
     footer_contrib: 'Mã nguồn mở trên GitHub — mở issue để gợi ý repo hoặc danh mục mới.',
     err_title: 'Không tải được dữ liệu', err_body: 'Hãy chạy trang qua một HTTP server (ví dụ <code>npx serve</code> hoặc <code>python3 -m http.server</code>) và chắc chắn file <code>data/repos.json</code> tồn tại.',
     shortcut_hint: 'Nhấn <span class="kbd">/</span> để tìm kiếm',
-    show_grid: 'Lưới', show_list: 'Danh sách',
+    show_list: 'Xem dạng danh sách',
+    theme_auto: 'Giao diện: theo hệ thống', theme_dark: 'Giao diện: tối', theme_light: 'Giao diện: sáng',
+    a_open_nav: 'Mở danh mục', a_home: 'DaRepo — trang chủ', a_search: 'Tìm kiếm repo', a_theme: 'Đổi giao diện sáng/tối',
+    a_source: 'Mã nguồn trên GitHub', a_nav: 'Danh mục', a_breadcrumb: 'Đường dẫn', a_filters: 'Bộ lọc danh mục',
   },
   en: {
     skip: 'Skip to content', loading: 'Loading data…', suggest: '+ Suggest a repo', home: 'Home',
@@ -48,7 +51,10 @@ const T = {
     footer_contrib: 'Open source on GitHub — open an issue to suggest a repo or a category.',
     err_title: 'Could not load data', err_body: 'Serve the site over HTTP (e.g. <code>npx serve</code> or <code>python3 -m http.server</code>) and make sure <code>data/repos.json</code> exists.',
     shortcut_hint: 'Press <span class="kbd">/</span> to search',
-    show_grid: 'Grid', show_list: 'List',
+    show_list: 'List view',
+    theme_auto: 'Theme: system', theme_dark: 'Theme: dark', theme_light: 'Theme: light',
+    a_open_nav: 'Open categories', a_home: 'DaRepo — home', a_search: 'Search repositories', a_theme: 'Toggle light/dark theme',
+    a_source: 'Source code on GitHub', a_nav: 'Categories', a_breadcrumb: 'Breadcrumb', a_filters: 'Category filters',
   },
 };
 
@@ -67,7 +73,7 @@ const state = {
 function loadPrefs() {
   try {
     const l = localStorage.getItem('darepo.lang'); if (l === 'vi' || l === 'en') state.lang = l;
-    else state.lang = /^vi/i.test(navigator.language || '') ? 'vi' : 'vi';
+    else state.lang = 'vi'; // site targets the Vietnamese community; English via the toggle
     const t = localStorage.getItem('darepo.theme'); if (['auto', 'light', 'dark'].includes(t)) state.theme = t;
     const v = localStorage.getItem('darepo.view'); if (v === 'list' || v === 'grid') state.view = v;
   } catch {}
@@ -81,6 +87,7 @@ function applyLang() {
   $('#langToggle').setAttribute('aria-label', state.lang === 'vi' ? 'Switch to English' : 'Chuyển sang tiếng Việt');
   $('#q').placeholder = t('search_ph');
   document.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.getAttribute('data-i18n')); });
+  document.querySelectorAll('[data-i18n-aria]').forEach((el) => { el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria'))); });
 }
 
 /* ---------- helpers ---------- */
@@ -100,6 +107,15 @@ function why(r) { return (r.why && (state.lang === 'vi' ? r.why.vi || r.why.en :
 function suggestUrl(catId) { return `${REPO_URL}/issues/new?template=suggest-repo.yml${catId ? '&category=' + encodeURIComponent(catId) : ''}`; }
 function catHref(id, params) { return `#/c/${encodeURIComponent(id)}${params ? '?' + params : ''}`; }
 function isNew(r) { return r.created_at && (Date.now() - Date.parse(r.created_at)) < 365 * 86400e3; }
+function safeUrl(u) { return typeof u === 'string' && /^https?:\/\//i.test(u.trim()) ? u.trim() : null; }
+function announce(msg) { const s = $('#status'); if (!s) return; s.textContent = ''; clearTimeout(announce._t); announce._t = setTimeout(() => { s.textContent = msg; }, 60); }
+function toggleNav(open, returnFocus) {
+  document.body.classList.toggle('nav-open', open);
+  $('#navBackdrop').hidden = !open;
+  $('#navToggle').setAttribute('aria-expanded', String(open));
+  if (open) $('#sidebar a')?.focus();
+  else if (returnFocus) $('#navToggle').focus();
+}
 function toast(msg) { const el = $('#toast'); el.textContent = msg; el.classList.add('show'); clearTimeout(toast._t); toast._t = setTimeout(() => el.classList.remove('show'), 1800); }
 
 function sortRepos(list, sort) {
@@ -116,18 +132,22 @@ function sortRepos(list, sort) {
 function searchRepos(q) {
   const words = q.toLowerCase().split(/\s+/).filter(Boolean);
   if (!words.length) return [];
+  const phrase = words.join(' ');
   const scored = [];
   for (const r of state.db.repos) {
     const name = r.full_name.toLowerCase();
+    const nameNorm = r.name.toLowerCase().replace(/[-_.]+/g, ' ');
+    const tokens = nameNorm.split(' ');
     const desc = (r.description || '').toLowerCase();
     const w = ((r.why?.vi || '') + ' ' + (r.why?.en || '')).toLowerCase();
     const topics = (r.topics || []).concat(r.tags || []).join(' ').toLowerCase();
     const cats = r.categories.map((id) => { const c = state.catById.get(id); return c ? (c.name_vi + ' ' + c.name_en).toLowerCase() : ''; }).join(' ');
     let score = 0;
+    if (nameNorm === phrase) score += 80; else if (nameNorm.startsWith(phrase)) score += 40; else if (words.length > 1 && nameNorm.includes(phrase)) score += 20;
     for (const word of words) {
-      if (r.name.toLowerCase() === word) score += 50;
-      else if (r.name.toLowerCase().startsWith(word)) score += 25;
-      else if (name.includes(word)) score += 15;
+      if (tokens.includes(word)) score += 30;
+      else if (tokens.some((tk) => tk.startsWith(word))) score += 18;
+      else if (name.includes(word)) score += 12;
       else if (topics.includes(word)) score += 8;
       else if (desc.includes(word)) score += 5;
       else if (w.includes(word)) score += 4;
@@ -137,7 +157,7 @@ function searchRepos(q) {
     if (score > 0) scored.push({ r, score: score + Math.log10((r.stars || 1) + 1) });
   }
   scored.sort((a, b) => b.score - a.score);
-  return scored.map((s) => s.r);
+  return scored.map((x) => x.r);
 }
 
 /* ---------- rendering ---------- */
@@ -152,6 +172,8 @@ function repoCard(r, i, opts = {}) {
   const w = why(r);
   const rank = opts.rank != null ? `<span class="rank${opts.rank <= 3 ? ' top' : ''}" aria-label="#${opts.rank}">${opts.rank}</span>` : '';
   const topics = (r.topics || []).slice(0, 6).map((x) => '#' + esc(x)).join(' ');
+  const home = safeUrl(r.homepage);
+  const sr = (k) => `<span class="sr-only">${esc(t(k))}: </span>`;
   return `<article class="card${r.pick ? ' is-pick' : ''}" data-id="${esc(r.id)}">
   ${rank}
   <div class="card-head">
@@ -160,21 +182,21 @@ function repoCard(r, i, opts = {}) {
       <a href="${esc(r.url)}" target="_blank" rel="noopener" title="${esc(t('open_gh'))}"><span class="owner">${esc(r.owner)}/</span><strong>${esc(r.name)}</strong></a>
       ${badges ? `<div class="badges">${badges}</div>` : ''}
     </div>
-    <span class="stars${r.exact ? '' : ' approx'}" title="${esc(t('stars_t'))}: ${fmtFull(r.stars)}${r.exact ? '' : ' (' + esc(t('approx_t')) + ')'}"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1z"/></svg>${fmt(r.stars)}</span>
+    <span class="stars${r.exact ? '' : ' approx'}" title="${esc(t('stars_t'))}: ${fmtFull(r.stars)}${r.exact ? '' : ' (' + esc(t('approx_t')) + ')'}"><span class="sr-only">${esc(t('stars_t'))}: </span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1z"/></svg>${fmt(r.stars)}</span>
   </div>
   ${r.description ? `<p class="desc">${esc(r.description)}</p>` : ''}
   ${w ? `<p class="why">💡 ${esc(w)}</p>` : ''}
   <div class="meta">
-    ${r.language ? `<span><i class="lang-dot" style="background:${color}"></i>${esc(r.language)}</span>` : ''}
-    ${r.forks != null ? `<span title="${esc(t('forks_t'))}">⑂ ${fmt(r.forks)}</span>` : ''}
-    ${r.license ? `<span title="${esc(t('license_t'))}">⚖ ${esc(r.license)}</span>` : ''}
-    ${r.pushed_at ? `<span title="${esc(t('pushed_t'))}: ${esc(r.pushed_at.slice(0, 10))}">⟳ ${esc(timeAgo(r.pushed_at))}</span>` : ''}
+    ${r.language ? `<span>${sr('lang')}<i class="lang-dot" style="background:${color}" aria-hidden="true"></i>${esc(r.language)}</span>` : ''}
+    ${r.forks != null ? `<span title="${esc(t('forks_t'))}">${sr('forks_t')}<span aria-hidden="true">⑂</span> ${fmt(r.forks)}</span>` : ''}
+    ${r.license ? `<span title="${esc(t('license_t'))}">${sr('license_t')}<span aria-hidden="true">⚖</span> ${esc(r.license)}</span>` : ''}
+    ${r.pushed_at ? `<span title="${esc(t('pushed_t'))}: ${esc(r.pushed_at.slice(0, 10))}">${sr('pushed_t')}<span aria-hidden="true">⟳</span> ${esc(timeAgo(r.pushed_at))}</span>` : ''}
   </div>
   ${topics ? `<div class="topics-mini" title="${esc(topics)}">${topics}</div>` : ''}
   <div class="chips">${chips}</div>
   <div class="card-actions">
     <button type="button" class="btn-sm copy-clone" data-clone="git clone ${esc(r.url)}.git" title="${esc(t('copy_clone'))}">⎘ git clone</button>
-    ${r.homepage ? `<a class="btn-sm" href="${esc(r.homepage)}" target="_blank" rel="noopener">🔗 ${esc(t('homepage'))}</a>` : ''}
+    ${home ? `<a class="btn-sm" href="${esc(home)}" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🔗</span> ${esc(t('homepage'))}</a>` : ''}
     <span class="spacer"></span>
     <a class="btn-sm" href="${esc(r.url)}" target="_blank" rel="noopener">GitHub ↗</a>
   </div>
@@ -193,7 +215,9 @@ function renderSidebar() {
     html.push('</ul></div>');
   }
   $('#sidebar').innerHTML = html.join('');
-  if (active) $('#sidebar a.active')?.scrollIntoView?.({ block: 'nearest' });
+  // Scroll the sidebar itself (scrollIntoView would move the browser's Tab starting point past the skip link).
+  const act = active && $('#sidebar a.active');
+  if (act) { const sb = $('#sidebar'); if (act.offsetTop < sb.scrollTop || act.offsetTop + act.offsetHeight > sb.scrollTop + sb.clientHeight) sb.scrollTop = Math.max(0, act.offsetTop - sb.clientHeight / 3); }
 }
 
 function renderFooter() {
@@ -245,85 +269,133 @@ function renderHome() {
   document.title = 'DaRepo — ' + (state.lang === 'vi' ? 'Repo GitHub tốt nhất theo từng lĩnh vực' : 'The best GitHub repos in every category');
 }
 
+function categoryFilters(params) {
+  return {
+    sort: params.get('sort') || 'stars',
+    lang: params.get('lang') || '',
+    hideInactive: params.get('active') === '1',
+    onlyPicks: params.get('picks') === '1',
+    q: (params.get('q') || '').trim(),
+  };
+}
+
 function renderCategory() {
   const { id, params } = state.route;
   const c = state.catById.get(id);
   if (!c) { $('#main').innerHTML = `<div class="empty"><div class="big">🤷</div>${esc(t('no_results'))}</div>`; return; }
-  const g = state.groupById.get(c.group);
-  const sort = params.get('sort') || 'stars';
-  const lang = params.get('lang') || '';
-  const hideInactive = params.get('active') === '1';
-  const onlyPicks = params.get('picks') === '1';
-  const q = (params.get('q') || '').trim().toLowerCase();
-  let list = state.byCat.get(id) || [];
-  const langs = [...new Set(list.map((r) => r.language).filter(Boolean))].sort();
-  if (lang) list = list.filter((r) => r.language === lang);
-  if (hideInactive) list = list.filter((r) => !r.inactive);
-  if (onlyPicks) list = list.filter((r) => r.pick);
-  if (q) list = list.filter((r) => (r.full_name + ' ' + (r.description || '') + ' ' + why(r) + ' ' + (r.topics || []).join(' ')).toLowerCase().includes(q));
-  list = sortRepos(list, sort);
-  const total = list.length;
-  const shown = list.slice(0, state.shown);
-  const rankBase = sort === 'stars' && !q && !lang && !hideInactive && !onlyPicks;
+  const form = $('#catToolbar');
+  // Re-render the header/toolbar only when the category or language changes, so focus stays in the filter controls.
+  if (!form || form.dataset.cat !== id || form.dataset.lang !== state.lang) renderCategoryShell(c, params);
+  else syncToolbar(form, params);
+  renderCategoryResults(c, params);
+  document.title = `${catName(c)} — DaRepo`;
+}
 
+function renderCategoryShell(c, params) {
+  const id = c.id;
+  const g = state.groupById.get(c.group);
+  const f = categoryFilters(params);
+  const langs = [...new Set((state.byCat.get(id) || []).map((r) => r.language).filter(Boolean))].sort();
   $('#main').innerHTML = `
-  <div class="crumbs"><a href="#/">${esc(t('home'))}</a> › ${g ? `<a href="#/#g-${esc(g.id)}">${esc(g.icon)} ${esc(groupName(g))}</a> › ` : ''}${esc(catName(c))}</div>
+  <nav class="crumbs" aria-label="${esc(t('a_breadcrumb'))}"><a href="#/">${esc(t('home'))}</a> › ${g ? `<a href="#/#g-${esc(g.id)}">${esc(g.icon)} ${esc(groupName(g))}</a> › ` : ''}<span aria-current="page">${esc(catName(c))}</span></nav>
   <header class="cat-head">
     <span class="big-ico" aria-hidden="true">${esc(c.icon)}</span>
     <div>
-      <h1>${esc(catName(c))}</h1>
+      <h1 tabindex="-1">${esc(catName(c))}</h1>
       <p>${esc(catDesc(c))}</p>
       ${(c.topics || []).length ? `<div class="topics-row">${c.topics.map((x) => `<span class="topic"><a href="https://github.com/topics/${esc(x)}" target="_blank" rel="noopener" title="${esc(t('related_topics'))}">#${esc(x)}</a></span>`).join('')}</div>` : ''}
     </div>
   </header>
-  <form class="toolbar" id="catToolbar">
+  <form class="toolbar" id="catToolbar" data-cat="${esc(id)}" data-lang="${esc(state.lang)}" role="search" aria-label="${esc(t('a_filters'))}">
     <label>${esc(t('sort'))}
       <select name="sort">
-        ${[['stars', 'sort_stars'], ['active', 'sort_active'], ['forks', 'sort_forks'], ['new', 'sort_new'], ['name', 'sort_name']].map(([v, k]) => `<option value="${v}"${sort === v ? ' selected' : ''}>${esc(t(k))}</option>`).join('')}
+        ${[['stars', 'sort_stars'], ['active', 'sort_active'], ['forks', 'sort_forks'], ['new', 'sort_new'], ['name', 'sort_name']].map(([v, k]) => `<option value="${v}"${f.sort === v ? ' selected' : ''}>${esc(t(k))}</option>`).join('')}
       </select></label>
     <label>${esc(t('lang'))}
-      <select name="lang"><option value="">${esc(t('all_langs'))}</option>${langs.map((l) => `<option value="${esc(l)}"${lang === l ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></label>
-    <label class="chk"><input type="checkbox" name="active" value="1"${hideInactive ? ' checked' : ''}> ${esc(t('hide_inactive'))}</label>
-    <label class="chk"><input type="checkbox" name="picks" value="1"${onlyPicks ? ' checked' : ''}> ★ ${esc(t('only_picks'))}</label>
+      <select name="lang"><option value="">${esc(t('all_langs'))}</option>${langs.map((l) => `<option value="${esc(l)}"${f.lang === l ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></label>
+    <label class="chk"><input type="checkbox" name="active" value="1"${f.hideInactive ? ' checked' : ''}> ${esc(t('hide_inactive'))}</label>
+    <label class="chk"><input type="checkbox" name="picks" value="1"${f.onlyPicks ? ' checked' : ''}> ★ ${esc(t('only_picks'))}</label>
     <input type="search" name="q" value="${esc(params.get('q') || '')}" placeholder="${esc(t('filter_ph'))}" aria-label="${esc(t('filter_ph'))}">
     <span class="spacer"></span>
-    <button type="button" class="pill-btn view-toggle" aria-pressed="${state.view === 'list'}" title="${esc(state.view === 'list' ? t('show_grid') : t('show_list'))}">${state.view === 'list' ? '▦' : '☰'}</button>
-    <span class="result-count" aria-live="polite"><b>${total}</b> ${esc(t('results'))}</span>
+    <button type="button" class="pill-btn view-toggle" aria-pressed="${state.view === 'list'}" aria-label="${esc(t('show_list'))}" title="${esc(t('show_list'))}"><span aria-hidden="true">☰</span></button>
+    <span class="result-count"></span>
   </form>
-  ${total ? `<div class="repo-grid${state.view === 'list' ? ' list' : ''}" id="repoGrid">${shown.map((r, i) => repoCard(r, i, { cat: id, rank: rankBase ? i + 1 : null })).join('')}</div>` : `<div class="empty"><div class="big">🔍</div><b>${esc(t('no_results'))}</b><br><span class="hint">${esc(t('no_results_hint'))}</span></div>`}
-  ${total > shown.length ? `<div class="load-more"><button type="button" class="btn" id="loadMore">${esc(t('load_more'))} (${total - shown.length})</button></div>` : ''}
+  <div id="catResults"></div>
   <p class="hint" style="margin-top:28px">${esc(t('cat_missing'))}<a href="${suggestUrl(id)}" target="_blank" rel="noopener">${esc(t('cat_missing_link'))} →</a></p>`;
 
-  document.title = `${catName(c)} — DaRepo`;
   const form = $('#catToolbar');
-  const update = () => {
+  // push=true for discrete choices (selects, checkboxes); typing replaces the history entry instead of stacking one per keystroke.
+  const update = (push) => {
     const fd = new FormData(form);
     const p = new URLSearchParams();
-    for (const [k, v] of fd.entries()) if (v && !(k === 'sort' && v === 'stars')) p.set(k, v);
+    for (const [k, v] of fd.entries()) if (v && !(k === 'sort' && v === 'stars')) p.set(k, String(v).trim() || v);
     state.shown = PAGE;
     const next = catHref(id, p.toString());
-    if (location.hash !== next) location.hash = next;
+    if (location.hash === next) return;
+    if (push) location.hash = next;
+    else { history.replaceState(null, '', next); render({ quiet: true }); }
   };
-  form.addEventListener('change', update);
-  form.addEventListener('submit', (e) => { e.preventDefault(); update(); });
-  let timer; form.q.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(update, 250); });
-  form.querySelector('.view-toggle').addEventListener('click', () => { state.view = state.view === 'list' ? 'grid' : 'list'; savePref('view', state.view); render(); });
-  $('#loadMore')?.addEventListener('click', () => { state.shown += PAGE; render(); });
+  form.addEventListener('change', (e) => { if (e.target.name !== 'q') update(true); });
+  form.addEventListener('submit', (e) => { e.preventDefault(); update(false); });
+  let timer; form.elements.q.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => update(false), 250); });
+  form.querySelector('.view-toggle').addEventListener('click', (e) => {
+    state.view = state.view === 'list' ? 'grid' : 'list'; savePref('view', state.view);
+    e.currentTarget.setAttribute('aria-pressed', String(state.view === 'list'));
+    renderCategoryResults(c, state.route.params);
+  });
 }
 
-function renderSearch() {
+function syncToolbar(form, params) {
+  // Keep controls in step with the URL (e.g. Back button) without touching the control the user is operating.
+  const f = categoryFilters(params);
+  // Selects/checkboxes are always synced; the text box is left alone while focused so typing is never overwritten.
+  const set = (name, fn) => { const el = form.elements[name]; if (el && !(name === 'q' && document.activeElement === el)) fn(el); };
+  set('sort', (el) => { el.value = f.sort; });
+  set('lang', (el) => { el.value = f.lang; if (el.value !== f.lang) el.value = ''; });
+  set('active', (el) => { el.checked = f.hideInactive; });
+  set('picks', (el) => { el.checked = f.onlyPicks; });
+  set('q', (el) => { el.value = params.get('q') || ''; });
+}
+
+function renderCategoryResults(c, params, focusFrom) {
+  const box = $('#catResults');
+  if (!box) return;
+  const id = c.id;
+  const f = categoryFilters(params);
+  const ql = f.q.toLowerCase();
+  let list = state.byCat.get(id) || [];
+  if (f.lang) list = list.filter((r) => r.language === f.lang);
+  if (f.hideInactive) list = list.filter((r) => !r.inactive);
+  if (f.onlyPicks) list = list.filter((r) => r.pick);
+  if (ql) list = list.filter((r) => (r.full_name + ' ' + (r.description || '') + ' ' + why(r) + ' ' + (r.topics || []).join(' ')).toLowerCase().includes(ql));
+  list = sortRepos(list, f.sort);
+  const total = list.length;
+  const shown = list.slice(0, state.shown);
+  const rankBase = f.sort === 'stars' && !ql && !f.lang && !f.hideInactive && !f.onlyPicks;
+  box.innerHTML = `${total ? `<div class="repo-grid${state.view === 'list' ? ' list' : ''}" id="repoGrid">${shown.map((r, i) => repoCard(r, i, { cat: id, rank: rankBase ? i + 1 : null })).join('')}</div>` : `<div class="empty"><div class="big" aria-hidden="true">🔍</div><b>${esc(t('no_results'))}</b><br><span class="hint">${esc(t('no_results_hint'))}</span></div>`}
+  ${total > shown.length ? `<div class="load-more"><button type="button" class="btn" id="loadMore">${esc(t('load_more'))} (${total - shown.length})</button></div>` : ''}`;
+  const rc = $('#catToolbar .result-count');
+  if (rc) rc.innerHTML = `<b>${total}</b> ${esc(t('results'))}`;
+  announce(`${total} ${t('results')}`);
+  $('#loadMore')?.addEventListener('click', () => { const prev = state.shown; state.shown += PAGE; renderCategoryResults(c, state.route.params, prev); });
+  if (focusFrom != null) $('#repoGrid')?.children[focusFrom]?.querySelector('a')?.focus();
+}
+
+function renderSearch(focusFrom) {
   const q = state.route.q.trim();
   const list = q ? searchRepos(q) : [];
   const ql = q.toLowerCase();
   const cats = state.db.categories.filter((c) => (c.name_vi + ' ' + c.name_en + ' ' + c.keywords.join(' ') + ' ' + c.topics.join(' ')).toLowerCase().includes(ql)).slice(0, 8);
   const shown = list.slice(0, state.shown);
   $('#main').innerHTML = `
-  <div class="crumbs"><a href="#/">${esc(t('home'))}</a> › ${esc(t('search_for'))} “${esc(q)}”</div>
-  <h1 style="margin:0 0 6px;font-size:26px">${esc(t('search_for'))} <em>${esc(q)}</em> <span class="hint" style="font-size:15px;font-weight:400">· ${list.length} ${esc(t('results'))}</span></h1>
-  ${cats.length ? `<div class="hint">${esc(t('matching_cats'))}:</div><div class="search-cats">${cats.map((c) => `<a class="chip" href="${catHref(c.id)}">${esc(c.icon)} ${esc(catName(c))} <span class="hint">(${c.count})</span></a>`).join('')}</div>` : ''}
-  ${list.length ? `<div class="repo-grid${state.view === 'list' ? ' list' : ''}">${shown.map((r) => repoCard(r)).join('')}</div>` : `<div class="empty"><div class="big">🔍</div><b>${esc(t('no_results'))}</b><br><span class="hint">${esc(t('no_results_hint'))}</span></div>`}
+  <nav class="crumbs" aria-label="${esc(t('a_breadcrumb'))}"><a href="#/">${esc(t('home'))}</a> › <span aria-current="page">${esc(t('search_for'))} “${esc(q)}”</span></nav>
+  <h1 tabindex="-1" style="margin:0 0 6px;font-size:26px">${esc(t('search_for'))} <em>${esc(q)}</em> <span class="hint" style="font-size:15px;font-weight:400">· ${list.length} ${esc(t('results'))}</span></h1>
+  ${cats.length ? `<div class="hint">${esc(t('matching_cats'))}:</div><div class="search-cats">${cats.map((c) => `<a class="chip" href="${catHref(c.id)}"><span aria-hidden="true">${esc(c.icon)}</span> ${esc(catName(c))} <span class="hint">(${c.count})</span></a>`).join('')}</div>` : ''}
+  ${list.length ? `<div class="repo-grid${state.view === 'list' ? ' list' : ''}" id="repoGrid">${shown.map((r) => repoCard(r)).join('')}</div>` : `<div class="empty"><div class="big" aria-hidden="true">🔍</div><b>${esc(t('no_results'))}</b><br><span class="hint">${esc(t('no_results_hint'))}</span></div>`}
   ${list.length > shown.length ? `<div class="load-more"><button type="button" class="btn" id="loadMore">${esc(t('load_more'))} (${list.length - shown.length})</button></div>` : ''}`;
-  $('#loadMore')?.addEventListener('click', () => { state.shown += PAGE; render(); });
+  announce(`${list.length} ${t('results')}`);
+  $('#loadMore')?.addEventListener('click', () => { const prev = state.shown; state.shown += PAGE; renderSearch(prev); });
+  if (focusFrom != null) $('#repoGrid')?.children[focusFrom]?.querySelector('a')?.focus();
   document.title = `“${q}” — DaRepo`;
 }
 
@@ -337,41 +409,65 @@ function parseRoute() {
   return { view: 'home', params, anchor: raw.startsWith('#g-') ? raw.slice(1) : null };
 }
 
-function render() {
+function render(opts = {}) {
   if (!state.db) return;
   const prev = state.route;
   state.route = parseRoute();
-  if (!prev || prev.view !== state.route.view || prev.id !== state.route.id || prev.q !== state.route.q) { state.shown = PAGE; }
+  const changed = !prev || prev.view !== state.route.view || prev.id !== state.route.id || prev.q !== state.route.q;
+  if (changed) state.shown = PAGE;
   renderSidebar();
   if (state.route.view === 'category') renderCategory();
   else if (state.route.view === 'search') renderSearch();
   else renderHome();
   renderFooter();
   applyLang();
-  if (state.route.view === 'search') $('#q').value = state.route.q; else if (state.route.view === 'home' && !prev) $('#q').value = '';
-  if (!prev || prev.view !== state.route.view || prev.id !== state.route.id || prev.q !== state.route.q) {
-    if (state.route.anchor) document.getElementById(state.route.anchor)?.scrollIntoView(); else window.scrollTo({ top: 0 });
+  const qEl = $('#q');
+  if (document.activeElement !== qEl) qEl.value = state.route.view === 'search' ? state.route.q : '';
+  if (changed) {
+    if (state.route.anchor) document.getElementById(state.route.anchor)?.scrollIntoView();
+    else window.scrollTo({ top: 0 });
+    // Move focus to the new page heading after navigation (not while the user is typing, not on first load).
+    if (prev && !opts.quiet) ($('#main h1') || $('#main')).focus({ preventScroll: true });
   }
-  document.body.classList.remove('nav-open'); $('#navBackdrop').hidden = true; $('#navToggle').setAttribute('aria-expanded', 'false');
+  if (document.body.classList.contains('nav-open')) toggleNav(false);
 }
 
 /* ---------- boot ---------- */
 async function boot() {
   loadPrefs(); applyTheme(); applyLang();
   $('#langToggle').addEventListener('click', () => { state.lang = state.lang === 'vi' ? 'en' : 'vi'; savePref('lang', state.lang); render(); applyLang(); });
-  $('#themeToggle').addEventListener('click', () => { state.theme = state.theme === 'auto' ? 'dark' : state.theme === 'dark' ? 'light' : 'auto'; savePref('theme', state.theme); applyTheme(); toast(state.theme); });
+  $('#themeToggle').addEventListener('click', () => { state.theme = state.theme === 'auto' ? 'dark' : state.theme === 'dark' ? 'light' : 'auto'; savePref('theme', state.theme); applyTheme(); toast(t('theme_' + state.theme)); });
   $('#searchForm').addEventListener('submit', (e) => { e.preventDefault(); const q = $('#q').value.trim(); location.hash = q ? `#/s/${encodeURIComponent(q)}` : '#/'; });
-  let st; $('#q').addEventListener('input', () => { clearTimeout(st); st = setTimeout(() => { const q = $('#q').value.trim(); if (q.length >= 2) location.hash = `#/s/${encodeURIComponent(q)}`; else if (!q && state.route?.view === 'search') location.hash = '#/'; }, 300); });
-  document.addEventListener('keydown', (e) => { if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement?.tagName || '')) { e.preventDefault(); $('#q').focus(); $('#q').select(); } if (e.key === 'Escape' && document.body.classList.contains('nav-open')) { document.body.classList.remove('nav-open'); $('#navBackdrop').hidden = true; } });
-  const toggleNav = (open) => { document.body.classList.toggle('nav-open', open); $('#navBackdrop').hidden = !open; $('#navToggle').setAttribute('aria-expanded', String(open)); };
+  // Live search while typing: replace the history entry (one Back press returns to where the user came from).
+  let st; let searchOrigin = null;
+  $('#q').addEventListener('input', () => {
+    clearTimeout(st);
+    st = setTimeout(() => {
+      const q = $('#q').value.trim();
+      let next = null;
+      if (q.length >= 2) next = `#/s/${encodeURIComponent(q)}`;
+      else if (!q && state.route?.view === 'search') next = searchOrigin || '#/';
+      if (!next || location.hash === next) return;
+      if (state.route?.view !== 'search') { searchOrigin = location.hash || '#/'; history.pushState(null, '', next); }
+      else history.replaceState(null, '', next);
+      render({ quiet: true });
+    }, 300);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement?.tagName || '')) { e.preventDefault(); $('#q').focus(); $('#q').select(); }
+    if (e.key === 'Escape' && document.body.classList.contains('nav-open')) toggleNav(false, true);
+  });
   $('#navToggle').addEventListener('click', () => toggleNav(!document.body.classList.contains('nav-open')));
-  $('#navBackdrop').addEventListener('click', () => toggleNav(false));
+  $('#navBackdrop').addEventListener('click', () => toggleNav(false, true));
+  // Skip link: focus the content instead of letting the hash router treat "#main" as a route.
+  $('.skip-link').addEventListener('click', (e) => { e.preventDefault(); ($('#main h1') || $('#main')).focus(); });
   document.addEventListener('click', async (e) => {
     const b = e.target.closest('.copy-clone'); if (!b) return;
     try { await navigator.clipboard.writeText(b.dataset.clone); toast(t('copied')); } catch { prompt('git clone', b.dataset.clone); }
   });
   document.addEventListener('error', (e) => { if (e.target?.classList?.contains('avatar')) e.target.classList.add('hidden'); }, true);
-  window.addEventListener('hashchange', render);
+  window.addEventListener('hashchange', () => render());
+  window.addEventListener('popstate', () => render());
 
   try {
     const res = await fetch(DATA_URL, { cache: 'no-cache' });

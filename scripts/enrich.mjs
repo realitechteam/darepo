@@ -36,6 +36,10 @@ const overridesPath = P('data/overrides.json');
 const overrides = existsSync(overridesPath) ? JSON.parse(readFileSync(overridesPath, 'utf8')) : {};
 const OV_ARCHIVED = new Set((overrides.archived || []).map((x) => x.toLowerCase()));
 const OV_EXCLUDE = new Set((overrides.exclude || []).map((x) => x.toLowerCase()));
+const prevOutPath = P('data/repos.json');
+let prevById = new Map();
+try { if (existsSync(prevOutPath)) prevById = new Map(JSON.parse(readFileSync(prevOutPath, 'utf8')).repos.map((r) => [r.id, r])); } catch { /* ignore a corrupt previous file */ }
+const ALLOW_SHRINK = flag('--allow-shrink');
 const cachePath = P('data/cache/meta.json');
 const cache = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, 'utf8')) : {};
 
@@ -133,12 +137,10 @@ async function viaGraphQLBatch(fulls) {
   const j = await res.json().catch(() => null);
   if (!j || !j.data) return null;
   const out = new Map();
-  const errs = new Map();
-  for (const e of j.errors || []) if (e.path?.[0]) errs.set(e.path[0], e.type || e.message);
   fulls.forEach((f, i) => {
     const n = j.data[`r${i}`];
+    // Missing entries (NOT_FOUND) are left to the per-repo REST/ungh path, which follows renames.
     if (n) out.set(key(f), ghqlEntry(n));
-    else if (errs.get(`r${i}`) === 'NOT_FOUND' || /Could not resolve/i.test(errs.get(`r${i}`) || '')) out.set(key(f), { notFound: true });
   });
   return out;
 }
@@ -162,12 +164,31 @@ async function viaShields(full, now) {
     fetchJson(`https://img.shields.io/github/last-commit/${full}.json`),
   ]);
   const bad = (x) => !x || x.error || x.notFound || /not found|invalid|repo not found/i.test(x.message || '');
-  if (bad(stars)) return bad(lang) && bad(last) ? { notFound: true } : null;
+  const saysNotFound = (x) => x && !x.error && /repo not found|not found/i.test(x.message || '');
+  if (bad(stars)) return saysNotFound(stars) && saysNotFound(last) ? { notFound: true } : null;
   const out = { source: 'shields', full_name: full, stars: parseShieldNumber(stars.message), exact: false };
   if (!bad(lang) && lang.name && lang.name !== 'language') out.language = lang.name;
   if (!bad(lic) && lic.message && !/not identifiable|not specified/i.test(lic.message)) out.license = lic.message;
   if (!bad(last)) out.pushed_at = parseRelativeDate(last.message, now);
   return out;
+}
+
+function staleFromPrevious(full) {
+  const r = prevById.get(key(full));
+  if (!r) return null;
+  return {
+    source: `${r.source || 'previous'}-stale`, full_name: r.full_name, description: r.description, homepage: r.homepage,
+    stars: r.stars, forks: r.forks, open_issues: r.open_issues, language: r.language, license: r.license, topics: r.topics,
+    pushed_at: r.pushed_at, created_at: r.created_at, exact: r.exact, stale: true, fetched_at: '1970-01-01T00:00:00.000Z',
+  };
+}
+
+function normalizeHomepage(h) {
+  h = (h || '').trim();
+  if (!h) return null;
+  if (/^https?:\/\//i.test(h)) return h;
+  if (/^[\w-]+(\.[\w-]+)+(\/\S*)?$/i.test(h)) return 'https://' + h;
+  return null;
 }
 
 function titleCaseLanguage(l) {
@@ -194,7 +215,7 @@ async function enrichOne(full, now) {
     if (sh && sh.notFound && !meta) return { notFound: true, fetched_at: new Date(now).toISOString() };
     if (sh && !sh.notFound) meta = meta ? { ...sh, ...meta, language: meta.language || sh.language, license: meta.license || sh.license, pushed_at: meta.pushed_at || sh.pushed_at } : sh;
   }
-  if (!meta) return cached || null;
+  if (!meta) return cached || staleFromPrevious(full);
   meta.language = titleCaseLanguage(meta.language);
   meta.fetched_at = new Date(now).toISOString();
   return meta;
@@ -257,22 +278,36 @@ async function main() {
   mkdirSync(dirname(cachePath), { recursive: true });
   writeFileSync(cachePath, JSON.stringify(cache, null, 1));
 
-  // Assemble output
-  const repos = [];
-  const dropped = [];
+  // Assemble output — group candidates by their resolved name so renamed repos listed twice become one entry.
+  const canon = new Map();
   for (const k of members.keys()) {
     const { full, entries } = members.get(k);
     const meta = cache[k];
+    const ck = meta && !meta.notFound && meta.full_name ? key(meta.full_name) : k;
+    if (!canon.has(ck)) canon.set(ck, { full, k, aliases: new Set([k]), entries: [] });
+    const slot = canon.get(ck);
+    slot.aliases.add(k);
+    for (const e of entries) {
+      const same = slot.entries.find((x) => x.category === e.category);
+      if (!same) slot.entries.push({ ...e });
+      else { same.pick = same.pick || e.pick; if (!same.why_vi && e.why_vi) { same.why_vi = e.why_vi; same.why_en = e.why_en; } }
+    }
+  }
+  const repos = [];
+  const dropped = [];
+  for (const [ck, { full, k, aliases, entries }] of canon) {
+    const meta = cache[k];
+    const hit = (set) => set.has(ck) || [...aliases].some((a) => set.has(a));
     if (!meta || meta.notFound) { dropped.push({ repo: full, reason: meta?.notFound ? 'not-found' : 'no-metadata' }); continue; }
-    if (OV_EXCLUDE.has(k)) { dropped.push({ repo: full, reason: 'excluded-by-override' }); continue; }
-    if (meta.archived || meta.disabled || OV_ARCHIVED.has(k)) { dropped.push({ repo: full, reason: 'archived' }); continue; }
+    if (hit(OV_EXCLUDE)) { dropped.push({ repo: full, reason: 'excluded-by-override' }); continue; }
+    if (meta.archived || meta.disabled || hit(OV_ARCHIVED)) { dropped.push({ repo: full, reason: 'archived' }); continue; }
     const [owner, name] = (meta.full_name || full).split('/');
     const pushed = meta.pushed_at ? Date.parse(meta.pushed_at) : null;
     const daysSincePush = pushed ? Math.round((now - pushed) / 86400e3) : null;
-    const primary = entries[0];
+    const primary = entries.find((e) => e.why_vi || e.why_en) || entries[0];
     repos.push({
       id: `${owner}/${name}`.toLowerCase(), owner, name, full_name: `${owner}/${name}`, url: `https://github.com/${owner}/${name}`,
-      description: meta.description || null, homepage: meta.homepage || null,
+      description: meta.description || null, homepage: normalizeHomepage(meta.homepage),
       stars: meta.stars ?? null, forks: meta.forks ?? null, open_issues: meta.open_issues ?? null,
       language: meta.language || null, license: meta.license || null, topics: (meta.topics || []).slice(0, 12),
       pushed_at: meta.pushed_at || null, created_at: meta.created_at || null, days_since_push: daysSincePush,
@@ -281,8 +316,15 @@ async function main() {
       categories: entries.map((e) => e.category),
       why: { vi: primary.why_vi, en: primary.why_en },
       pick: entries.some((e) => e.pick),
-      tags: [...new Set(entries.flatMap((e) => e.tags))].slice(0, 8),
+      tags: [...new Set(entries.flatMap((e) => e.tags))].filter((x) => x !== 'seed').slice(0, 8),
     });
+  }
+  // Safety net for scheduled CI runs: refuse to publish if many repos lost their metadata (network/API trouble).
+  const noMeta = dropped.filter((d) => d.reason === 'no-metadata').length;
+  if (!ALLOW_SHRINK && noMeta > Math.max(10, canon.size * 0.05)) {
+    console.error(`✗ ${noMeta} repos have no metadata (network/API problem?) — not writing data/repos.json. Re-run, or pass --allow-shrink.`);
+    writeFileSync(P('data/cache/dropped.json'), JSON.stringify(dropped, null, 2));
+    process.exit(2);
   }
   repos.sort((a, b) => (b.stars ?? -1) - (a.stars ?? -1) || a.full_name.localeCompare(b.full_name));
 
