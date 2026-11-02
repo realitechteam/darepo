@@ -3016,17 +3016,6 @@
    "confidence": "high"
   },
   {
-   "repo": "lunary-ai/lunary",
-   "why_vi": "Nền tảng quan sát, quản lý prompt và đánh giá LLM mã nguồn mở, gọn nhẹ và dễ tự host cho đội nhỏ.",
-   "why_en": "Open-source LLM observability, prompt management and evaluation platform, lightweight and easy to self-host for small teams.",
-   "pick": false,
-   "tags": [
-    "observability",
-    "prompt-management"
-   ],
-   "confidence": "high"
-  },
-  {
    "repo": "confident-ai/deepeval",
    "why_vi": "Framework unit test cho LLM kiểu pytest với hơn 30 metric như hallucination, faithfulness, G-Eval, chạy được trong CI.",
    "why_en": "Pytest-style unit testing framework for LLM outputs with 30+ metrics like hallucination, faithfulness and G-Eval, CI-ready.",
@@ -4749,7 +4738,7 @@
    "confidence": "high"
   },
   {
-   "repo": "seldon-io/seldon-core",
+   "repo": "SeldonIO/seldon-core",
    "why_vi": "Nền tảng triển khai mô hình trên Kubernetes với đồ thị suy luận, A/B testing và giám sát, phổ biến trong doanh nghiệp.",
    "why_en": "Kubernetes model deployment platform with inference graphs, A/B testing and monitoring, popular in enterprises.",
    "pick": false,
@@ -8469,7 +8458,7 @@
    "confidence": "high"
   },
   {
-   "repo": "tinybase/tinybase",
+   "repo": "tinyplex/tinybase",
    "why_vi": "Kho dữ liệu phản ứng chạy trên client với bảng và index, hỗ trợ persist và đồng bộ cho ứng dụng local-first.",
    "why_en": "Reactive client-side data store with tables and indexes, plus persistence and sync for local-first apps.",
    "pick": false,
@@ -11530,7 +11519,7 @@
    "confidence": "high"
   },
   {
-   "repo": "electron-vite/electron-vite",
+   "repo": "alex8088/electron-vite",
    "why_vi": "Công cụ build Electron thế hệ mới dựa trên Vite, hot reload nhanh cho cả main, preload và renderer.",
    "why_en": "Next-generation Electron build tool powered by Vite, with fast hot reload across main, preload and renderer processes.",
    "pick": false,
@@ -12731,7 +12720,7 @@
    "confidence": "high"
   },
   {
-   "repo": "yaak-app/yaak",
+   "repo": "mountain-loop/yaak",
    "why_vi": "API client desktop mới viết bằng Tauri, giao diện nhanh và tối giản, hỗ trợ REST, GraphQL, gRPC, WebSocket và SSE.",
    "why_en": "Newer Tauri-based desktop API client with a fast minimal UI supporting REST, GraphQL, gRPC, WebSockets and SSE.",
    "pick": false,
@@ -12778,7 +12767,7 @@
    "confidence": "high"
   },
   {
-   "repo": "hurl-dev/hurl",
+   "repo": "Orange-OpenSource/hurl",
    "why_vi": "Công cụ dòng lệnh chạy và kiểm thử HTTP request từ file text đơn giản, tiện tích hợp vào CI và tài liệu hóa API.",
    "why_en": "CLI that runs and tests HTTP requests defined in plain-text files, handy for CI pipelines and documenting API flows.",
    "pick": false,
@@ -18196,18 +18185,6 @@
     "paas",
     "kubernetes",
     "oam"
-   ],
-   "confidence": "high"
-  },
-  {
-   "repo": "porter-dev/porter",
-   "why_vi": "PaaS chạy trên Kubernetes trong tài khoản cloud của bạn, mang trải nghiệm Heroku lên AWS, GCP và Azure.",
-   "why_en": "Kubernetes-powered PaaS that runs inside your own cloud account, bringing a Heroku experience to AWS, GCP and Azure.",
-   "pick": false,
-   "tags": [
-    "paas",
-    "kubernetes",
-    "aws"
    ],
    "confidence": "high"
   },
@@ -29737,18 +29714,6 @@
     "python",
     "exercises",
     "beginner"
-   ],
-   "confidence": "high"
-  },
-  {
-   "repo": "rby90/project-based-tutorials-in-c",
-   "why_vi": "Tổng hợp hướng dẫn xây dựng dự án bằng C như shell, hệ điều hành, trình thông dịch, cho người muốn học lập trình hệ thống.",
-   "why_en": "Curated C project tutorials like shells, operating systems and interpreters for learners heading into systems programming.",
-   "pick": false,
-   "tags": [
-    "c",
-    "tutorials",
-    "systems"
    ],
    "confidence": "high"
   },

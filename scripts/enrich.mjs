@@ -38,7 +38,7 @@ const OV_ARCHIVED = new Set((overrides.archived || []).map((x) => x.toLowerCase(
 const OV_EXCLUDE = new Set((overrides.exclude || []).map((x) => x.toLowerCase()));
 const prevOutPath = P('data/repos.json');
 let prevById = new Map();
-try { if (existsSync(prevOutPath)) prevById = new Map(JSON.parse(readFileSync(prevOutPath, 'utf8')).repos.map((r) => [r.id, r])); } catch { /* ignore a corrupt previous file */ }
+try { if (existsSync(prevOutPath)) prevById = new Map(JSON.parse(readFileSync(prevOutPath, 'utf8')).repos.map((r) => [(r.id || r.full_name).toLowerCase(), r])); } catch { /* ignore a corrupt previous file */ }
 const ALLOW_SHRINK = flag('--allow-shrink');
 const cachePath = P('data/cache/meta.json');
 const cache = existsSync(cachePath) ? JSON.parse(readFileSync(cachePath, 'utf8')) : {};
@@ -305,12 +305,13 @@ async function main() {
     const pushed = meta.pushed_at ? Date.parse(meta.pushed_at) : null;
     const daysSincePush = pushed ? Math.round((now - pushed) / 86400e3) : null;
     const primary = entries.find((e) => e.why_vi || e.why_en) || entries[0];
+    // Compact record: id/owner/name/url are derived from full_name in the browser.
     repos.push({
-      id: `${owner}/${name}`.toLowerCase(), owner, name, full_name: `${owner}/${name}`, url: `https://github.com/${owner}/${name}`,
+      full_name: `${owner}/${name}`,
       description: meta.description || null, homepage: normalizeHomepage(meta.homepage),
-      stars: meta.stars ?? null, forks: meta.forks ?? null, open_issues: meta.open_issues ?? null,
-      language: meta.language || null, license: meta.license || null, topics: (meta.topics || []).slice(0, 12),
-      pushed_at: meta.pushed_at || null, created_at: meta.created_at || null, days_since_push: daysSincePush,
+      stars: meta.stars ?? null, forks: meta.forks ?? null,
+      language: meta.language || null, license: meta.license || null, topics: (meta.topics || []).slice(0, 8),
+      pushed_at: meta.pushed_at || null, created_at: meta.created_at || null,
       inactive: daysSincePush != null ? daysSincePush > INACTIVE_DAYS : false,
       exact: !!meta.exact, source: meta.source,
       categories: entries.map((e) => e.category),
@@ -331,16 +332,17 @@ async function main() {
   const counts = {};
   for (const r of repos) for (const c of r.categories) counts[c] = (counts[c] || 0) + 1;
   const sources = {};
-  for (const r of repos) sources[r.source] = (sources[r.source] || 0) + 1;
+  for (const r of repos) { sources[r.source] = (sources[r.source] || 0) + 1; }
   const out = {
     generated_at: new Date(now).toISOString(),
     source: Object.keys(sources).sort((a, b) => sources[b] - sources[a]).join('+') || 'none',
     sources,
     stats: { repos: repos.length, categories: categoriesFile.categories.length, dropped: dropped.length },
     groups: categoriesFile.groups,
-    categories: categoriesFile.categories.map((c) => ({ ...c, count: counts[c.id] || 0 })),
+    categories: categoriesFile.categories.map(({ example_repos, ...c }) => ({ ...c, count: counts[c.id] || 0 })),
     repos,
   };
+  for (const r of repos) delete r.source; // provenance is summarised in `sources`; not needed per repo
   mkdirSync(P('data'), { recursive: true });
   writeFileSync(P('data/repos.json'), JSON.stringify(out));
   writeFileSync(P('data/cache/dropped.json'), JSON.stringify(dropped, null, 2));

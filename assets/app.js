@@ -473,6 +473,7 @@ async function boot() {
     const res = await fetch(DATA_URL, { cache: 'no-cache' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const db = await res.json();
+    for (const r of db.repos) { [r.owner, r.name] = r.full_name.split('/'); r.id = r.full_name.toLowerCase(); r.url = `https://github.com/${r.full_name}`; }
     state.db = db;
     state.catById = new Map(db.categories.map((c) => [c.id, c]));
     state.groupById = new Map(db.groups.map((g) => [g.id, g]));
