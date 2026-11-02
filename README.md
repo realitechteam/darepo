@@ -8,10 +8,11 @@
 
 ## Tính năng
 
-- 🗂 **Hàng chục danh mục** gom theo nhóm, mỗi repo có ghi chú ngắn *vì sao nên xem* (song ngữ Việt/Anh).
+- 🗂 **66 danh mục trong 12 nhóm**, khoảng **2.400 repo** được tuyển chọn; mỗi repo có ghi chú ngắn *vì sao nên xem* (song ngữ Việt/Anh) và 5–8 repo *Đề xuất* mỗi danh mục.
+- 🇻🇳 Danh mục riêng cho **cộng đồng lập trình viên Việt Nam**: dự án của dev Việt và công cụ cho tiếng Việt.
 - ⭐ **Số liệu thật** từ GitHub: sao, fork, ngôn ngữ, giấy phép, lần cập nhật gần nhất; làm mới **tự động hằng tuần** bằng GitHub Actions.
 - 🔎 Tìm kiếm toàn trang, lọc theo ngôn ngữ, sắp xếp (sao / hoạt động gần đây / fork / mới / tên), ẩn repo ít hoạt động, chỉ xem *Đề xuất*.
-- 🌗 Giao diện sáng/tối, song ngữ VI/EN, chạy tốt trên điện thoại, không cần build (HTML/CSS/JS thuần).
+- 🌗 Giao diện sáng/tối, song ngữ VI/EN, chạy tốt trên điện thoại, hỗ trợ bàn phím và trình đọc màn hình, không cần build (HTML/CSS/JS thuần).
 - 🔗 Mỗi danh mục có link chia sẻ riêng (`#/c/<id>?sort=…&lang=…`).
 - 💡 Cộng đồng gợi ý repo mới qua [issue template](https://github.com/realitechteam/darepo/issues/new?template=suggest-repo.yml).
 
@@ -28,6 +29,21 @@ data/repos.json         DỮ LIỆU ĐÃ LÀM GIÀU mà trang web đọc (sinh r
 scripts/enrich.mjs      lấy số liệu từ GitHub và sinh data/repos.json
 .github/workflows/      refresh dữ liệu hằng tuần + deploy GitHub Pages
 ```
+
+## Triển khai (GitHub Pages)
+
+1. Vào **Settings → Pages** của repo, chọn **Source: GitHub Actions** (làm một lần).
+2. Merge vào `main`: workflow *Refresh data & deploy site* sẽ deploy trang lên `https://<org>.github.io/darepo/`.
+3. Mỗi thứ Hai, workflow tự lấy lại số liệu bằng `GITHUB_TOKEN` (GitHub GraphQL), commit `data/repos.json` rồi deploy lại. Có thể chạy tay bằng *Run workflow*.
+
+Script làm giàu dữ liệu có cơ chế an toàn: nếu nhiều repo không lấy được số liệu (lỗi mạng/API), nó dùng lại dữ liệu cũ và từ chối ghi đè, nên trang không bao giờ bị rỗng.
+
+## Cách tuyển chọn
+
+- Mỗi danh mục bắt đầu từ các trang GitHub Topics (sắp xếp theo sao), danh sách *awesome* và tìm kiếm web.
+- Người tuyển chọn (AI có kiểm duyệt) giữ lại repo có **mục đích chính** đúng danh mục, loại repo xếp nhầm chỗ, bổ sung các dự án kinh điển còn thiếu và viết ghi chú.
+- Repo **archived** bị loại (kiểm tra trực tiếp trên GitHub); repo không có commit trong 12 tháng được gắn nhãn *Ít hoạt động*.
+- Repo đổi tên được gộp về tên mới, kể cả khi danh sách liệt kê cả tên cũ và tên mới.
 
 ## Chạy local
 
@@ -69,7 +85,9 @@ Quy tắc xếp hạng trong một danh mục: mặc định theo **số sao**; 
 
 🌐 **Live site:** https://realitechteam.github.io/darepo/
 
-**Features:** dozens of categories grouped by area, a short bilingual *why it matters* note per repo, real GitHub stats (stars, forks, language, license, last push) refreshed weekly by GitHub Actions, full-text search, language filter, sorting, inactive-repo filter, editors' picks, dark mode, mobile-friendly, zero build step, shareable category links, and a community [suggestion template](https://github.com/realitechteam/darepo/issues/new?template=suggest-repo.yml).
+**Features:** 66 categories in 12 groups (about 2,400 curated repos), including a Vietnamese developer community category, a short bilingual *why it matters* note per repo, real GitHub stats (stars, forks, language, license, last push) refreshed weekly by GitHub Actions, full-text search, language filter, sorting, inactive-repo filter, editors' picks, dark mode, mobile-friendly, zero build step, shareable category links, and a community [suggestion template](https://github.com/realitechteam/darepo/issues/new?template=suggest-repo.yml).
+
+**Deploy:** set *Settings → Pages → Source* to *GitHub Actions* once, then merge to `main`; the workflow deploys and refreshes stats every Monday.
 
 **Run locally:** `node scripts/enrich.mjs` (set `GITHUB_TOKEN` for exact, batched GraphQL lookups; otherwise it falls back to ungh.cc + shields.io), then serve the folder over HTTP (`python3 -m http.server 8080`).
 
