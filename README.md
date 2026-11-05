@@ -36,6 +36,12 @@ scripts/enrich.mjs      lấy số liệu từ GitHub và sinh data/repos.json
 2. Merge vào `main`: workflow *Refresh data & deploy site* sẽ deploy trang lên `https://<org>.github.io/darepo/`.
 3. Mỗi thứ Hai, workflow tự lấy lại số liệu bằng `GITHUB_TOKEN` (GitHub GraphQL), commit `data/repos.json` rồi deploy lại. Có thể chạy tay bằng *Run workflow*.
 
+### Hoặc Cloudflare Pages (chạy được cả khi repo private)
+
+1. Tạo API token tại Cloudflare: *My Profile → API Tokens → Create Token*, quyền **Account → Cloudflare Pages → Edit**.
+2. Thêm hai secret trong *Settings → Secrets and variables → Actions* của repo: `CLOUDFLARE_API_TOKEN` và `CLOUDFLARE_ACCOUNT_ID` (Account ID ở trang tổng quan Cloudflare).
+3. Push bất kỳ nhánh nào (hoặc *Run workflow* "Deploy to Cloudflare Pages"): `main` lên `https://darepo.pages.dev`, nhánh khác có link preview riêng.
+
 Script làm giàu dữ liệu có cơ chế an toàn: nếu nhiều repo không lấy được số liệu (lỗi mạng/API), nó dùng lại dữ liệu cũ và từ chối ghi đè, nên trang không bao giờ bị rỗng.
 
 ## Cách tuyển chọn
