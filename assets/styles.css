@@ -174,6 +174,7 @@ img { max-width: 100%; }
 .badge { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 999px; line-height: 1.5; }
 .badge-pick { background: var(--pick-soft); color: var(--pick); }
 .badge-inactive { background: var(--warn-soft); color: var(--warn); }
+.badge-gain { background: #dcfce7; color: #14532d; }
 .badge-new { background: var(--accent-soft); color: var(--accent); }
 .desc { margin: 0; font-size: 13.5px; color: var(--fg); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .why { margin: 0; font-size: 13px; color: var(--fg-muted); padding: 8px 10px; border-left: 3px solid var(--accent); background: var(--bg-soft); border-radius: 0 8px 8px 0; }

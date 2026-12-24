@@ -216,7 +216,10 @@ async function enrichOne(full, now) {
     if (sh && !sh.notFound) meta = meta ? { ...sh, ...meta, language: meta.language || sh.language, license: meta.license || sh.license, pushed_at: meta.pushed_at || sh.pushed_at } : sh;
   }
   if (!meta) return cached || staleFromPrevious(full);
-  meta.language = titleCaseLanguage(meta.language);
+  // A failed language/license lookup must not blank out what we already knew.
+  const prev = prevById.get(key(meta.full_name || full));
+  meta.language = titleCaseLanguage(meta.language) || prev?.language || null;
+  meta.license = meta.license || prev?.license || null;
   meta.fetched_at = new Date(now).toISOString();
   return meta;
 }
@@ -329,6 +332,20 @@ async function main() {
   }
   repos.sort((a, b) => (b.stars ?? -1) - (a.stars ?? -1) || a.full_name.localeCompare(b.full_name));
 
+  // Star growth against the newest snapshot that is at least 7 days old (else the oldest one we have).
+  const histPath = P('data/history.json');
+  const history = existsSync(histPath) ? JSON.parse(readFileSync(histPath, 'utf8')) : {};
+  const today = new Date(now).toISOString().slice(0, 10);
+  const weekAgo = new Date(now - 7 * 86400e3).toISOString().slice(0, 10);
+  const past = Object.keys(history).filter((x) => x < today).sort();
+  const base = past.filter((x) => x <= weekAgo).pop() || past[0] || null;
+  if (base) for (const r of repos) {
+    const was = history[base][r.full_name.toLowerCase()];
+    if (was != null && r.stars != null && r.exact) r.gain = r.stars - was;
+  }
+  history[today] = Object.fromEntries(repos.filter((r) => r.stars != null && r.exact).map((r) => [r.full_name.toLowerCase(), r.stars]));
+  for (const x of Object.keys(history)) if (x < today && x !== base && x < weekAgo) delete history[x];
+
   const counts = {};
   for (const r of repos) for (const c of r.categories) counts[c] = (counts[c] || 0) + 1;
   const sources = {};
@@ -338,6 +355,7 @@ async function main() {
     source: Object.keys(sources).sort((a, b) => sources[b] - sources[a]).join('+') || 'none',
     sources,
     stats: { repos: repos.length, categories: categoriesFile.categories.length, dropped: dropped.length },
+    gain_since: base,
     groups: categoriesFile.groups,
     categories: categoriesFile.categories.map(({ example_repos, ...c }) => ({ ...c, count: counts[c.id] || 0 })),
     repos,
@@ -345,6 +363,7 @@ async function main() {
   for (const r of repos) delete r.source; // provenance is summarised in `sources`; not needed per repo
   mkdirSync(P('data'), { recursive: true });
   writeFileSync(P('data/repos.json'), JSON.stringify(out));
+  if (!ONLY && !LIMIT) writeFileSync(histPath, JSON.stringify(history));
   writeFileSync(P('data/cache/dropped.json'), JSON.stringify(dropped, null, 2));
   writeFileSync(P('data/cache/inactive.json'), JSON.stringify(repos.filter((r) => r.inactive).map((r) => ({ repo: r.full_name, pushed_at: r.pushed_at, stars: r.stars })), null, 2));
   console.log(`\nwrote data/repos.json: ${repos.length} repos, ${dropped.length} dropped (see data/cache/dropped.json)`);

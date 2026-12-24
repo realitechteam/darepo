@@ -1,16 +1,55 @@
-# DaRepo — Repo GitHub tốt nhất theo từng lĩnh vực
+# DaRepo: the best GitHub repos in every category
 
-> **Tiếng Việt** · [English below](#english)
+**English** · [Tiếng Việt](#tieng-viet)
+
+2,400+ GitHub repositories in 66 categories, each with a one-line reason to care. English and Vietnamese.
+
+**Live site:** https://darepo.pages.dev/
+
+- **Today's 5:** a fresh set of picks every day.
+- **Fastest growing:** stars gained since the last baseline snapshot.
+- **Browse and filter:** search, language filter, sorting, picks only, hide inactive.
+- **Clean data:** archived repos are dropped, and repos with no push in 12 months are labelled.
+- **No build step:** plain HTML, CSS and JavaScript. Dark mode, mobile and keyboard friendly.
+
+Lists were curated by AI agents from GitHub Topics, awesome lists and web search. Corrections are welcome.
+
+## Run locally
+
+```bash
+GITHUB_TOKEN=... node scripts/enrich.mjs --force   # exact stats through the GitHub API
+node scripts/enrich.mjs                            # no token: ungh.cc and shields.io
+python3 -m http.server 8080
+```
+
+## Deploy
+
+Add the repository secrets `CLOUDFLARE_API_TOKEN` (permission: Cloudflare Pages, Edit) and `CLOUDFLARE_ACCOUNT_ID`, then merge to `main`. Stats refresh every day at 03:17 UTC and each refresh is deployed.
+
+## Contribute
+
+Open an [issue](https://github.com/realitechteam/darepo/issues/new?template=suggest-repo.yml), or add an entry to `data/candidates.json` and run `npm run check`:
+
+```json
+{ "repo": "owner/name", "why_en": "Why it matters", "why_vi": "Vì sao đáng xem", "pick": false }
+```
+
+License: MIT.
+
+---
+
+<a id="tieng-viet"></a>
+# Tiếng Việt
 
 **DaRepo** là trang web tĩnh tổng hợp những repository GitHub đáng xem nhất ở **mọi lĩnh vực** — AI/LLM, web, mobile, DevOps, dữ liệu, bảo mật, hệ thống, game, blockchain, học lập trình, phỏng vấn, awesome lists… — để gợi ý cho cộng đồng lập trình viên Việt Nam.
 
-🌐 **Trang web:** https://realitechteam.github.io/darepo/
+🌐 **Trang web:** https://darepo.pages.dev/
 
 ## Tính năng
 
 - 🗂 **66 danh mục trong 12 nhóm**, khoảng **2.400 repo** được tuyển chọn; mỗi repo có ghi chú ngắn *vì sao nên xem* (song ngữ Việt/Anh) và 5–8 repo *Đề xuất* mỗi danh mục.
 - 🇻🇳 Danh mục riêng cho **cộng đồng lập trình viên Việt Nam**: dự án của dev Việt và công cụ cho tiếng Việt.
-- ⭐ **Số liệu thật** từ GitHub: sao, fork, ngôn ngữ, giấy phép, lần cập nhật gần nhất; làm mới **tự động hằng tuần** bằng GitHub Actions.
+- ⭐ **Số liệu thật** từ GitHub: sao, fork, ngôn ngữ, giấy phép, lần cập nhật gần nhất; làm mới **tự động hằng ngày** bằng GitHub Actions.
 - 🔎 Tìm kiếm toàn trang, lọc theo ngôn ngữ, sắp xếp (sao / hoạt động gần đây / fork / mới / tên), ẩn repo ít hoạt động, chỉ xem *Đề xuất*.
 - 🌗 Giao diện sáng/tối, song ngữ VI/EN, chạy tốt trên điện thoại, hỗ trợ bàn phím và trình đọc màn hình, không cần build (HTML/CSS/JS thuần).
 - 🔗 Mỗi danh mục có link chia sẻ riêng (`#/c/<id>?sort=…&lang=…`).
@@ -27,16 +66,10 @@ data/candidates.json    danh sách repo ứng viên theo danh mục + ghi chú "
 data/overrides.json     repo bị loại thủ công (archived / exclude)
 data/repos.json         DỮ LIỆU ĐÃ LÀM GIÀU mà trang web đọc (sinh ra bởi script)
 scripts/enrich.mjs      lấy số liệu từ GitHub và sinh data/repos.json
-.github/workflows/      refresh dữ liệu hằng tuần + deploy GitHub Pages
+.github/workflows/      refresh dữ liệu hằng ngày + deploy Cloudflare Pages
 ```
 
-## Triển khai (GitHub Pages)
-
-1. Vào **Settings → Pages** của repo, chọn **Source: GitHub Actions** (làm một lần).
-2. Merge vào `main`: workflow *Refresh data & deploy site* sẽ deploy trang lên `https://<org>.github.io/darepo/`.
-3. Mỗi thứ Hai, workflow tự lấy lại số liệu bằng `GITHUB_TOKEN` (GitHub GraphQL), commit `data/repos.json` rồi deploy lại. Có thể chạy tay bằng *Run workflow*.
-
-### Hoặc Cloudflare Pages (chạy được cả khi repo private)
+## Triển khai (Cloudflare Pages)
 
 1. Tạo API token tại Cloudflare: *My Profile → API Tokens → Create Token*, quyền **Account → Cloudflare Pages → Edit**.
 2. Thêm hai secret trong *Settings → Secrets and variables → Actions* của repo: `CLOUDFLARE_API_TOKEN` và `CLOUDFLARE_ACCOUNT_ID` (Account ID ở trang tổng quan Cloudflare).
@@ -81,22 +114,3 @@ Quy tắc xếp hạng trong một danh mục: mặc định theo **số sao**; 
 
 - GitHub GraphQL/REST API (khi có `GITHUB_TOKEN`, ví dụ trong GitHub Actions) — số liệu chính xác, bao gồm trạng thái archived và topics.
 - [ungh.cc](https://ungh.cc) (proxy công khai của unjs) và [shields.io](https://shields.io) — dự phòng khi không có token; số sao từ shields.io được làm tròn và hiển thị kèm dấu `~`.
-
----
-
-<a id="english"></a>
-# DaRepo — The best GitHub repos in every category
-
-**DaRepo** is a static website that maps the most notable GitHub repositories across **every category** — AI/LLM, web, mobile, DevOps, data, security, systems, games, blockchain, learning, interview prep, awesome lists… — curated for the developer community (UI in Vietnamese and English).
-
-🌐 **Live site:** https://realitechteam.github.io/darepo/
-
-**Features:** 66 categories in 12 groups (about 2,400 curated repos), including a Vietnamese developer community category, a short bilingual *why it matters* note per repo, real GitHub stats (stars, forks, language, license, last push) refreshed weekly by GitHub Actions, full-text search, language filter, sorting, inactive-repo filter, editors' picks, dark mode, mobile-friendly, zero build step, shareable category links, and a community [suggestion template](https://github.com/realitechteam/darepo/issues/new?template=suggest-repo.yml).
-
-**Deploy:** set *Settings → Pages → Source* to *GitHub Actions* once, then merge to `main`; the workflow deploys and refreshes stats every Monday.
-
-**Run locally:** `node scripts/enrich.mjs` (set `GITHUB_TOKEN` for exact, batched GraphQL lookups; otherwise it falls back to ungh.cc + shields.io), then serve the folder over HTTP (`python3 -m http.server 8080`).
-
-**Contribute:** add entries to `data/candidates.json` (`{"repo": "owner/name", "why_vi": "...", "why_en": "...", "pick": false}`), adjust `data/categories.json`, or list stale repos in `data/overrides.json`; run `npm run check` before opening a PR. Archived repos are dropped automatically; repos without a commit in 12+ months are labelled *Inactive*.
-
-**License:** MIT.

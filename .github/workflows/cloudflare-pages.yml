@@ -6,6 +6,9 @@ name: Deploy to Cloudflare Pages
 on:
   push:
     branches: ['**']
+  workflow_run:   # pushes made by the refresh job do not trigger 'push'
+    workflows: ['Refresh data']
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -21,6 +24,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - name: Check Cloudflare secrets
         id: secrets
         env:

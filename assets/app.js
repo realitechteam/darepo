@@ -15,13 +15,14 @@ const T = {
     sort: 'Sắp xếp', sort_stars: 'Nhiều sao nhất', sort_active: 'Hoạt động gần đây', sort_forks: 'Nhiều fork nhất', sort_name: 'Tên A→Z', sort_new: 'Mới tạo gần đây',
     lang: 'Ngôn ngữ', all_langs: 'Mọi ngôn ngữ', hide_inactive: 'Ẩn repo ít hoạt động', only_picks: 'Chỉ đề xuất',
     filter_ph: 'Lọc trong danh mục…', results: 'kết quả', no_results: 'Không tìm thấy repo phù hợp.', no_results_hint: 'Thử bỏ bớt bộ lọc hoặc dùng từ khoá khác.',
+    daily: '5 repo hôm nay', daily_sub: 'Đổi mới mỗi ngày, chọn từ danh sách đề xuất.', rising: 'Tăng sao nhanh nhất', rising_sub: (x) => `Số sao tăng thêm kể từ ${x}.`, gained: 'sao tăng thêm',
     load_more: 'Xem thêm', copy_clone: 'Sao chép lệnh clone', copied: 'Đã sao chép lệnh git clone!', homepage: 'Trang chủ', open_gh: 'Mở trên GitHub',
     pick: 'Đề xuất', inactive: 'Ít hoạt động', inactive_title: 'Không có commit mới trong hơn 1 năm', new: 'Mới',
     stars_t: 'Sao', forks_t: 'Fork', license_t: 'Giấy phép', pushed_t: 'Cập nhật', approx_t: 'Số sao làm tròn (nguồn shields.io)',
     search_for: 'Kết quả tìm kiếm cho', matching_cats: 'Danh mục liên quan', cat_missing: 'Thiếu repo hay? ', cat_missing_link: 'Gợi ý ngay',
     related_topics: 'Chủ đề GitHub', group_label: 'Nhóm',
     today: 'hôm nay', yesterday: 'hôm qua', days_ago: (n) => `${n} ngày trước`, months_ago: (n) => `${n} tháng trước`, years_ago: (n) => `${n} năm trước`,
-    footer_data: 'Dữ liệu lấy từ GitHub qua GitHub API / ungh.cc / shields.io, làm mới tự động hằng tuần.',
+    footer_data: 'Dữ liệu lấy từ GitHub qua GitHub API / ungh.cc / shields.io, được làm mới định kỳ.',
     footer_contrib: 'Mã nguồn mở trên GitHub — mở issue để gợi ý repo hoặc danh mục mới.',
     err_title: 'Không tải được dữ liệu', err_body: 'Hãy chạy trang qua một HTTP server (ví dụ <code>npx serve</code> hoặc <code>python3 -m http.server</code>) và chắc chắn file <code>data/repos.json</code> tồn tại.',
     shortcut_hint: 'Nhấn <span class="kbd">/</span> để tìm kiếm',
@@ -41,13 +42,14 @@ const T = {
     sort: 'Sort', sort_stars: 'Most stars', sort_active: 'Recently active', sort_forks: 'Most forks', sort_name: 'Name A→Z', sort_new: 'Newest',
     lang: 'Language', all_langs: 'All languages', hide_inactive: 'Hide inactive', only_picks: 'Picks only',
     filter_ph: 'Filter in category…', results: 'results', no_results: 'No matching repositories.', no_results_hint: 'Try removing a filter or using another keyword.',
+    daily: "Today's 5", daily_sub: 'A fresh set every day, drawn from our picks.', rising: 'Fastest growing', rising_sub: (x) => `Stars gained since ${x}.`, gained: 'stars gained',
     load_more: 'Load more', copy_clone: 'Copy clone command', copied: 'git clone command copied!', homepage: 'Homepage', open_gh: 'Open on GitHub',
     pick: 'Pick', inactive: 'Inactive', inactive_title: 'No commits in over a year', new: 'New',
     stars_t: 'Stars', forks_t: 'Forks', license_t: 'License', pushed_t: 'Last push', approx_t: 'Rounded star count (source: shields.io)',
     search_for: 'Search results for', matching_cats: 'Related categories', cat_missing: 'Missing a great repo? ', cat_missing_link: 'Suggest it',
     related_topics: 'GitHub topics', group_label: 'Group',
     today: 'today', yesterday: 'yesterday', days_ago: (n) => `${n} days ago`, months_ago: (n) => `${n} months ago`, years_ago: (n) => `${n} years ago`,
-    footer_data: 'Data comes from GitHub via the GitHub API / ungh.cc / shields.io and refreshes automatically every week.',
+    footer_data: 'Data comes from GitHub via the GitHub API / ungh.cc / shields.io and is refreshed regularly.',
     footer_contrib: 'Open source on GitHub — open an issue to suggest a repo or a category.',
     err_title: 'Could not load data', err_body: 'Serve the site over HTTP (e.g. <code>npx serve</code> or <code>python3 -m http.server</code>) and make sure <code>data/repos.json</code> exists.',
     shortcut_hint: 'Press <span class="kbd">/</span> to search',
@@ -66,14 +68,14 @@ const fmt = (n) => (n == null ? '—' : n >= 1e6 ? (n / 1e6).toFixed(1).replace(
 const fmtFull = (n) => (n == null ? '—' : n.toLocaleString('en-US'));
 
 const state = {
-  lang: 'vi', theme: 'auto', db: null, byCat: new Map(), catById: new Map(), groupById: new Map(), route: null, shown: PAGE, view: 'grid',
+  lang: 'en', theme: 'auto', db: null, byCat: new Map(), catById: new Map(), groupById: new Map(), route: null, shown: PAGE, view: 'grid',
 };
 
 /* ---------- prefs ---------- */
 function loadPrefs() {
   try {
     const l = localStorage.getItem('darepo.lang'); if (l === 'vi' || l === 'en') state.lang = l;
-    else state.lang = 'vi'; // site targets the Vietnamese community; English via the toggle
+    else state.lang = 'en'; // English first; Vietnamese via the toggle
     const t = localStorage.getItem('darepo.theme'); if (['auto', 'light', 'dark'].includes(t)) state.theme = t;
     const v = localStorage.getItem('darepo.view'); if (v === 'list' || v === 'grid') state.view = v;
   } catch {}
@@ -167,6 +169,7 @@ function repoCard(r, i, opts = {}) {
   const badges = [
     r.pick ? `<span class="badge badge-pick" title="${esc(t('picks'))}">★ ${esc(t('pick'))}</span>` : '',
     r.inactive ? `<span class="badge badge-inactive" title="${esc(t('inactive_title'))}">⏸ ${esc(t('inactive'))}</span>` : '',
+    opts.gain && r.gain > 0 ? `<span class="badge badge-gain">▲ ${fmt(r.gain)} ${esc(t('gained'))}</span>` : '',
     isNew(r) ? `<span class="badge badge-new">✦ ${esc(t('new'))}</span>` : '',
   ].join('');
   const w = why(r);
@@ -229,6 +232,20 @@ function renderFooter() {
   </div>`;
 }
 
+// Same five picks for everyone on a given UTC day, one per category.
+function dailyRepos() {
+  const pool = state.db.repos.filter((r) => r.pick && !r.inactive).sort((a, b) => a.id.localeCompare(b.id));
+  let s = Math.floor(Date.now() / 86400e3) * 2654435761 >>> 0;
+  const rnd = () => { s = (s + 0x6D2B79F5) >>> 0; let x = Math.imul(s ^ (s >>> 15), 1 | s); x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x; return ((x ^ (x >>> 14)) >>> 0) / 4294967296; };
+  const out = [], seen = new Set();
+  while (out.length < 5 && pool.length) {
+    const [r] = pool.splice(Math.floor(rnd() * pool.length), 1);
+    if (r.categories.some((c) => seen.has(c))) continue;
+    r.categories.forEach((c) => seen.add(c)); out.push(r);
+  }
+  return out;
+}
+
 function renderHome() {
   const d = state.db;
   const picks = sortRepos(d.repos.filter((r) => r.pick), 'stars').slice(0, 12);
@@ -245,6 +262,12 @@ function renderHome() {
       <span class="stat hint">${t('shortcut_hint')}</span>
     </div>
   </section>`];
+  html.push(`<section class="section"><div class="section-head"><h2>${esc(t('daily'))}</h2></div><p class="section-sub">${esc(t('daily_sub'))}</p><div class="picks-strip">${dailyRepos().map((r) => repoCard(r)).join('')}</div></section>`);
+  const rising = d.repos.filter((r) => r.gain > 0).sort((a, b) => b.gain - a.gain).slice(0, 12);
+  if (rising.length) {
+    const since = new Date(d.gain_since).toLocaleDateString(state.lang === 'vi' ? 'vi-VN' : 'en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+    html.push(`<section class="section"><div class="section-head"><h2>${esc(t('rising'))}</h2></div><p class="section-sub">${esc(t('rising_sub', since))}</p><div class="picks-strip">${rising.map((r) => repoCard(r, 0, { gain: true })).join('')}</div></section>`);
+  }
   if (picks.length) {
     html.push(`<section class="section"><div class="section-head"><h2>⭐ ${esc(t('picks'))}</h2></div><p class="section-sub">${esc(t('picks_sub'))}</p><div class="picks-strip">${picks.map((r) => repoCard(r)).join('')}</div></section>`);
   }
