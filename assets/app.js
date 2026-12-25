@@ -1,3 +1,4 @@
+import * as atlas from './ui/atlas.js';
 /* DaRepo — app (vanilla ES module, no build step) */
 const DATA_URL = 'data/repos.json';
 const REPO_URL = 'https://github.com/realitechteam/darepo';
@@ -60,8 +61,6 @@ const T = {
   },
 };
 
-const LANG_COLORS = { JavaScript: '#f1e05a', TypeScript: '#3178c6', Python: '#3572A5', Go: '#00ADD8', Rust: '#dea584', Java: '#b07219', 'C++': '#f34b7d', C: '#555555', 'C#': '#178600', PHP: '#4F5D95', Ruby: '#701516', Swift: '#F05138', Kotlin: '#A97BFF', Dart: '#00B4AB', Shell: '#89e051', HTML: '#e34c26', CSS: '#563d7c', Vue: '#41b883', Svelte: '#ff3e00', Scala: '#c22d40', Elixir: '#6e4a7e', Haskell: '#5e5086', Lua: '#000080', R: '#198CE7', Julia: '#a270ba', 'Jupyter Notebook': '#DA5B0B', 'Objective-C': '#438eff', Clojure: '#db5855', Zig: '#ec915c', Nix: '#7e7eff', Dockerfile: '#384d54', Markdown: '#083fa1', TeX: '#3D6117', 'Vim Script': '#199f4b', 'Emacs Lisp': '#c065db', OCaml: '#ef7a08', Perl: '#0298c3', PowerShell: '#012456', Solidity: '#AA6746', Assembly: '#6E4C13', Makefile: '#427819', CMake: '#DA3434', MDX: '#fcb32c', Astro: '#ff5a03', Mojo: '#ff4c1f', Cuda: '#3A4E3A', HCL: '#844FBA', Groovy: '#4298b8', Crystal: '#000100', Nim: '#ffc200', Fortran: '#4d41b1', Erlang: '#B83998', 'F#': '#b845fc', SCSS: '#c6538c', Less: '#1d365d', Elm: '#60B5CC', Gleam: '#ffaff3', Odin: '#60AFFE', V: '#4f87c4', Typst: '#239dad', GDScript: '#355570', Batchfile: '#C1F12E', Roff: '#ecdebe', PLpgSQL: '#336790', WebAssembly: '#04133b', Cython: '#fedf5b', Starlark: '#76d275', Jsonnet: '#0064bd', CoffeeScript: '#244776', Haxe: '#df7900', ReScript: '#ed5051', PureScript: '#1D222D', Lean: '#5f8fc6', Coq: '#d0b68c', 'Common Lisp': '#3fb68b', Scheme: '#1e4aec', Racket: '#3c5caa', Prolog: '#74283c', Smalltalk: '#596706', Pascal: '#E3F171', Ada: '#02f88c', D: '#ba595e', Tcl: '#e4cc98', Verilog: '#b2b7f8', VHDL: '#adb2cb', Bicep: '#519aba', Move: '#4a137a', Cairo: '#ff4a48', Vyper: '#2980b9', GLSL: '#5686a5', HLSL: '#aace60', WGSL: '#1a5e9a', Metal: '#8f14e9', Jinja: '#a52a22', Blade: '#f7523f', Twig: '#c1d026', Pug: '#a86454', Stylus: '#ff6347', YAML: '#cb171e', JSON: '#292929', SQL: '#e38c00', Nushell: '#4E9906', 'Protocol Buffer': '#9dd0e0', GraphQL: '#e10098', Ballerina: '#FF5000', Raku: '#0000fb', ABAP: '#E8274B', Apex: '#1797c0', COBOL: '#1B3A5A', MATLAB: '#e16737', Idris: '#b30000', Agda: '#315665', Isabelle: '#FEFE00', Rego: '#fff' };
-
 const $ = (sel, el = document) => el.querySelector(sel);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const fmt = (n) => (n == null ? '—' : n >= 1e6 ? (n / 1e6).toFixed(1).replace(/\.0$/, '') + 'M' : n >= 1e4 ? Math.round(n / 1e3) + 'k' : n >= 1e3 ? (n / 1e3).toFixed(1).replace(/\.0$/, '') + 'k' : String(n));
@@ -70,6 +69,9 @@ const fmtFull = (n) => (n == null ? '—' : n.toLocaleString('en-US'));
 const state = {
   lang: 'en', theme: 'auto', db: null, byCat: new Map(), catById: new Map(), groupById: new Map(), route: null, shown: PAGE, view: 'grid',
 };
+
+/* ---------- look: assets/ui/atlas.js renders the home page and repo entries ---------- */
+const uiCtx = () => ({ state, t, esc, fmt, fmtFull, timeAgo, catName, catDesc, groupName, why, catHref, sortRepos, safeUrl, daily: dailyRepos });
 
 /* ---------- prefs ---------- */
 function loadPrefs() {
@@ -84,7 +86,7 @@ function loadPrefs() {
 }
 function savePref(k, v) { try { localStorage.setItem('darepo.' + k, v); } catch {} }
 function t(k, ...a) { const v = (T[state.lang] || T.vi)[k] ?? T.vi[k] ?? k; return typeof v === 'function' ? v(...a) : v; }
-function applyTheme() { document.documentElement.setAttribute('data-theme', state.theme); }
+function applyTheme() { document.documentElement.setAttribute('data-theme', state.theme === 'light' ? 'light' : 'dark'); } // the blue plate is the default
 function applyLang() {
   document.documentElement.lang = state.lang;
   $('#langToggle').textContent = state.lang === 'vi' ? 'EN' : 'VI';
@@ -110,7 +112,6 @@ function groupName(g) { return state.lang === 'vi' ? g.name_vi : g.name_en; }
 function why(r) { return (r.why && (state.lang === 'vi' ? r.why.vi || r.why.en : r.why.en || r.why.vi)) || ''; }
 function suggestUrl(catId) { return `${REPO_URL}/issues/new?template=suggest-repo.yml${catId ? '&category=' + encodeURIComponent(catId) : ''}`; }
 function catHref(id, params) { return `#/c/${encodeURIComponent(id)}${params ? '?' + params : ''}`; }
-function isNew(r) { return r.created_at && (Date.now() - Date.parse(r.created_at)) < 365 * 86400e3; }
 function safeUrl(u) { return typeof u === 'string' && /^https?:\/\//i.test(u.trim()) ? u.trim() : null; }
 function announce(msg) { const s = $('#status'); if (!s) return; s.textContent = ''; clearTimeout(announce._t); announce._t = setTimeout(() => { s.textContent = msg; }, 60); }
 function toggleNav(open, returnFocus) {
@@ -166,46 +167,7 @@ function searchRepos(q) {
 
 /* ---------- rendering ---------- */
 function repoCard(r, i, opts = {}) {
-  const color = LANG_COLORS[r.language] || '#8b949e';
-  const chips = r.categories.map((id) => { const c = state.catById.get(id); return c ? `<a class="chip${opts.cat === id ? ' active' : ''}" href="${catHref(id)}">${esc(c.icon)} ${esc(catName(c))}</a>` : ''; }).join('');
-  const badges = [
-    r.pick ? `<span class="badge badge-pick" title="${esc(t('picks'))}">★ ${esc(t('pick'))}</span>` : '',
-    r.inactive ? `<span class="badge badge-inactive" title="${esc(t('inactive_title'))}">⏸ ${esc(t('inactive'))}</span>` : '',
-    opts.gain && r.gain > 0 ? `<span class="badge badge-gain">▲ ${fmt(r.gain)} ${esc(t('gained'))}</span>` : '',
-    isNew(r) ? `<span class="badge badge-new">✦ ${esc(t('new'))}</span>` : '',
-  ].join('');
-  const w = why(r);
-  const rank = opts.rank != null ? `<span class="rank${opts.rank <= 3 ? ' top' : ''}" aria-label="#${opts.rank}">${opts.rank}</span>` : '';
-  const topics = (r.topics || []).slice(0, 6).map((x) => '#' + esc(x)).join(' ');
-  const home = safeUrl(r.homepage);
-  const sr = (k) => `<span class="sr-only">${esc(t(k))}: </span>`;
-  return `<article class="card${r.pick ? ' is-pick' : ''}" data-id="${esc(r.id)}">
-  ${rank}
-  <div class="card-head">
-    <img class="avatar" src="https://avatars.githubusercontent.com/${esc(r.owner)}?s=72" alt="" width="36" height="36" loading="lazy" decoding="async">
-    <div class="card-title">
-      <a href="${esc(r.url)}" target="_blank" rel="noopener" title="${esc(t('open_gh'))}"><span class="owner">${esc(r.owner)}/</span><strong>${esc(r.name)}</strong></a>
-      ${badges ? `<div class="badges">${badges}</div>` : ''}
-    </div>
-    <span class="stars${r.exact ? '' : ' approx'}" title="${esc(t('stars_t'))}: ${fmtFull(r.stars)}${r.exact ? '' : ' (' + esc(t('approx_t')) + ')'}"><span class="sr-only">${esc(t('stars_t'))}: </span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1z"/></svg>${fmt(r.stars)}</span>
-  </div>
-  ${r.description ? `<p class="desc">${esc(r.description)}</p>` : ''}
-  ${w ? `<p class="why">💡 ${esc(w)}</p>` : ''}
-  <div class="meta">
-    ${r.language ? `<span>${sr('lang')}<i class="lang-dot" style="background:${color}" aria-hidden="true"></i>${esc(r.language)}</span>` : ''}
-    ${r.forks != null ? `<span title="${esc(t('forks_t'))}">${sr('forks_t')}<span aria-hidden="true">⑂</span> ${fmt(r.forks)}</span>` : ''}
-    ${r.license ? `<span title="${esc(t('license_t'))}">${sr('license_t')}<span aria-hidden="true">⚖</span> ${esc(r.license)}</span>` : ''}
-    ${r.pushed_at ? `<span title="${esc(t('pushed_t'))}: ${esc(r.pushed_at.slice(0, 10))}">${sr('pushed_t')}<span aria-hidden="true">⟳</span> ${esc(timeAgo(r.pushed_at))}</span>` : ''}
-  </div>
-  ${topics ? `<div class="topics-mini" title="${esc(topics)}">${topics}</div>` : ''}
-  <div class="chips">${chips}</div>
-  <div class="card-actions">
-    <button type="button" class="btn-sm copy-clone" data-clone="git clone ${esc(r.url)}.git" title="${esc(t('copy_clone'))}">⎘ git clone</button>
-    ${home ? `<a class="btn-sm" href="${esc(home)}" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🔗</span> ${esc(t('homepage'))}</a>` : ''}
-    <span class="spacer"></span>
-    <a class="btn-sm" href="${esc(r.url)}" target="_blank" rel="noopener">GitHub ↗</a>
-  </div>
-</article>`;
+  return atlas.card(r, opts, uiCtx());
 }
 
 function renderSidebar() {
@@ -249,48 +211,7 @@ function dailyRepos() {
 }
 
 function renderHome() {
-  const d = state.db;
-  const picks = sortRepos(d.repos.filter((r) => r.pick), 'stars').slice(0, 12);
-  const top = sortRepos(d.repos, 'stars').slice(0, 12);
-  const date = new Date(d.generated_at).toLocaleDateString(state.lang === 'vi' ? 'vi-VN' : 'en-US');
-  const html = [`<section class="hero">
-    <h1>${t('hero_title')}</h1>
-    <p>${esc(t('hero_sub'))}</p>
-    <div class="stats">
-      <span class="stat"><b>${fmtFull(d.stats.repos)}</b> ${esc(t('st_repos'))}</span>
-      <span class="stat"><b>${d.categories.length}</b> ${esc(t('st_cats'))}</span>
-      <span class="stat"><b>${d.groups.length}</b> ${esc(t('st_groups'))}</span>
-      <span class="stat">${esc(t('st_updated'))} <b>${esc(date)}</b></span>
-      <span class="stat hint">${t('shortcut_hint')}</span>
-    </div>
-  </section>`];
-  html.push(`<section class="section"><div class="section-head"><h2>${esc(t('daily'))}</h2></div><p class="section-sub">${esc(t('daily_sub'))}</p><div class="picks-strip">${dailyRepos().map((r) => repoCard(r)).join('')}</div></section>`);
-  const rising = d.repos.filter((r) => r.gain > 0).sort((a, b) => b.gain - a.gain).slice(0, 12);
-  if (rising.length) {
-    const since = new Date(d.gain_since).toLocaleDateString(state.lang === 'vi' ? 'vi-VN' : 'en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
-    html.push(`<section class="section"><div class="section-head"><h2>${esc(t('rising'))}</h2></div><p class="section-sub">${esc(t('rising_sub', since))}</p><div class="picks-strip">${rising.map((r) => repoCard(r, 0, { gain: true })).join('')}</div></section>`);
-  }
-  if (picks.length) {
-    html.push(`<section class="section"><div class="section-head"><h2>⭐ ${esc(t('picks'))}</h2></div><p class="section-sub">${esc(t('picks_sub'))}</p><div class="picks-strip">${picks.map((r) => repoCard(r)).join('')}</div></section>`);
-  }
-  html.push(`<section class="section"><div class="section-head"><h2>🧭 ${esc(t('browse'))}</h2></div>`);
-  for (const g of d.groups) {
-    const cats = d.categories.filter((c) => c.group === g.id);
-    if (!cats.length) continue;
-    html.push(`<h3 class="group-anchor" id="g-${esc(g.id)}" style="margin:22px 0 10px;font-size:16px;display:flex;align-items:center;gap:8px">${esc(g.icon)} ${esc(groupName(g))} <span class="hint">· ${cats.length} ${esc(t('st_cats'))}</span></h3><div class="cat-grid">`);
-    for (const c of cats) {
-      const top3 = (state.byCat.get(c.id) || []).slice(0, 3);
-      html.push(`<a class="cat-card" href="${catHref(c.id)}">
-        <div class="cat-top"><span class="cat-ico">${esc(c.icon)}</span><h3>${esc(catName(c))}</h3><span class="cat-count">${c.count} ${esc(t('st_repos'))}</span></div>
-        <p>${esc(catDesc(c))}</p>
-        <ul class="cat-top3">${top3.map((r) => `<li>${esc(r.name)}</li>`).join('')}</ul>
-      </a>`);
-    }
-    html.push('</div>');
-  }
-  html.push('</section>');
-  html.push(`<section class="section"><div class="section-head"><h2>🏆 ${esc(t('top_overall'))}</h2></div><div class="repo-grid${state.view === 'list' ? ' list' : ''}">${top.map((r, i) => repoCard(r, i, { rank: i + 1 })).join('')}</div></section>`);
-  $('#main').innerHTML = html.join('');
+  atlas.home($('#main'), uiCtx());
   document.title = 'DaRepo — ' + (state.lang === 'vi' ? 'Repo GitHub tốt nhất theo từng lĩnh vực' : 'The best GitHub repos in every category');
 }
 
@@ -461,7 +382,7 @@ function render(opts = {}) {
 async function boot() {
   loadPrefs(); applyTheme(); applyLang();
   $('#langToggle').addEventListener('click', () => { state.lang = state.lang === 'vi' ? 'en' : 'vi'; savePref('lang', state.lang); render(); applyLang(); });
-  $('#themeToggle').addEventListener('click', () => { state.theme = state.theme === 'auto' ? 'dark' : state.theme === 'dark' ? 'light' : 'auto'; savePref('theme', state.theme); applyTheme(); toast(t('theme_' + state.theme)); });
+  $('#themeToggle').addEventListener('click', () => { state.theme = state.theme === 'light' ? 'dark' : 'light'; savePref('theme', state.theme); applyTheme(); toast(t('theme_' + state.theme)); });
   $('#searchForm').addEventListener('submit', (e) => { e.preventDefault(); const q = $('#q').value.trim(); location.hash = q ? `#/s/${encodeURIComponent(q)}` : '#/'; });
   // Live search while typing: replace the history entry (one Back press returns to where the user came from).
   let st; let searchOrigin = null;
