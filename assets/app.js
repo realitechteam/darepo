@@ -71,6 +71,32 @@ const state = {
   lang: 'en', theme: 'auto', db: null, byCat: new Map(), catById: new Map(), groupById: new Map(), route: null, shown: PAGE, view: 'grid',
 };
 
+/* ---------- alternative looks (?ui=atlas, ?ui=crate) ---------- */
+const UIS = ['atlas', 'crate'];
+let ui = null; // module with optional home() and card()
+async function loadUi() {
+  const id = new URLSearchParams(location.search).get('ui');
+  if (UIS.includes(id)) {
+    const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = `assets/ui/${id}.css`;
+    const ready = new Promise((ok, no) => { css.onload = ok; css.onerror = no; });
+    document.head.append(css);
+    try { const [m] = await Promise.all([import(`./ui/${id}.js`), ready]); ui = m; document.documentElement.dataset.ui = id; } catch { css.remove(); }
+  }
+  // Preview builds only: a switcher between the looks.
+  if (location.hostname === 'darepo.pages.dev') return;
+  const bar = document.createElement('nav'); bar.setAttribute('aria-label', 'Design preview');
+  bar.style.cssText = 'position:fixed;right:12px;bottom:12px;z-index:70;display:flex;gap:2px;padding:4px;background:#000;border-radius:8px;font:600 14px system-ui';
+  for (const [k, n] of [['', 'Current'], ['atlas', 'Star Atlas'], ['crate', 'Crate']]) {
+    const a = document.createElement('a'); const on = k === (ui ? id : ''); a.textContent = n;
+    a.style.cssText = `padding:8px 12px;border-radius:5px;text-decoration:none;color:${on ? '#000' : '#fff'};background:${on ? '#fff' : 'transparent'}`;
+    if (on) a.setAttribute('aria-current', 'true');
+    a.addEventListener('click', (e) => { e.preventDefault(); const u = new URL(location.href); if (k) u.searchParams.set('ui', k); else u.searchParams.delete('ui'); location.href = u.href; });
+    a.href = k ? `?ui=${k}` : './'; bar.append(a);
+  }
+  document.body.append(bar);
+}
+const uiCtx = () => ({ state, t, esc, fmt, fmtFull, timeAgo, catName, catDesc, groupName, why, catHref, sortRepos, safeUrl, daily: dailyRepos });
+
 /* ---------- prefs ---------- */
 function loadPrefs() {
   try {
@@ -166,6 +192,7 @@ function searchRepos(q) {
 
 /* ---------- rendering ---------- */
 function repoCard(r, i, opts = {}) {
+  if (ui?.card) return ui.card(r, opts, uiCtx());
   const color = LANG_COLORS[r.language] || '#8b949e';
   const chips = r.categories.map((id) => { const c = state.catById.get(id); return c ? `<a class="chip${opts.cat === id ? ' active' : ''}" href="${catHref(id)}">${esc(c.icon)} ${esc(catName(c))}</a>` : ''; }).join('');
   const badges = [
@@ -249,6 +276,7 @@ function dailyRepos() {
 }
 
 function renderHome() {
+  if (ui?.home) { ui.home($('#main'), uiCtx()); document.title = 'DaRepo — ' + (state.lang === 'vi' ? 'Repo GitHub tốt nhất theo từng lĩnh vực' : 'The best GitHub repos in every category'); return; }
   const d = state.db;
   const picks = sortRepos(d.repos.filter((r) => r.pick), 'stars').slice(0, 12);
   const top = sortRepos(d.repos, 'stars').slice(0, 12);
@@ -459,7 +487,7 @@ function render(opts = {}) {
 
 /* ---------- boot ---------- */
 async function boot() {
-  loadPrefs(); applyTheme(); applyLang();
+  loadPrefs(); applyTheme(); applyLang(); await loadUi();
   $('#langToggle').addEventListener('click', () => { state.lang = state.lang === 'vi' ? 'en' : 'vi'; savePref('lang', state.lang); render(); applyLang(); });
   $('#themeToggle').addEventListener('click', () => { state.theme = state.theme === 'auto' ? 'dark' : state.theme === 'dark' ? 'light' : 'auto'; savePref('theme', state.theme); applyTheme(); toast(t('theme_' + state.theme)); });
   $('#searchForm').addEventListener('submit', (e) => { e.preventDefault(); const q = $('#q').value.trim(); location.hash = q ? `#/s/${encodeURIComponent(q)}` : '#/'; });
