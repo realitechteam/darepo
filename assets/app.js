@@ -74,7 +74,9 @@ const state = {
 /* ---------- prefs ---------- */
 function loadPrefs() {
   try {
-    const l = localStorage.getItem('darepo.lang'); if (l === 'vi' || l === 'en') state.lang = l;
+    // ?lang=vi in a shared link wins over the saved choice (it must come before the #).
+    const ql = new URLSearchParams(location.search).get('lang');
+    const l = ql === 'vi' || ql === 'en' ? ql : localStorage.getItem('darepo.lang'); if (l === 'vi' || l === 'en') state.lang = l;
     else state.lang = 'en'; // English first; Vietnamese via the toggle
     const t = localStorage.getItem('darepo.theme'); if (['auto', 'light', 'dark'].includes(t)) state.theme = t;
     const v = localStorage.getItem('darepo.view'); if (v === 'list' || v === 'grid') state.view = v;
